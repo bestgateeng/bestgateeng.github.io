@@ -1,116 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <title>Bestgate Engineering | 404</title>
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <!--    <link href="css/font-awesome.min.css" rel="stylesheet">-->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" <link href="css/prettyPhoto.css" rel="stylesheet">
-    <link href="css/animate.min.css" rel="stylesheet">
-    <link href="css/main.css" rel="stylesheet">
-    <link href="css/responsive.css" rel="stylesheet">
-    <!--[if lt IE 9]>
-    <script src="js/html5shiv.js"></script>
-    <script src="js/respond.min.js"></script>
-    <![endif]-->
-    <link rel="shortcut icon" href="images/ico/favicon.ico">
-    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="images/ico/apple-touch-icon-144-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="images/ico/apple-touch-icon-114-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="images/ico/apple-touch-icon-72-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" href="images/ico/apple-touch-icon-57-precomposed.png">
-
-    <script>
-        (function(i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r;
-            i[r] = i[r] || function() {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date();
-            a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0];
-            a.async = 1;
-            a.src = g;
-            m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
-
-        ga('create', 'UA-82056447-1', 'auto');
-        ga('send', 'pageview');
-    </script>
-
+<meta charset="utf-8">
+<title>Page not found | Bestgate Engineering</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E5E5E7">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script>
+try {
+  if (localStorage.getItem('bestgate-look') === 'dark') {
+    document.documentElement.classList.add('night');
+    document.querySelector('meta[name="theme-color"]').content = '#14171B';
+  }
+} catch (e) {}
+</script>
+<style>
+@font-face {
+  font-family: 'Public Sans';
+  src: url(/fonts/public-sans.woff2) format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--c0);
+  color: var(--c1);
+  font-family: 'Public Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+header,
+main {
+  padding: 24px clamp(20px, 4.45vw, 64px) 0;
+}
+a {
+  color: var(--c1);
+}
+a:hover {
+  color: var(--c2);
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: var(--c1) !important;
+  font-size: 24px;
+  line-height: 0.93;
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-bottom: 16vh;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(48px, 8.2vw, 116px);
+  line-height: 0.94;
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+p {
+  margin: 24px 0 0;
+  font-size: clamp(19px, 1.6vw, 26px);
+  line-height: 1.4;
+  font-weight: 500;
+}
+.go {
+  display: inline-flex;
+  align-items: center;
+  min-height: 58px;
+  padding: 0 30px;
+  background: var(--c6);
+  color: #fffffe !important;
+  font-size: 20px;
+  font-weight: 650;
+  text-decoration: none;
+}
+:root {
+  --c0: #e5e5e7;
+  --c1: #0b0b0c;
+  --c2: #0d4c92;
+  --c6: #0d4c92;
+  --l14: #7c828a;
+  --l15: #0d4c92;
+  --l16: #093a70;
+  --l17: #052344;
+  --l18: #aeb5bd;
+  --l19: #8a9199;
+  --l20: #5f666e;
+  --l21: #d3d7db;
+  --l22: #a6acb3;
+  --l23: #767d85;
+  --l24: #ffffff;
+  --l25: #c9cdd2;
+  --l26: #8f959c;
+}
+.night {
+  color-scheme: dark;
+  --c0: #14171b;
+  --c1: #f0f2f4;
+  --c2: #82b7f2;
+  --c6: #2a6dc0;
+  --l14: #050608;
+  --l15: #1f68c8;
+  --l16: #184f98;
+  --l17: #0e305c;
+  --l18: #838791;
+  --l19: #676b73;
+  --l20: #484a50;
+  --l21: #b8bcc6;
+  --l22: #91959c;
+  --l23: #67696f;
+  --l24: #e5e7ec;
+  --l25: #b7b9bd;
+  --l26: #838487;
+}
+</style>
 </head>
-<!--/head-->
-
 <body>
-
-    <header id="header">
-        <div class="top-bar" data-speed="5" data-type="background">
-            <div class="container">
-                <div class="row">
-                    <div class="col-sm-12 col-xs-12">
-                        <div class="social">
-                            <ul class="social-share">
-                                <li><a href="https://www.twitter.com/bestgateeng"><i class="fa fa-twitter"></i></a></li>
-                                <li><a href="https://www.linkedin.com/company/bestgate-engineering"><i class="fa fa-linkedin"></i></a></li>
-                                <li><a href="https://www.github.com/bestgateeng"><i class="fa fa-github"></i></a></li>
-                            </ul>
-                            <!-- <div class="search">
-                                <form role="form">
-                                    <input type="text" class="search-form" autocomplete="off" placeholder="Search">
-                                    <i class="fa fa-search"></i>
-                                </form>
-                           </div> -->
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!--/.container-->
-        </div>
-        <!--/.top-bar-->
-
-        <nav class="navbar navbar-inverse" role="banner">
-            <div class="container">
-                <div class="navbar-header">
-                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-                        <span class="sr-only">Toggle navigation</span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                    </button>
-                    <a class="navbar-brand" href="index.html"><img src="images/bestgatelogo1.png" alt="logo"></a>
-                </div>
-
-                <div class="collapse navbar-collapse navbar-right">
-                    <ul class="nav navbar-nav">
-                        <li><a href="index.html">Home</a></li>
-                        <li class="active"><a href="about-us.html">About Us</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="careers.html">Careers</a></li>
-                        <li><a href="contact-us.html">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-            <!--/.container-->
-        </nav>
-        <!--/nav-->
-    </header>
-    <!--/header-->
-
-    <section id="error" class="container text-center">
-        <h1>404, Page not found</h1>
-        <p>The Page you are looking for doesn't exist or an error occurred.</p>
-        <a class="btn btn-primary" href="index.html">Take me home</a>
-    </section>
-    <!--/#error-->
-
-    <script src="js/jquery.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery.prettyPhoto.js"></script>
-    <script src="js/jquery.isotope.min.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/wow.min.js"></script>
+<header><a class="logo" href="/" aria-label="Bestgate Engineering, home"><svg width="50.88" height="52" viewBox="-3.75 -21.24 43.47 44.43" aria-hidden="true" style="flex: none; overflow: visible"><path fill="var(--l14)" d="M16.08 -15.72l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.43 -11.31l3.55 -3.37 3.55 3.37 -3.55 3.37zM21.05 -11.55l3.1 -2.94 3.1 2.94 -3.1 2.94zM6.78 -6.89l3.55 -3.37 3.55 3.37 -3.55 3.37zM16.4 -7.14l3.1 -2.94 3.1 2.94 -3.1 2.94zM26.02 -7.38l2.65 -2.52 2.65 2.52 -2.65 2.52zM2.13 -2.47l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.75 -2.72l3.1 -2.94 3.1 2.94 -3.1 2.94zM21.37 -2.96l2.65 -2.52 2.65 2.52 -2.65 2.52zM30.99 -3.21l2.2 -2.09 2.2 2.09 -2.2 2.09zM-2.52 1.95l3.55 -3.37 3.55 3.37 -3.55 3.37zM7.1 1.7l3.1 -2.94 3.1 2.94 -3.1 2.94zM16.72 1.45l2.65 -2.52 2.65 2.52 -2.65 2.52zM26.34 1.21l2.2 -2.09 2.2 2.09 -2.2 2.09zM35.92 .99l1.8 -1.71 1.8 1.71 -1.8 1.71zM2.13 6.36l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.75 6.12l3.1 -2.94 3.1 2.94 -3.1 2.94zM21.37 5.87l2.65 -2.52 2.65 2.52 -2.65 2.52zM30.99 5.62l2.2 -2.09 2.2 2.09 -2.2 2.09zM6.78 10.78l3.55 -3.37 3.55 3.37 -3.55 3.37zM16.4 10.54l3.1 -2.94 3.1 2.94 -3.1 2.94zM26.02 10.29l2.65 -2.52 2.65 2.52 -2.65 2.52zM11.43 15.2l3.55 -3.37 3.55 3.37 -3.55 3.37zM21.05 14.95l3.1 -2.94 3.1 2.94 -3.1 2.94zM16.08 19.62l3.55 -3.37 3.55 3.37 -3.55 3.37z"></path><g class="up"><path fill="var(--l15)" d="M15.05 -17.67l3.55 -3.37 3.55 3.37 -3.55 3.37zM10.4 -13.25l3.55 -3.37 3.55 3.37 -3.55 3.37zM5.75 -8.84l3.55 -3.37 3.55 3.37 -3.55 3.37zM1.1 -4.42l3.55 -3.37 3.55 3.37 -3.55 3.37zM-3.55 0l3.55 -3.37 3.55 3.37 -3.55 3.37zM1.1 4.42l3.55 -3.37 3.55 3.37 -3.55 3.37zM5.75 8.84l3.55 -3.37 3.55 3.37 -3.55 3.37zM10.4 13.25l3.55 -3.37 3.55 3.37 -3.55 3.37zM15.05 17.67l3.55 -3.37 3.55 3.37 -3.55 3.37z"></path><path fill="var(--l16)" d="M15.05 -17.67l3.55 3.37v1.37l-3.55 -3.37zM10.4 -13.25l3.55 3.37v1.37l-3.55 -3.37zM5.75 -8.84l3.55 3.37v1.37l-3.55 -3.37zM1.1 -4.42l3.55 3.37v1.37l-3.55 -3.37zM-3.55 0l3.55 3.37v1.37l-3.55 -3.37zM1.1 4.42l3.55 3.37v1.37l-3.55 -3.37zM5.75 8.84l3.55 3.37v1.37l-3.55 -3.37zM10.4 13.25l3.55 3.37v1.37l-3.55 -3.37zM15.05 17.67l3.55 3.37v1.37l-3.55 -3.37z"></path><path fill="var(--l17)" d="M18.6 -14.3l3.55 -3.37v1.37l-3.55 3.37zM13.95 -9.88l3.55 -3.37v1.37l-3.55 3.37zM9.3 -5.46l3.55 -3.37v1.37l-3.55 3.37zM4.65 -1.05l3.55 -3.37v1.37l-3.55 3.37zM0 3.37l3.55 -3.37v1.37l-3.55 3.37zM4.65 7.79l3.55 -3.37v1.37l-3.55 3.37zM9.3 12.21l3.55 -3.37v1.37l-3.55 3.37zM13.95 16.62l3.55 -3.37v1.37l-3.55 3.37zM18.6 21.04l3.55 -3.37v1.37l-3.55 3.37z"></path><path fill="var(--l18)" d="M20.15 -13.25l3.1 -2.94 3.1 2.94 -3.1 2.94zM15.5 -8.84l3.1 -2.94 3.1 2.94 -3.1 2.94zM10.85 -4.42l3.1 -2.94 3.1 2.94 -3.1 2.94zM6.2 0l3.1 -2.94 3.1 2.94 -3.1 2.94zM10.85 4.42l3.1 -2.94 3.1 2.94 -3.1 2.94zM15.5 8.84l3.1 -2.94 3.1 2.94 -3.1 2.94zM20.15 13.25l3.1 -2.94 3.1 2.94 -3.1 2.94z"></path><path fill="var(--l19)" d="M20.15 -13.25l3.1 2.94v1.2l-3.1 -2.94zM15.5 -8.84l3.1 2.94v1.2l-3.1 -2.94zM10.85 -4.42l3.1 2.94v1.2l-3.1 -2.94zM6.2 0l3.1 2.94v1.2l-3.1 -2.94zM10.85 4.42l3.1 2.94v1.2l-3.1 -2.94zM15.5 8.84l3.1 2.94v1.2l-3.1 -2.94zM20.15 13.25l3.1 2.94v1.2l-3.1 -2.94z"></path><path fill="var(--l20)" d="M23.25 -10.31l3.1 -2.94v1.2l-3.1 2.94zM18.6 -5.89l3.1 -2.94v1.2l-3.1 2.94zM13.95 -1.47l3.1 -2.94v1.2l-3.1 2.94zM9.3 2.94l3.1 -2.94v1.2l-3.1 2.94zM13.95 7.36l3.1 -2.94v1.2l-3.1 2.94zM18.6 11.78l3.1 -2.94v1.2l-3.1 2.94zM23.25 16.2l3.1 -2.94v1.2l-3.1 2.94z"></path><path fill="var(--l21)" d="M25.25 -8.84l2.65 -2.52 2.65 2.52 -2.65 2.52zM20.6 -4.42l2.65 -2.52 2.65 2.52 -2.65 2.52zM15.95 0l2.65 -2.52 2.65 2.52 -2.65 2.52zM20.6 4.42l2.65 -2.52 2.65 2.52 -2.65 2.52zM25.25 8.84l2.65 -2.52 2.65 2.52 -2.65 2.52z"></path><path fill="var(--l22)" d="M25.25 -8.84l2.65 2.52v1.03l-2.65 -2.52zM20.6 -4.42l2.65 2.52v1.03l-2.65 -2.52zM15.95 0l2.65 2.52v1.03l-2.65 -2.52zM20.6 4.42l2.65 2.52v1.03l-2.65 -2.52zM25.25 8.84l2.65 2.52v1.03l-2.65 -2.52z"></path><path fill="var(--l23)" d="M27.9 -6.32l2.65 -2.52v1.03l-2.65 2.52zM23.25 -1.9l2.65 -2.52v1.03l-2.65 2.52zM18.6 2.52l2.65 -2.52v1.03l-2.65 2.52zM23.25 6.94l2.65 -2.52v1.03l-2.65 2.52zM27.9 11.35l2.65 -2.52v1.03l-2.65 2.52z"></path><path fill="var(--l24)" d="M30.35 -4.42l2.2 -2.09 2.2 2.09 -2.2 2.09zM25.7 0l2.2 -2.09 2.2 2.09 -2.2 2.09zM35.4 0l1.8 -1.71 1.8 1.71 -1.8 1.71zM30.35 4.42l2.2 -2.09 2.2 2.09 -2.2 2.09z"></path><path fill="var(--l25)" d="M30.35 -4.42l2.2 2.09v.85l-2.2 -2.09zM25.7 0l2.2 2.09v.85l-2.2 -2.09zM35.4 0l1.8 1.71v.7l-1.8 -1.71zM30.35 4.42l2.2 2.09v.85l-2.2 -2.09z"></path><path fill="var(--l26)" d="M32.55 -2.33l2.2 -2.09v.85l-2.2 2.09zM27.9 2.09l2.2 -2.09v.85l-2.2 2.09zM37.2 1.71l1.8 -1.71v.7l-1.8 1.71zM32.55 6.51l2.2 -2.09v.85l-2.2 2.09z"></path></g></svg><span>Bestgate<br>Engineering</span></a></header>
+<main><h1>No such file<br>or directory</h1><p>The link may be out of date.</p><p><a class="go" href="/">Go to the home page</a></p></main>
 </body>
-
 </html>

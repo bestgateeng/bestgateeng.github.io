@@ -1,213 +1,3845 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <title>Bestgate Engineering | Home</title>
-
-    <!-- core CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <!--    <link href="css/font-awesome.min.css" rel="stylesheet">-->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
-    <link href="css/animate.min.css" rel="stylesheet">
-    <link href="css/prettyPhoto.css" rel="stylesheet">
-    <link href="css/main.css" rel="stylesheet">
-    <link href="css/responsive.css" rel="stylesheet">
-    <!--[if lt IE 9]>
-    <script src="js/html5shiv.js"></script>
-    <script src="js/respond.min.js"></script>
-    <![endif]-->
-    <link rel="shortcut icon" href="images/ico/favicon.ico">
-    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="images/ico/apple-touch-icon-144-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="images/ico/apple-touch-icon-114-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="images/ico/apple-touch-icon-72-precomposed.png">
-    <link rel="apple-touch-icon-precomposed" href="images/ico/apple-touch-icon-57-precomposed.png">
-
-    <script>
-        (function(i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r;
-            i[r] = i[r] || function() {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date();
-            a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0];
-            a.async = 1;
-            a.src = g;
-            m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
-
-        ga('create', 'UA-82056447-1', 'auto');
-        ga('send', 'pageview');
-    </script>
+<meta charset="utf-8">
+<title>Bestgate Engineering | Software &amp; Systems Engineering</title>
+<meta name="description" content="Based in Annapolis, Maryland, Bestgate builds software and systems for the U.S. Intelligence Community and the Department of Defense.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#E5E5E7">
+<link rel="canonical" href="https://www.bestgateeng.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bestgate Engineering">
+<meta property="og:title" content="Bestgate Engineering | Software &amp; Systems Engineering">
+<meta property="og:description" content="Based in Annapolis, Maryland, Bestgate builds software and systems for the U.S. Intelligence Community and the Department of Defense.">
+<meta property="og:url" content="https://www.bestgateeng.com/">
+<meta property="og:image" content="https://www.bestgateeng.com/img/share-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Bestgate mark, a diamond of blue, gray and white tiles standing off a pale floor, beside the words Bestgate Engineering.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Bestgate Engineering, LLC",
+  "alternateName": "Bestgate Engineering",
+  "url": "https://www.bestgateeng.com/",
+  "logo": "https://www.bestgateeng.com/icon-512.png",
+  "email": "info@bestgateeng.com",
+  "foundingDate": "2013",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Annapolis",
+    "addressRegion": "MD",
+    "addressCountry": "US"
+  },
+  "sameAs": ["https://www.linkedin.com/company/bestgate-engineering", "https://www.github.com/bestgateeng"]
+}
+</script>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+try {
+  if (localStorage.getItem('bestgate-look') === 'dark') document.documentElement.classList.add('night');
+} catch (e) {}
+</script>
+<style>
+@font-face {
+  font-family: 'Public Sans';
+  src: url(fonts/public-sans.woff2) format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  margin: 0;
+  background: var(--c0);
+}
+a {
+  color: var(--c1);
+}
+a:hover {
+  color: var(--c2);
+}
+.logo .up {
+  transition: transform 0.2s;
+}
+.logo:hover .up,
+.logo:focus-visible .up {
+  transform: translate(-0.6px, -1.2px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo .up {
+    transition: none;
+  }
+}
+.menu a[aria-current] {
+  color: var(--c2) !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 2px !important;
+  text-underline-offset: 0.4em;
+}
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.run .bar::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 -22px 0;
+  z-index: -1;
+  background: linear-gradient(var(--c0) 76%, var(--c3));
+}
+.picks {
+  display: none;
+}
+.run .picks {
+  display: flex !important;
+}
+.run .picks button {
+  pointer-events: auto;
+}
+.picks button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.pick i {
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+.pick[aria-current] {
+  color: var(--c1) !important;
+}
+.step:hover {
+  background: var(--c1) !important;
+  color: var(--c4) !important;
+}
+.picks [data-stop] .go {
+  display: none;
+}
+.still-hero [data-stop] .go {
+  display: block;
+}
+.still-hero [data-stop] .stop {
+  display: none;
+}
+.burger span {
+  transition: transform 0.2s;
+}
+.open .burger span:first-child {
+  transform: translateY(4.25px) rotate(45deg);
+}
+.open .burger span:last-child {
+  transform: translateY(-4.25px) rotate(-45deg);
+}
+.sheet a[aria-current] {
+  color: var(--c2) !important;
+}
+.run .stage {
+  position: sticky !important;
+  top: 0;
+  overflow: hidden !important;
+}
+.run .panel {
+  position: absolute !important;
+  inset: 0;
+  height: auto !important;
+  background: none !important;
+  pointer-events: none;
+}
+.run .panel a {
+  pointer-events: auto;
+}
+.run .hero > * {
+  pointer-events: auto;
+}
+.run .still {
+  display: none !important;
+}
+.tall .mid {
+  top: max(13%, 100px) !important;
+  bottom: auto !important;
+  display: block !important;
+  width: min(620px, 88cqw) !important;
+}
+@media (max-height: 700px) {
+  .tall .hero {
+    top: 92px !important;
+  }
+}
+@media (max-height: 600px) {
+  .run.tall .bar::before {
+    bottom: -6px !important;
+  }
+  .tall .hero {
+    top: 88px !important;
+  }
+  .tall .hero h2 {
+    font-size: min(9.8vw, 40px) !important;
+  }
+  .tall .first h2 {
+    font-size: min(calc((100vw - 42px) / 9.8), 36px) !important;
+  }
+}
+@media (max-height: 700px) {
+  .tall .hero p {
+    margin-top: 13px !important;
+    font-size: 17.5px !important;
+  }
+  .tall .hero .cta {
+    margin-top: 17px !important;
+  }
+  .tall .hero .cta a {
+    min-height: 50px !important;
+    font-size: 18px !important;
+  }
+}
+@media (max-height: 600px) {
+  .tall .hero p {
+    margin-top: 10px !important;
+    font-size: 16.5px !important;
+    line-height: 1.35 !important;
+  }
+  .tall .hero .cta {
+    margin-top: 14px !important;
+  }
+  .tall .hero .cta a {
+    min-height: 46px !important;
+    font-size: 17px !important;
+  }
+}
+@media (max-height: 440px) {
+  .bar {
+    padding-top: 8px !important;
+  }
+  .run .bar::before {
+    bottom: -8px !important;
+  }
+  .hero {
+    top: 62px !important;
+    bottom: 64px !important;
+  }
+  .run:not(.tall) .hero {
+    top: 62px !important;
+    bottom: 78px !important;
+    display: flex !important;
+  }
+  .run:not(.tall) .wide {
+    display: none;
+  }
+  .run:not(.tall) .slim {
+    display: inline;
+  }
+  .run:not(.tall) .hero h2 {
+    font-size: clamp(28px, 8.6vh, 36px) !important;
+  }
+  .hero p {
+    margin-top: 10px !important;
+    font-size: 17px !important;
+  }
+  .hero h2 + p {
+    max-width: 15.5em !important;
+  }
+  .first h2 + p {
+    max-width: 17.6em !important;
+  }
+  .hero .cta {
+    margin-top: 14px !important;
+  }
+  .hero .cta a {
+    min-height: 44px !important;
+    font-size: 17px !important;
+  }
+  .run .picks {
+    bottom: calc(8px + var(--chin, 0px)) !important;
+  }
+  .pick {
+    min-height: 44px !important;
+  }
+  .pick b {
+    margin-top: 6px !important;
+  }
+}
+@media (max-height: 350px) {
+  .run:not(.tall) .hero h2 + p {
+    margin-top: 7px !important;
+    font-size: 16px !important;
+    line-height: 1.3 !important;
+  }
+  .run:not(.tall) .hero .cta {
+    margin-top: 10px !important;
+  }
+}
+.slim {
+  display: none;
+}
+.tall .wide {
+  display: none;
+}
+.tall .slim {
+  display: inline;
+}
+.tall .hero {
+  width: 88cqw !important;
+}
+.tall .hero h2 {
+  font-size: min(10.6vw, 76px) !important;
+}
+.tall .first h2 {
+  font-size: min(calc((100vw - 42px) / 9.8), 8.95vw, 72px) !important;
+}
+@container (max-width:760px) {
+  .wide {
+    display: none;
+  }
+  .slim {
+    display: inline;
+  }
+  .hero h2 {
+    font-size: min(10.6cqw, 68px) !important;
+  }
+  .first h2 {
+    font-size: min(calc((100cqw - 42px) / 9.8), 8.95cqw, 64px) !important;
+  }
+}
+.tall .right {
+  left: clamp(20px, 4.45cqw, 64px) !important;
+  right: auto !important;
+  width: min(620px, 88cqw) !important;
+}
+@container (max-width:1060px) {
+  .menu {
+    gap: 8px 18px !important;
+    flex-wrap: nowrap !important;
+    font-size: 16px !important;
+  }
+  .menu .jobs,
+  .menu a:last-child {
+    padding: 0 16px !important;
+  }
+  .menu .jobs {
+    margin-left: 2px !important;
+  }
+  .menu a:last-child {
+    margin-left: -8px !important;
+  }
+}
+@container (max-width:859px) {
+  header {
+    column-gap: 12px !important;
+  }
+  .menu {
+    display: none !important;
+  }
+  .burger {
+    display: flex !important;
+  }
+  .open .sheet {
+    display: flex !important;
+  }
+}
+@container (max-width:760px) {
+  .mid {
+    top: max(14%, 96px) !important;
+    bottom: auto !important;
+    display: block !important;
+    width: 88cqw !important;
+  }
+  .right {
+    left: 20px !important;
+    right: auto !important;
+    top: 58% !important;
+    width: 88cqw !important;
+  }
+}
+@container (max-width:1000px) {
+  :not(.run) > div > .stage .mid {
+    top: max(12%, 96px) !important;
+    bottom: auto !important;
+    display: block !important;
+    width: min(620px, 88cqw) !important;
+  }
+  :not(.run) > div > .stage .right {
+    left: clamp(20px, 4.45cqw, 64px) !important;
+    right: auto !important;
+    top: 64% !important;
+    width: min(620px, 88cqw) !important;
+  }
+  .panel .still {
+    top: auto !important;
+    height: 54% !important;
+    object-position: 88% 50%;
+    -webkit-mask-image: linear-gradient(transparent, #000 16%);
+    mask-image: linear-gradient(transparent, #000 16%);
+  }
+  #contact .still {
+    top: 0 !important;
+    height: 60% !important;
+    object-position: 4% 50%;
+    -webkit-mask-image: linear-gradient(#000 84%, transparent);
+    mask-image: linear-gradient(#000 84%, transparent);
+  }
+}
+@container (max-width:760px) {
+  .pick b {
+    font-size: 15px !important;
+  }
+  .pick {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+  }
+  .picks {
+    gap: 14px !important;
+  }
+  .arrows {
+    display: none !important;
+  }
+}
+@container (max-width:400px) {
+  .picks {
+    gap: 9px !important;
+  }
+  .pick {
+    flex: 1 1 auto !important;
+  }
+  .pick b {
+    font-size: 13.5px !important;
+    white-space: nowrap;
+  }
+}
+@container (max-width:340px) {
+  .pick b {
+    font-size: 12px !important;
+  }
+}
+@media (max-height: 440px) {
+  .run .right {
+    left: auto !important;
+    right: clamp(20px, 4.45cqw, 64px) !important;
+    top: 70px !important;
+    width: 41cqw !important;
+  }
+  .run .right h2 {
+    font-size: clamp(28px, 9.5vh, 42px) !important;
+  }
+  .run .right div {
+    margin-top: 16px !important;
+    gap: 8px 24px !important;
+  }
+  .run .right div a {
+    min-height: 44px !important;
+    font-size: 17px !important;
+  }
+  .run .right p {
+    margin-top: 6px !important;
+    font-size: 17px !important;
+  }
+}
+@container (max-width:480px) {
+  #company-slide .still {
+    height: 46% !important;
+    object-position: 90% 50%;
+  }
+  #careers-slide .still {
+    height: 48% !important;
+    object-position: 92% 50%;
+  }
+}
+.right h2 {
+  text-wrap: balance;
+}
+.probe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.lv {
+  height: 100vh;
+  height: 100lvh;
+}
+.sv {
+  height: 100vh;
+  height: 100svh;
+}
+.stops {
+  display: none;
+}
+.run .stops {
+  display: block;
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.stops i {
+  position: absolute;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  top: calc(var(--step, 0px) * var(--n));
+}
+.snap .stops i {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.snap footer {
+  scroll-snap-align: end;
+}
+.run .picks {
+  bottom: calc(34px + var(--chin, 0px)) !important;
+}
+.run.tall .right {
+  top: auto !important;
+  bottom: calc(clamp(28px, 5vh, 72px) + var(--chin, 0px)) !important;
+}
+.run .sheet {
+  max-height: calc(100% - var(--chin, 0px)) !important;
+}
+.open .picks {
+  display: none !important;
+}
+@media (max-height: 440px) {
+  header {
+    padding-top: 10px !important;
+  }
+  .sheet {
+    padding-top: 74px !important;
+    padding-bottom: 14px !important;
+  }
+  .sheet a {
+    padding: 7px 0 !important;
+    font-size: 30px !important;
+  }
+  .sheet a:last-child {
+    min-height: 46px !important;
+    font-size: 18px !important;
+  }
+}
+.btn {
+  transition: background-color 0.18s;
+}
+.btn:hover {
+  background: var(--c5) !important;
+  color: #fffffe !important;
+}
+.menu a {
+  transition:
+    color 0.18s,
+    background-color 0.18s;
+}
+.menu a:last-child:hover {
+  background: var(--c6) !important;
+  color: #fffffe !important;
+}
+.menu .jobs:hover {
+  border-color: var(--c2) !important;
+}
+@media (max-height: 440px) {
+  .sheet {
+    flex-flow: row wrap !important;
+    align-content: flex-start !important;
+    column-gap: 12px !important;
+  }
+  .sheet a {
+    flex: 0 0 100% !important;
+  }
+  .sheet .jobs,
+  .sheet a:last-child {
+    flex: 0 0 calc(50% - 6px) !important;
+    box-sizing: border-box !important;
+    min-height: 48px !important;
+    margin-top: clamp(6px, calc(100vh - 264px), 16px) !important;
+    padding: 0 !important;
+    font-size: 18px !important;
+  }
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--c2);
+  outline-offset: 4px;
+  border-radius: 1px;
+}
+.down {
+  animation: down 2.8s ease-in-out infinite;
+}
+@keyframes down {
+  0%,
+  55%,
+  100% {
+    transform: none;
+  }
+  28% {
+    transform: translateY(4px);
+  }
+}
+.hint:hover {
+  color: var(--c2) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .down {
+    animation: none;
+  }
+}
+.run .hint {
+  pointer-events: auto;
+  bottom: calc(26px + var(--chin, 0px)) !important;
+}
+.hint {
+  margin-left: -14px !important;
+  padding: 0 14px !important;
+  background: var(--c7);
+}
+.stops .two {
+  display: none;
+}
+.right p {
+  text-wrap: balance !important;
+}
+/* while a long section scrolls, its words pass behind the menu */
+.run header::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 -12px 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--c8);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  -webkit-mask-image: linear-gradient(#000 82%, transparent);
+  mask-image: linear-gradient(#000 82%, transparent);
+  opacity: 0;
+  transition: opacity 0.22s;
+}
+.run.panned header::before {
+  opacity: 1;
+}
+/* and pieces on their way never pass behind it */
+.run.moving:not(.panned) header::before {
+  opacity: 1;
+  inset: 0 0 -22px 0;
+  background: linear-gradient(var(--c0) 76%, var(--c3));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+/* upright screens: the words start under the menu, the picture stands below them */
+.run.tall .in {
+  margin: 0 !important;
+}
+@media (max-height: 810px) {
+  .tall .hint {
+    display: inline-flex !important;
+    bottom: calc(14px + var(--chin, 0px)) !important;
+  }
+}
+.tall .intro {
+  width: min(520px, 88cqw) !important;
+}
+.run.tall.short .mid p {
+  font-size: clamp(16px, calc(var(--vh) * 2.5), 17px) !important;
+}
+.run.tall.short .right p {
+  font-size: clamp(16px, calc(var(--vh) * 2.5), 17px) !important;
+}
+.run.tall .ways {
+  gap: clamp(6px, 1.4vh, 14px) 48px !important;
+  margin-top: clamp(14px, 2.4vh, 24px) !important;
+}
+@container (max-width:520px) {
+  .ways {
+    flex-direction: column;
+  }
+  .run.tall .opening h1 {
+    font-size: min(9.2vw, 44px) !important;
+  }
+}
+@media (max-height: 440px) {
+  .run .right .ways {
+    margin-top: 10px !important;
+    gap: 2px 28px !important;
+  }
+  .run .right .ways div {
+    margin-top: 0 !important;
+  }
+  .run .right .ways a {
+    min-height: 34px !important;
+  }
+}
+/* still pictures on a phone or a tablet: words first, then the picture, each section as long as it needs to be */
+@container (max-width:1000px) {
+  :not(.run) > div > .stage .panel {
+    display: flex;
+    flex-direction: column;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  :not(.run) > div > .stage .panel > .say {
+    position: relative !important;
+    inset: auto !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+    bottom: auto !important;
+    width: auto !important;
+    max-width: 680px;
+    padding: 72px clamp(20px, 4.45cqw, 64px) 8px !important;
+  }
+  :not(.run) > div > .stage .panel[data-say='0'] > .say {
+    padding-top: 112px !important;
+  }
+  :not(.run) > div > .stage [data-words] {
+    position: relative !important;
+    left: 0 !important;
+    top: 0 !important;
+  }
+  :not(.run) > div > .stage .hint {
+    position: relative !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    display: inline-flex !important;
+    margin-top: 14px;
+  }
+  :not(.run) > #top > .stage .panel > .still {
+    position: relative !important;
+    inset: auto !important;
+    order: 2;
+    top: 0 !important;
+    height: min(104cqw, 520px) !important;
+    object-position: 86% 50% !important;
+    -webkit-mask-image: linear-gradient(transparent, #000 12%);
+    mask-image: linear-gradient(transparent, #000 12%);
+  }
+  :not(.run) > #top > .stage #contact.panel > .still {
+    height: min(84cqw, 430px) !important;
+    object-position: 4% 50% !important;
+  }
+  :not(.run) > div > .stage .in {
+    margin: 0 !important;
+  }
+}
+.run .bar::before {
+  opacity: 1 !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+.hero h2 + p {
+  max-width: 21em !important;
+}
+.first h2 + p {
+  max-width: 23em !important;
+}
+@media (max-height: 840px) {
+  @container (max-width:520px) {
+    .run.tall .hero h2 + p {
+      font-size: clamp(16.5px, 4.24vw, 18.5px) !important;
+      line-height: 1.36 !important;
+    }
+  }
+}
+@media (max-height: 700px) {
+  .run.tall .hero h2 + p {
+    font-size: clamp(15.5px, 4.24vw, 17.5px) !important;
+    line-height: 1.34 !important;
+  }
+}
+/* the button and the link beside it keep to one row on a phone */
+.run.tall .panel .hero {
+  width: calc(100cqw - 2 * clamp(20px, 4.45cqw, 64px)) !important;
+}
+@container (max-width:760px) {
+  .panel .hero .cta {
+    gap: 4px clamp(12px, 3.4cqw, 24px) !important;
+  }
+  .panel .hero .cta a {
+    font-size: clamp(15px, 4.1cqw, 18px) !important;
+  }
+  .panel .hero .cta .btn {
+    padding: 0 clamp(13px, calc(13px + (100cqw - 360px) * 0.12), 30px) !important;
+  }
+}
+@container (max-width:340px) {
+  .panel .hero .cta {
+    gap: 4px 9px !important;
+  }
+  .panel .hero .cta a {
+    font-size: 13.5px !important;
+  }
+  .panel .hero .cta .btn {
+    padding: 0 8px !important;
+  }
+}
+@container (min-width:761px) and (max-width:1140px) {
+  .panel .hero .cta {
+    gap: 10px 18px !important;
+  }
+  .panel .hero .cta a {
+    font-size: 17.5px !important;
+  }
+  .panel .hero .cta .btn {
+    padding: 0 22px !important;
+  }
+}
+@media (max-height: 440px) {
+  .run:not(.tall) .panel .hero .cta {
+    gap: 4px 14px !important;
+    flex-wrap: nowrap;
+  }
+  .run:not(.tall) .panel .hero .cta a {
+    min-height: 42px !important;
+    font-size: 15.5px !important;
+    white-space: nowrap;
+  }
+  .run:not(.tall) .panel .hero .cta .btn {
+    padding: 0 15px !important;
+  }
+  .run:not(.tall) .panel .hero h2 + p {
+    max-width: 17.6em !important;
+  }
+  .run:not(.tall) #capabilities-slide .hero,
+  .run:not(.tall) #company-slide .hero {
+    width: calc(58.5vw - 40px) !important;
+  }
+  .run:not(.tall) #capabilities-slide .hero h2 + p {
+    max-width: none !important;
+  }
+  .run:not(.tall) .first h2 {
+    font-size: min(calc((56vw - 40px) / 15.2), 30px) !important;
+    white-space: nowrap;
+  }
+  .run:not(.tall) .first h2 .up {
+    display: none;
+  }
+  .run:not(.tall) .first h2 .side {
+    display: inline;
+  }
+  .run:not(.tall) .panel .hero .cta {
+    margin-top: 12px !important;
+  }
+}
+@media (max-height: 440px) {
+  .run:not(.tall) #company-slide .hero h2 {
+    font-size: clamp(28px, 10.6vh, 42px) !important;
+  }
+}
+@media (max-height: 350px) {
+  .run:not(.tall) #company-slide .hero h2 + p {
+    font-size: 15.5px !important;
+    line-height: 1.28 !important;
+  }
+}
+@media (max-height: 326px) {
+  .run:not(.tall) #capabilities-slide .hero h2 + p,
+  .run:not(.tall) #company-slide .hero h2 + p {
+    font-size: 15px !important;
+    line-height: 1.24 !important;
+  }
+  .run:not(.tall) .panel .hero .cta {
+    margin-top: 8px !important;
+  }
+  .run:not(.tall) .panel .hero .cta a {
+    min-height: 38px !important;
+  }
+}
+@media (max-height: 300px) {
+  .run:not(.tall) #careers-slide .hero h2 {
+    font-size: min(4.1vw, 24px) !important;
+  }
+  .run:not(.tall) .panel .hero h2 + p,
+  .run:not(.tall) #capabilities-slide .hero h2 + p,
+  .run:not(.tall) #company-slide .hero h2 + p {
+    margin-top: 5px !important;
+    font-size: 14px !important;
+    line-height: 1.24 !important;
+  }
+  .run:not(.tall) .panel .hero .cta {
+    margin-top: 7px !important;
+  }
+  .run:not(.tall) .panel .hero .cta a {
+    min-height: 36px !important;
+    font-size: 14px !important;
+  }
+  .run:not(.tall) .panel .hero .cta {
+    flex-wrap: nowrap !important;
+    gap: 0 12px !important;
+  }
+  .run:not(.tall) .panel .hero .cta .btn {
+    padding: 0 11px !important;
+  }
+}
+.side {
+  display: none;
+}
+/* still pictures on a phone or a tablet */
+@container (max-width:1000px) {
+  :not(.run) > #top > .stage #careers-slide.panel > .still {
+    object-position: 98% 50% !important;
+  }
+  :not(.run) > #top > .stage #company-slide.panel > .still {
+    object-position: 90% 50% !important;
+  }
+}
+@container (max-width:1000px) {
+  :not(.run) > div > .stage .slide > .hero {
+    padding-top: 44px !important;
+  }
+  :not(.run) > div > .stage #capabilities-slide > .hero {
+    padding-top: 112px !important;
+  }
+}
+:root,
+.day {
+  --ink: #0b0b0c;
+  --hover: var(--c2);
+  --c0: #e5e5e7;
+  --c1: #0b0b0c;
+  --c2: #0d4c92;
+  --c3: rgba(229, 229, 231, 0);
+  --c4: #ffffff;
+  --c5: #093a70;
+  --c6: #0d4c92;
+  --c7: rgba(229, 229, 231, 0.93);
+  --c8: rgba(240, 241, 243, 0.9);
+  --c9: #4b5866;
+  --c10: #b9bec4;
+  --c11: #ffffff;
+  --c12: #3f4a56;
+  --c13: #c2c6cb;
+  --l14: #7c828a;
+  --l15: #0d4c92;
+  --l16: #093a70;
+  --l17: #052344;
+  --l18: #aeb5bd;
+  --l19: #8a9199;
+  --l20: #5f666e;
+  --l21: #d3d7db;
+  --l22: #a6acb3;
+  --l23: #767d85;
+  --l24: #ffffff;
+  --l25: #c9cdd2;
+  --l26: #8f959c;
+  --c27: #a3a9b0;
+  --c28: rgba(229, 229, 231, 0.86);
+  --c29: rgba(11, 11, 12, 0.17);
+  --c30: rgba(229, 229, 231, 0.82);
+  --c31: #cfd3d8;
+}
+.night {
+  color-scheme: dark;
+  --ink: #f0f2f4;
+  --hover: var(--c2);
+  --c0: #14171b;
+  --c1: #f0f2f4;
+  --c2: #82b7f2;
+  --c3: rgba(20, 23, 27, 0);
+  --c4: #0b0d10;
+  --c5: #3476cc;
+  --c6: #2a6dc0;
+  --c7: rgba(20, 23, 27, 0.93);
+  --c8: rgba(24, 28, 33, 0.9);
+  --c9: #9ba6b2;
+  --c10: #4a535e;
+  --c11: #1d2228;
+  --c12: #b1bac4;
+  --c13: #3a414a;
+  --l14: #050608;
+  --l15: #1f68c8;
+  --l16: #184f98;
+  --l17: #0e305c;
+  --l18: #838791;
+  --l19: #676b73;
+  --l20: #484a50;
+  --l21: #b8bcc6;
+  --l22: #91959c;
+  --l23: #67696f;
+  --l24: #e5e7ec;
+  --l25: #b7b9bd;
+  --l26: #838487;
+  --c27: #606a75;
+  --c28: rgba(20, 23, 27, 0.86);
+  --c29: rgba(0, 0, 0, 0.55);
+  --c30: rgba(20, 23, 27, 0.82);
+  --c31: #3a414a;
+}
+.flip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  margin: 0 -8px 0 -10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+.flip svg {
+  transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+.flip[aria-pressed='true'] svg {
+  transform: rotateY(180deg);
+}
+@media (hover: hover) {
+  .flip:hover {
+    color: var(--hover);
+  }
+}
+.run .flip {
+  transition: opacity 0.4s;
+}
+.run.reading .flip {
+  opacity: 0.3;
+}
+header > .flip {
+  display: none;
+  margin: 0 -6px 0 auto;
+}
+:not(.run) > #top .flip {
+  display: none !important;
+}
+@container (max-width:859px) {
+  header > .flip {
+    display: inline-flex;
+  }
+}
+.turning * {
+  transition: none !important;
+}
+.turning .flip svg {
+  transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1) !important;
+}
+.turning .inked {
+  color: transparent !important;
+  background-image: radial-gradient(
+    circle at var(--x) var(--y),
+    var(--to, var(--new)) calc(var(--R) - var(--B) * 0.62),
+    var(--from, var(--old)) calc(var(--R) - var(--B) * 0.38)
+  ) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+}
+.turning.turning.run header::before {
+  background: radial-gradient(
+    circle at var(--x) var(--y),
+    var(--to, var(--new)) calc(var(--R) - var(--B) * 0.62),
+    var(--from, var(--old)) calc(var(--R) - var(--B) * 0.38)
+  ) !important;
+  -webkit-mask-image: linear-gradient(#000 76%, transparent) !important;
+  mask-image: linear-gradient(#000 76%, transparent) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.turning.turning.run .veil {
+  background: radial-gradient(
+    circle at var(--x) var(--y),
+    var(--to, var(--new)) calc(var(--R) - var(--B) * 0.62),
+    var(--from, var(--old)) calc(var(--R) - var(--B) * 0.38)
+  );
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 96px), rgba(0, 0, 0, 0.86) calc(100% - 66px), transparent);
+  mask-image: linear-gradient(#000 calc(100% - 96px), rgba(0, 0, 0, 0.86) calc(100% - 66px), transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .flip svg {
+    transition: none;
+  }
+}
+</style>
 </head>
-<!--/head-->
+<body>
+<div data-ref="rootRef" style="position: relative; container-type: inline-size; overflow: clip; background: var(--c0); color: var(--c1); font-family: 'Public Sans', 'Helvetica Neue', Arial, sans-serif">
+  <div data-ref="trackRef" id="top" style="position: relative">
+    <div class="stops" aria-hidden="true"><i style="--n: 0"></i><i style="--n: 1"></i></div><b class="probe lv" aria-hidden="true"></b><b class="probe sv" aria-hidden="true"></b>
+    <div data-ref="stageRef" class="stage" style="position: relative; isolation: isolate; background: var(--c0)">
+      <canvas data-ref="filmRef" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 900px; display: block"></canvas>
 
-<body class="homepage">
+      <nav class="sheet" id="sheet" aria-label="Menu" style="display: none; position: absolute; left: 0; right: 0; top: 0; z-index: 3; box-sizing: border-box; height: 100%; max-height: 100vh; flex-direction: column; padding: 104px clamp(20px, 4.45cqw, 64px) 30px; background: var(--c0)">
+        <a href="capabilities.html" style="padding: 13px 0; font-size: clamp(38px, 11.5cqw, 64px); line-height: 1; font-weight: 750; letter-spacing: -0.04em; color: var(--c1); text-decoration: none">Capabilities</a>
+        <a href="company.html" style="padding: 13px 0; font-size: clamp(38px, 11.5cqw, 64px); line-height: 1; font-weight: 750; letter-spacing: -0.04em; color: var(--c1); text-decoration: none">Company</a>
+        <a href="careers.html" style="padding: 13px 0; font-size: clamp(38px, 11.5cqw, 64px); line-height: 1; font-weight: 750; letter-spacing: -0.04em; color: var(--c1); text-decoration: none">Careers</a>
+        <a class="jobs" href="https://bestgateengineering.applytojob.com/apply/jobs/" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 56px; margin-top: auto; border: 2px solid var(--c1); color: var(--c1); font-size: 20px; font-weight: 650; text-decoration: none">View open roles</a>
+        <a href="#contact" style="display: flex; align-items: center; justify-content: center; min-height: 60px; margin-top: 12px; background: var(--c1); color: var(--c4); font-size: 20px; font-weight: 650; text-decoration: none">Contact us</a>
+      </nav>
 
-    <header id="header">
-        <div class="top-bar" data-speed="5" data-type="background">
-            <div class="container">
-                <div class="row">
-                    <div class="col-sm-12 col-xs-12">
-                        <div class="social">
-                            <ul class="social-share">
-                                <li><a href="https://www.twitter.com/bestgateeng"><i class="fa fa-twitter"></i></a></li>
-                                <li><a href="https://www.linkedin.com/company/bestgate-engineering"><i class="fa fa-linkedin"></i></a></li>
-                                <li><a href="https://www.github.com/bestgateeng"><i class="fa fa-github"></i></a></li>
-                            </ul>
-                            <!-- <div class="search">
-                                <form role="form">
-                                    <input type="text" class="search-form" autocomplete="off" placeholder="Search">
-                                    <i class="fa fa-search"></i>
-                                </form>
-                           </div> -->
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!--/.container-->
-        </div>
-        <!--/.top-bar-->
-
-        <nav class="navbar navbar-inverse" role="banner">
-            <div class="container">
-                <div class="navbar-header">
-                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-                        <span class="sr-only">Toggle navigation</span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                    </button>
-                    <a class="navbar-brand" href="index.html"><img src="images/bestgatelogo1.png" alt="logo"></a>
-                </div>
-
-                <div class="collapse navbar-collapse navbar-right">
-                    <ul class="nav navbar-nav">
-                        <li class="active"><a href="index.html">Home</a></li>
-                        <li><a href="about-us.html">About Us</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="careers.html">Careers</a></li>
-                        <li><a href="contact-us.html">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-            <!--/.container-->
+      <header class="bar" style="position: absolute; inset: 0 0 auto 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 14px 40px; padding: 24px clamp(20px, 4.45cqw, 64px) 0">
+        <a href="#top" class="logo" aria-label="Bestgate Engineering, home" style="display: flex; align-items: center; gap: 11px; min-height: 48px; text-decoration: none; color: var(--c1)">
+          <svg width="50.88" height="52" viewBox="-3.75 -21.24 43.47 44.43" aria-hidden="true" style="flex: none; overflow: visible"><path fill="var(--l14)" d="M16.08 -15.72l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.43 -11.31l3.55 -3.37 3.55 3.37 -3.55 3.37zM21.05 -11.55l3.1 -2.94 3.1 2.94 -3.1 2.94zM6.78 -6.89l3.55 -3.37 3.55 3.37 -3.55 3.37zM16.4 -7.14l3.1 -2.94 3.1 2.94 -3.1 2.94zM26.02 -7.38l2.65 -2.52 2.65 2.52 -2.65 2.52zM2.13 -2.47l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.75 -2.72l3.1 -2.94 3.1 2.94 -3.1 2.94zM21.37 -2.96l2.65 -2.52 2.65 2.52 -2.65 2.52zM30.99 -3.21l2.2 -2.09 2.2 2.09 -2.2 2.09zM-2.52 1.95l3.55 -3.37 3.55 3.37 -3.55 3.37zM7.1 1.7l3.1 -2.94 3.1 2.94 -3.1 2.94zM16.72 1.45l2.65 -2.52 2.65 2.52 -2.65 2.52zM26.34 1.21l2.2 -2.09 2.2 2.09 -2.2 2.09zM35.92 .99l1.8 -1.71 1.8 1.71 -1.8 1.71zM2.13 6.36l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.75 6.12l3.1 -2.94 3.1 2.94 -3.1 2.94zM21.37 5.87l2.65 -2.52 2.65 2.52 -2.65 2.52zM30.99 5.62l2.2 -2.09 2.2 2.09 -2.2 2.09zM6.78 10.78l3.55 -3.37 3.55 3.37 -3.55 3.37zM16.4 10.54l3.1 -2.94 3.1 2.94 -3.1 2.94zM26.02 10.29l2.65 -2.52 2.65 2.52 -2.65 2.52zM11.43 15.2l3.55 -3.37 3.55 3.37 -3.55 3.37zM21.05 14.95l3.1 -2.94 3.1 2.94 -3.1 2.94zM16.08 19.62l3.55 -3.37 3.55 3.37 -3.55 3.37z"></path><g class="up"><path fill="var(--l15)" d="M15.05 -17.67l3.55 -3.37 3.55 3.37 -3.55 3.37zM10.4 -13.25l3.55 -3.37 3.55 3.37 -3.55 3.37zM5.75 -8.84l3.55 -3.37 3.55 3.37 -3.55 3.37zM1.1 -4.42l3.55 -3.37 3.55 3.37 -3.55 3.37zM-3.55 0l3.55 -3.37 3.55 3.37 -3.55 3.37zM1.1 4.42l3.55 -3.37 3.55 3.37 -3.55 3.37zM5.75 8.84l3.55 -3.37 3.55 3.37 -3.55 3.37zM10.4 13.25l3.55 -3.37 3.55 3.37 -3.55 3.37zM15.05 17.67l3.55 -3.37 3.55 3.37 -3.55 3.37z"></path><path fill="var(--l16)" d="M15.05 -17.67l3.55 3.37v1.37l-3.55 -3.37zM10.4 -13.25l3.55 3.37v1.37l-3.55 -3.37zM5.75 -8.84l3.55 3.37v1.37l-3.55 -3.37zM1.1 -4.42l3.55 3.37v1.37l-3.55 -3.37zM-3.55 0l3.55 3.37v1.37l-3.55 -3.37zM1.1 4.42l3.55 3.37v1.37l-3.55 -3.37zM5.75 8.84l3.55 3.37v1.37l-3.55 -3.37zM10.4 13.25l3.55 3.37v1.37l-3.55 -3.37zM15.05 17.67l3.55 3.37v1.37l-3.55 -3.37z"></path><path fill="var(--l17)" d="M18.6 -14.3l3.55 -3.37v1.37l-3.55 3.37zM13.95 -9.88l3.55 -3.37v1.37l-3.55 3.37zM9.3 -5.46l3.55 -3.37v1.37l-3.55 3.37zM4.65 -1.05l3.55 -3.37v1.37l-3.55 3.37zM0 3.37l3.55 -3.37v1.37l-3.55 3.37zM4.65 7.79l3.55 -3.37v1.37l-3.55 3.37zM9.3 12.21l3.55 -3.37v1.37l-3.55 3.37zM13.95 16.62l3.55 -3.37v1.37l-3.55 3.37zM18.6 21.04l3.55 -3.37v1.37l-3.55 3.37z"></path><path fill="var(--l18)" d="M20.15 -13.25l3.1 -2.94 3.1 2.94 -3.1 2.94zM15.5 -8.84l3.1 -2.94 3.1 2.94 -3.1 2.94zM10.85 -4.42l3.1 -2.94 3.1 2.94 -3.1 2.94zM6.2 0l3.1 -2.94 3.1 2.94 -3.1 2.94zM10.85 4.42l3.1 -2.94 3.1 2.94 -3.1 2.94zM15.5 8.84l3.1 -2.94 3.1 2.94 -3.1 2.94zM20.15 13.25l3.1 -2.94 3.1 2.94 -3.1 2.94z"></path><path fill="var(--l19)" d="M20.15 -13.25l3.1 2.94v1.2l-3.1 -2.94zM15.5 -8.84l3.1 2.94v1.2l-3.1 -2.94zM10.85 -4.42l3.1 2.94v1.2l-3.1 -2.94zM6.2 0l3.1 2.94v1.2l-3.1 -2.94zM10.85 4.42l3.1 2.94v1.2l-3.1 -2.94zM15.5 8.84l3.1 2.94v1.2l-3.1 -2.94zM20.15 13.25l3.1 2.94v1.2l-3.1 -2.94z"></path><path fill="var(--l20)" d="M23.25 -10.31l3.1 -2.94v1.2l-3.1 2.94zM18.6 -5.89l3.1 -2.94v1.2l-3.1 2.94zM13.95 -1.47l3.1 -2.94v1.2l-3.1 2.94zM9.3 2.94l3.1 -2.94v1.2l-3.1 2.94zM13.95 7.36l3.1 -2.94v1.2l-3.1 2.94zM18.6 11.78l3.1 -2.94v1.2l-3.1 2.94zM23.25 16.2l3.1 -2.94v1.2l-3.1 2.94z"></path><path fill="var(--l21)" d="M25.25 -8.84l2.65 -2.52 2.65 2.52 -2.65 2.52zM20.6 -4.42l2.65 -2.52 2.65 2.52 -2.65 2.52zM15.95 0l2.65 -2.52 2.65 2.52 -2.65 2.52zM20.6 4.42l2.65 -2.52 2.65 2.52 -2.65 2.52zM25.25 8.84l2.65 -2.52 2.65 2.52 -2.65 2.52z"></path><path fill="var(--l22)" d="M25.25 -8.84l2.65 2.52v1.03l-2.65 -2.52zM20.6 -4.42l2.65 2.52v1.03l-2.65 -2.52zM15.95 0l2.65 2.52v1.03l-2.65 -2.52zM20.6 4.42l2.65 2.52v1.03l-2.65 -2.52zM25.25 8.84l2.65 2.52v1.03l-2.65 -2.52z"></path><path fill="var(--l23)" d="M27.9 -6.32l2.65 -2.52v1.03l-2.65 2.52zM23.25 -1.9l2.65 -2.52v1.03l-2.65 2.52zM18.6 2.52l2.65 -2.52v1.03l-2.65 2.52zM23.25 6.94l2.65 -2.52v1.03l-2.65 2.52zM27.9 11.35l2.65 -2.52v1.03l-2.65 2.52z"></path><path fill="var(--l24)" d="M30.35 -4.42l2.2 -2.09 2.2 2.09 -2.2 2.09zM25.7 0l2.2 -2.09 2.2 2.09 -2.2 2.09zM35.4 0l1.8 -1.71 1.8 1.71 -1.8 1.71zM30.35 4.42l2.2 -2.09 2.2 2.09 -2.2 2.09z"></path><path fill="var(--l25)" d="M30.35 -4.42l2.2 2.09v.85l-2.2 -2.09zM25.7 0l2.2 2.09v.85l-2.2 -2.09zM35.4 0l1.8 1.71v.7l-1.8 -1.71zM30.35 4.42l2.2 2.09v.85l-2.2 -2.09z"></path><path fill="var(--l26)" d="M32.55 -2.33l2.2 -2.09v.85l-2.2 2.09zM27.9 2.09l2.2 -2.09v.85l-2.2 2.09zM37.2 1.71l1.8 -1.71v.7l-1.8 1.71zM32.55 6.51l2.2 -2.09v.85l-2.2 2.09z"></path></g></svg>
+          <span style="font-size: 24px; line-height: 0.93; font-weight: 750; letter-spacing: -0.045em">Bestgate<br>Engineering</span>
+        </a>
+        <nav aria-label="Main" class="menu" style="display: flex; align-items: center; gap: 8px 34px; flex-wrap: wrap; font-size: 17px; font-weight: 550">
+          <a href="capabilities.html" style="color: var(--c1); text-decoration: none; padding: 12px 0">Capabilities</a>
+          <a href="company.html" style="color: var(--c1); text-decoration: none; padding: 12px 0">Company</a>
+          <a href="careers.html" style="color: var(--c1); text-decoration: none; padding: 12px 0">Careers</a>
+          <button type="button" class="flip" aria-pressed="false" aria-label="Dark mode"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1.8L24.2 13 13 24.2 1.8 13Z" fill="none" stroke="currentColor" stroke-width="2.2"></path><path d="M13 1.8V24.2L1.8 13Z" fill="currentColor"></path></svg></button>
+          <a class="jobs" href="https://bestgateengineering.applytojob.com/apply/jobs/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 42px; margin-left: 6px; padding: 0 20px; border: 2px solid var(--c1); color: var(--c1); font-weight: 650; text-decoration: none">View open roles</a>
+          <a href="#contact" style="display: inline-flex; align-items: center; min-height: 46px; margin-left: -22px; padding: 0 22px; background: var(--c1); color: var(--c4); font-weight: 650; text-decoration: none">Contact us</a>
         </nav>
-        <!--/nav-->
+        <button type="button" class="flip" aria-pressed="false" aria-label="Dark mode"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1.8L24.2 13 13 24.2 1.8 13Z" fill="none" stroke="currentColor" stroke-width="2.2"></path><path d="M13 1.8V24.2L1.8 13Z" fill="currentColor"></path></svg></button>
+        <button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="sheet" style="display: none; flex-direction: column; justify-content: center; gap: 6px; width: 48px; height: 48px; margin-right: -10px; padding: 0 11px; border: 0; background: none; color: inherit; cursor: pointer"><span style="display: block; height: 2.5px; background: currentColor"></span><span style="display: block; height: 2.5px; background: currentColor"></span></button>
+      </header>
 
-    </header>
-    <!--/header-->
-
-    <section id="main-slider" class="no-margin">
-        <div class="carousel slide">
-            <!-- Carousel indicators -->
-            <ol class="carousel-indicators">
-                <li data-target="#main-slider" data-slide-to="0" class="active"></li>
-                <li data-target="#main-slider" data-slide-to="1"></li>
-                <li data-target="#main-slider" data-slide-to="2"></li>
-            </ol>
-
-            <!-- Carousel items -->
-            <div class="carousel-inner">
-
-                <!-- Item -->
-                <div class="item" style="background-image: url(images/slider/birds.jpg)">
-                    <div class="container">
-                        <div class="row slide-margin">
-                            <div class="col-sm-6">
-                                <div class="carousel-content">
-                                    <h1 class="animation animated-item-1">Join our flock</h1>
-                                    <h2 class="animation animated-item-2">We're after some great engineers. Come find out why you should be interested.</h2>
-                                    <a class="btn-slide animation animated-item-3" href="careers.html">Read More</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!--/.item-->
-
-                <!-- Item-->
-                <div class="item active" style="background-image: url(images/slider/code.jpg)">
-                    <div class="container">
-                        <div class="row slide-margin">
-                            <div class="col-sm-6">
-                                <div class="carousel-content">
-                                    <h1 class="animation animated-item-1">Professional Services</h1>
-                                    <h2 class="animation animated-item-2">Software and systems development over many domains and tech stacks.</h2>
-                                    <a class="btn-slide animation animated-item-3" href="services.html">Read More</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!--/.item-->
-
-                <!-- Item -->
-                <div class="item" style="background-image: url(images/slider/street-artists.jpg)">
-                    <div class="container">
-                        <div class="row slide-margin">
-                            <div class="col-sm-6">
-                                <div class="carousel-content">
-                                    <h1 class="animation animated-item-1">Who are we?</h1>
-                                    <h2 class="animation animated-item-2">Where we are from, where we are now, and where we are heading.</h2>
-                                    <a class="btn-slide animation animated-item-3" href="about-us.html">Read More</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!--/.item-->
-
-            </div>
-            <!--/.carousel-inner-->
+      <main>
+      <h1 class="vh">Bestgate Engineering</h1>
+      <section class="panel slide" data-slide="0" id="capabilities-slide" aria-roledescription="slide" aria-label="1 of 3" style="position: relative; height: 880px; background: var(--c0)">
+        <img class="still" loading="lazy" src="img/home-gyroscope.webp" alt="A gyroscope built from small tiles. White, black and gray rings turn inside one another on a dark base, and the Bestgate mark stays still at the center." style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+        <div class="say mid hero first" style="position: absolute; z-index: 2; left: clamp(20px, 4.45cqw, 64px); top: 84px; bottom: 96px; width: min(760px, 44cqw); display: flex; flex-direction: column; justify-content: center; align-items: flex-start">
+          <h2 tabindex="-1" style="outline: none; margin: 0; font-size: min(clamp(38px, 5.15cqw, 92px), calc(11.4vh - 24px)); line-height: 0.94; font-weight: 750; letter-spacing: -0.045em">Software <br class="wide">and systems <br class="up">engineering <br class="side">for <br class="up">national security.</h2>
+          <p style="margin: 24px 0 0; max-width: 19em; font-size: clamp(20px, 1.75cqw, 30px); line-height: 1.38; font-weight: 500; text-wrap: balance">We develop software, build data platforms, and operate <span style="white-space: nowrap">large-scale</span> computing environments for the U.S. Intelligence Community and the Department of Defense.</p>
+          <div class="cta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin: 30px 0 0"><a class="btn" href="https://bestgateengineering.applytojob.com/apply/jobs/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 30px; background: var(--c6); color: #fffffe; font-size: 20px; font-weight: 650; text-decoration: none">View open roles</a><a href="capabilities.html" style="display: inline-flex; align-items: center; min-height: 48px; font-size: 20px; font-weight: 550; color: var(--c1)">Explore our capabilities</a></div>
         </div>
-        <!--/.carousel-->
-
-        <!-- Carousel nav buttons (prev and next) -->
-        <a class="prev hidden-xs" href="#main-slider" data-slide="prev">
-            <i class="fa fa-chevron-left"></i>
-        </a>
-        <a class="next hidden-xs" href="#main-slider" data-slide="next">
-            <i class="fa fa-chevron-right"></i>
-        </a>
-    </section>
-    <!--/#main-slider-->
-
-    <div class="bottom-bar"></div>
-
-    <footer id="footer" data-speed="5" data-type="background">
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-6">
-                    &copy; 2016 <a target="_blank" href="https://www.bestgateeng.com/">Bestgate Engineering</a>
-                </div>
-                <div class="col-sm-6">
-                    <ul class="pull-right">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about-us.html">About</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="careers.html">Careers</a></li>
-                        <li><a href="contact-us.html">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
+      </section>
+      <section class="panel slide" data-slide="1" id="company-slide" aria-roledescription="slide" aria-label="2 of 3" style="position: relative; height: 880px; background: var(--c0)">
+        <img class="still" loading="lazy" src="img/home-engineers.webp" alt="Two engineers built from small tiles stand at a table and build a model of a computer system on its plan. One sets down a server rack while the other places the top of a network. A data store stands between them." style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+        <div class="say mid hero" style="position: absolute; z-index: 2; left: clamp(20px, 4.45cqw, 64px); top: 84px; bottom: 96px; width: min(760px, 44cqw); display: flex; flex-direction: column; justify-content: center; align-items: flex-start">
+          <h2 tabindex="-1" style="outline: none; margin: 0; font-size: min(clamp(44px, 6.35cqw, 110px), calc(14vh - 34px)); line-height: 0.94; font-weight: 750; letter-spacing: -0.045em">More <br class="wide">about us.</h2>
+          <p style="margin: 24px 0 0; max-width: 19em; font-size: clamp(20px, 1.75cqw, 30px); line-height: 1.38; font-weight: 500; text-wrap: balance">Learn about the company, its history, and leadership.</p>
+          <div class="cta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin: 30px 0 0"><a class="btn" href="company.html" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 30px; background: var(--c6); color: #fffffe; font-size: 20px; font-weight: 650; text-decoration: none">Meet the team</a></div>
         </div>
-    </footer>
-    <!--/#footer-->
+      </section>
+      <section class="panel slide" data-slide="2" id="careers-slide" aria-roledescription="slide" aria-label="3 of 3" style="position: relative; height: 880px; background: var(--c0)">
+        <img class="still" loading="lazy" src="img/home-gulls.webp" alt="A flock of white tile gulls standing on the floor, all facing the same way, as one blue gull comes in to land beside them." style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+        <div class="say mid hero" style="position: absolute; z-index: 2; left: clamp(20px, 4.45cqw, 64px); top: 84px; bottom: 96px; width: min(760px, 44cqw); display: flex; flex-direction: column; justify-content: center; align-items: flex-start">
+          <h2 tabindex="-1" style="outline: none; margin: 0; font-size: min(clamp(44px, 6.35cqw, 110px), calc(14vh - 34px)); line-height: 0.94; font-weight: 750; letter-spacing: -0.045em">Come work <br>with us.</h2>
+          <p style="margin: 24px 0 0; max-width: 19em; font-size: clamp(20px, 1.75cqw, 30px); line-height: 1.38; font-weight: 500; text-wrap: balance">Talk with us about our teams, our work, and how we can help you advance your career.</p>
+          <div class="cta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin: 30px 0 0"><a class="btn" href="careers.html" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 30px; background: var(--c6); color: #fffffe; font-size: 20px; font-weight: 650; text-decoration: none">Explore careers</a><a href="https://bestgateengineering.applytojob.com/apply/jobs/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; font-size: 20px; font-weight: 550; color: var(--c1)">View open roles</a></div>
+        </div>
+      </section>
+      <div class="picks" role="group" aria-label="Slides" style="position: absolute; z-index: 3; left: clamp(20px, 4.45cqw, 64px); right: clamp(20px, 4.45cqw, 64px); bottom: 34px; align-items: flex-end; gap: 24px">
+          <button type="button" class="pick" data-pick="0" style="flex: 0 1 190px; min-width: 120px; min-height: 48px; text-align: left; color: var(--c9)"><span style="display: block; height: 3px; background: var(--c10)"><i style="display: block; height: 100%; background: var(--c6)"></i></span><b style="display: block; margin-top: 9px; font-size: 17px; line-height: 1.25; font-weight: 600">Capabilities</b></button>
+          <button type="button" class="pick" data-pick="1" style="flex: 0 1 190px; min-width: 120px; min-height: 48px; text-align: left; color: var(--c9)"><span style="display: block; height: 3px; background: var(--c10)"><i style="display: block; height: 100%; background: var(--c6)"></i></span><b style="display: block; margin-top: 9px; font-size: 17px; line-height: 1.25; font-weight: 600">Company</b></button>
+          <button type="button" class="pick" data-pick="2" style="flex: 0 1 190px; min-width: 120px; min-height: 48px; text-align: left; color: var(--c9)"><span style="display: block; height: 3px; background: var(--c10)"><i style="display: block; height: 100%; background: var(--c6)"></i></span><b style="display: block; margin-top: 9px; font-size: 17px; line-height: 1.25; font-weight: 600">Careers</b></button>
+          <span style="margin-left: auto; display: flex; gap: 8px">
+            <span class="arrows" style="display: flex; gap: 8px"><button type="button" class="step" data-step="-1" aria-label="Previous slide" style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; background: var(--c11); color: var(--c1)"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12.5 3.5 6 10l6.5 6.5"/></svg></button><button type="button" class="step" data-step="1" aria-label="Next slide" style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; background: var(--c11); color: var(--c1)"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7.5 3.5 14 10l-6.5 6.5"/></svg></button></span>
+            <button type="button" class="step" data-stop aria-label="Pause slides" style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; background: var(--c11); color: var(--c1)"><svg class="stop" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5 3.5h3.4v13H5zM11.6 3.5H15v13h-3.4z"/></svg><svg class="go" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.5 3v14l11-7z"/></svg></button>
+          </span>
+      </div>
+      <section class="panel" data-say="3" id="contact" style="position: relative; height: 880px; background: var(--c0)">
+        <img class="still" loading="lazy" src="img/home-mark.webp" alt="The tiles have settled into the Bestgate mark, a diamond of twenty-five squares that fades from blue through gray to white, standing off the floor in hard light." style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+        <div class="say right" style="position: absolute; z-index: 2; right: clamp(20px, 4.45cqw, 64px); top: 34%; width: min(620px, 42cqw)">
+          <h2 tabindex="-1" style="outline: none; margin: 0; font-size: min(clamp(40px, 5.3cqw, 84px), 11.5vh); line-height: 0.96; font-weight: 750; letter-spacing: -0.04em">Let’s talk.</h2>
+          <p style="margin: 20px 0 0; max-width: 26em; font-size: clamp(18px, 1.4cqw, 25px); line-height: 1.46; font-weight: 500; text-wrap: pretty">Have a question about our work, our team, or an opportunity to work together?</p>
+          <dl class="ways" style="display: flex; flex-wrap: wrap; gap: 18px 48px; margin: 30px 0 0">
+            <div><dt style="font-size: clamp(17px, 1.25cqw, 21px); line-height: 1.35; font-weight: 500; color: var(--c12)">Business inquiries</dt><dd style="margin: 0"><a href="mailto:info@bestgateeng.com" style="display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(20px, 1.5cqw, 25px); font-weight: 650; color: var(--c1)">info@bestgateeng.com</a></dd></div>
+            <div><dt style="font-size: clamp(17px, 1.25cqw, 21px); line-height: 1.35; font-weight: 500; color: var(--c12)">Career inquiries</dt><dd style="margin: 0"><a href="mailto:jobs@bestgateeng.com" style="display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(20px, 1.5cqw, 25px); font-weight: 650; color: var(--c1)">jobs@bestgateeng.com</a></dd></div>
+          </dl>
+        </div>
+      </section>
+      </main>
+    </div>
+  </div>
+  <footer style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 40px; padding: 20px clamp(20px, 4.45cqw, 64px) 22px; background: var(--c0); border-top: 1.5px solid var(--c13); font-size: 16px; line-height: 1.45; font-weight: 500; color: var(--c12)">
+    <p style="margin: 0; display: flex; flex-wrap: wrap; gap: 2px 28px"><span>© Bestgate Engineering, LLC</span><span>Annapolis, MD</span></p>
+    <p style="margin: 0; display: flex; flex-wrap: wrap; gap: 0 28px"><a href="https://www.linkedin.com/company/bestgate-engineering" style="display: inline-flex; align-items: center; min-height: 44px; color: var(--c1)">LinkedIn</a><a href="https://www.github.com/bestgateeng" style="display: inline-flex; align-items: center; min-height: 44px; color: var(--c1)">GitHub</a></p>
+  </footer>
+</div>
+<script>
+// A floor of diamonds, a few thousand of them, that starts as static and settles into a signal.
+// Every piece has one cell on the floor. Noise lifts it off that cell; order puts it back.
+class Field {
+  constructor(canvas, opt) {
+    this.cv = canvas;
+    this.o = Object.assign({ shadow: 2048 }, opt || {});
+    const gl = (this.gl = canvas.getContext('webgl2', {
+      antialias: true,
+      alpha: false,
+      preserveDrawingBuffer: true,
+      powerPreference: 'high-performance',
+    }));
+    if (!gl) throw new Error('no webgl2');
+    this.half = !!gl.getExtension('EXT_color_buffer_float') || !!gl.getExtension('EXT_color_buffer_half_float');
+    this.sun = this.norm(this.o.sun || [-0.7, 0.62, -0.36]);
+    this.seed = 20131;
+    this.layout();
+    this.programs();
+    this.buffers();
+    this.targets();
+  }
+  ease(x) {
+    x = Math.max(0, Math.min(1, x));
+    return x * x * (3 - 2 * x);
+  }
+  rnd() {
+    this.seed = (this.seed * 16807) % 2147483647;
+    return this.seed / 2147483647;
+  }
+  norm(a) {
+    const l = Math.hypot(...a) || 1;
+    return a.map((v) => v / l);
+  }
 
-    <script src="js/jquery.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery.prettyPhoto.js"></script>
-    <script src="js/jquery.isotope.min.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/wow.min.js"></script>
+  // ---------------------------------------------------------------- where everything belongs
+  layout() {
+    const q = Math.SQRT1_2,
+      XZ = (u, v) => [(u + v) * q, (u - v) * q],
+      X0 = -46,
+      X1 = 46,
+      Z0 = -40,
+      Z1 = 36;
+    this.box = [X0, Z0, X1, Z1];
+    const floor = [];
+    for (let u = -70; u <= 70; u++)
+      for (let v = -70; v <= 70; v++) {
+        const [x, z] = XZ(u, v);
+        if (x > X0 && x < X1 && z > Z0 && z < Z1) floor.push([x, z]);
+      }
+    const D = (this.data = []),
+      put = (h) => D.push(...h, this.rnd(), this.rnd(), this.rnd(), this.rnd());
+    for (const [x, z] of floor) put([x, z, 0, (x - X0) / (X1 - X0)]);
+    const F = this.figures(XZ),
+      S = (this.S = Math.max(...F.map((f) => f.length))),
+      FN = (this.FN = F.length);
+    this.NF = floor.length;
+    this.N = floor.length + S;
+    this.sizes = F.map((f) => f.length);
+    // neighbors stay neighbors: each figure is filled in the same sweep, so the pieces pour from one into the next
+    const L = F.map((f) =>
+      f
+        .map((c) => [(c.o === undefined ? c[0] : c.o) + (this.rnd() - 0.5) * 9, c])
+        .sort((p, n) => p[0] - n[0])
+        .map((e) => e[1]),
+    );
+    const slot = (list, i) => {
+      const n = list.length;
+      if (n === S) return list[i];
+      const k = Math.floor((i * n) / S),
+        prev = i ? Math.floor(((i - 1) * n) / S) : -1;
+      if (k !== prev) return list[k];
+      const c = list[k],
+        g = this.rnd() * 6.283,
+        d = 3 + this.rnd() * 9,
+        [x, z] = this.snap((c.g ? c.g[0] : c[0]) + Math.cos(g) * d, (c.g ? c.g[1] : c[1]) + Math.sin(g) * d);
+      return [x, z, 0, -1, 0, 0.962, 0, 0];
+    };
+    const E = (this.poses = new Float32Array(S * FN * 8)),
+      blank = [0, 0, 1, 0, 0, 0.8, 0, 0];
+    for (let i = 0; i < S; i++) {
+      const f = L.map((l) => slot(l, i));
+      put([f[0][0], f[0][1], 1, 0]);
+      f.forEach((c, k) =>
+        blank.forEach((v, j) => {
+          E[(k * S + i) * 8 + j] = c[j] === undefined ? v : c[j];
+        }),
+      );
+    }
+  }
 
-    <script type="text/javascript">
-        $('.carousel').carousel()
-    </script>
+  // Every figure is a list of places: x, z, height, color (0 blue, 1 mid gray, 2 light gray, 3 white, 4 charcoal), then four numbers: which way it faces, the size, and two of its own.
+  // c.o orders the pour from the last figure; c.g is where a piece that has no place on the floor would stand.
+  figures(XZ) {
+    const gyro = [],
+      crew = [],
+      gulls = [],
+      mark = [],
+      PI = Math.PI,
+      spot = Field.spot;
+    // the outside of a block, n pieces along each side. It faces 0 +x, 1 -x, 2 +y, 3 -y, 4 +z, 5 -z. k gives the color from the place and the facing; -1 leaves a piece out
+    const box = (out, c, n, p, k, e, o) => {
+      const size = p * (o ? 1.0 : 0.972);
+      for (let d = 0; d < 6; d++) {
+        const a = d >> 1,
+          s = d % 2 ? -1 : 1,
+          b = (a + 1) % 3,
+          g = (a + 2) % 3;
+        for (let i = 0; i < n[b]; i++)
+          for (let j = 0; j < n[g]; j++) {
+            const at = [0, 0, 0];
+            at[a] = s > 0 ? n[a] - 1 : 0;
+            at[b] = i;
+            at[g] = j;
+            const col = typeof k === 'function' ? k(at[0], at[1], at[2], d) : k;
+            if (col < 0) continue;
+            const q = [0, 0, 0];
+            q[a] = s * ((n[a] * p) / 2 - 0.1);
+            q[b] = (i - (n[b] - 1) / 2) * p;
+            q[g] = (j - (n[g] - 1) / 2) * p;
+            const t = [c[0] + q[0], c[2] + q[2], c[1] + q[1], col, d, size, ...e];
+            if (o) {
+              t.g = [o[0], o[1]];
+              t.o = o[0] + q[0] * 0.8;
+            }
+            out.push(t);
+          }
+      }
+    };
+    // a gyroscope: a base, three rings, each hinged to the one outside it, and the mark in the middle. The third number of its own is the part a piece belongs to:
+    // 0 the base, 1 to 3 the rings from the outside in, 4 the mark, 5 the pins between the two outer rings. On a ring a piece faces 10 + its angle (out or in), or 20 + or 30 + its angle (either edge)
+    const TAU = 2 * PI,
+      round = (b, r, z, a, k, f, s) => gyro.push([Math.cos(a) * r, z, Math.sin(a) * r, k, f, s, b, 0]);
+    const ring = (b, r1, r0, w, m, k, z0 = 0) => {
+      const n = Math.round(TAU * r1),
+        s = (TAU * r1) / n,
+        two = (2 * w) / m,
+        q = Math.max(1, Math.round((r1 - r0) / s));
+      for (let i = 0; i < n; i++) {
+        const a = (i / n) * TAU,
+          K = (c, g) => (typeof c === 'function' ? c(i, g) : c);
+        for (let j = 0; j < m; j++) {
+          const z = z0 - w + two * (j + 0.5);
+          round(b, r1 - 0.1, z, a, K(k[0]), 10 + a, Math.max(s, two) * 0.985);
+          if (r0) round(b, r0 + 0.1, z, a, K(k[1]), 10 + ((a + PI) % TAU), Math.max((s * r0) / r1, two) * 0.99);
+        }
+        if (r0)
+          for (const f of [1, -1])
+            for (let g = 0; g < q; g++) {
+              const r = r0 + ((r1 - r0) * (g + 0.5)) / q,
+                c = K(k[2], g);
+              round(
+                b,
+                r,
+                z0 + f * (w - 0.1 + 0.012 * ((i % 2) + 2 * g) + (c === 4 && b !== 2 ? 0.05 : 0)),
+                a,
+                c,
+                (f > 0 ? 20 : 30) + a,
+                Math.min(((s * r) / r1) * 1.01, Math.max((s * r) / r1, (r1 - r0) / q) * 0.985),
+              );
+            }
+      }
+    };
+    box(gyro, [0, 0.5, 0], [11, 1, 8], 1, (i, j, l, d) => (d === 3 ? -1 : 4), [0, 0]);
+    box(gyro, [0, 1.5, 0], [7, 1, 5], 1, (i, j, l, d) => (d === 3 ? -1 : 3), [0, 0]);
+    for (const e of [1, -1]) box(gyro, [0, 3, e * 2.35], [5, 2, 1], 1, (i, j, l, d) => (d === 3 ? -1 : 4), [0, 0]);
+    ring(1, 15.3, 13.6, 1.5, 3, [3, 2, (i, g) => (g || i % 8 ? 3 : 4)]);
+    ring(2, 12.4, 10.9, 1.3, 3, [4, 4, 4]);
+    const tick = (i) => (i % 5 ? 2 : 4);
+    ring(3, 9.55, 8.4, 1.1, 2, [tick, 1, tick]);
+    for (const [b, r, z, w] of [[5, 0.9, 13.05, 0.95]])
+      for (const e of [1, -1]) {
+        ring(b, r, 0, w, 2, [0], e * z);
+        for (const f of [1, -1])
+          for (let i = 0; i < 6; i++)
+            round(b, r * 0.5, e * z + f * (w - 0.08), (i / 6) * TAU, 0, (f > 0 ? 20 : 30) + (i / 6) * TAU, r);
+      }
+    [
+      [1.75, 0],
+      [1.5, 1],
+      [1.24, 2],
+      [0.96, 3],
+      [0.68, 3],
+    ].forEach(([size, k], n) => {
+      for (let r = 0; r < 5; r++)
+        for (let c = 0; c < 5; c++)
+          if (Math.min(c, 4 - r) === n) box(gyro, [(c - 2) * 1.9, (r - 2) * 1.9, 0], [1, 1, 1], size, k, [4, 0]);
+    });
+    gyro.forEach((c) => {
+      c.g = [this.rnd() * 26 - 13, this.rnd() * 20 - 10];
+      c.o = c[0];
+    });
+    // two engineers and the model they build. The third number of its own is the joint a piece hangs from: 0 to 9 the first engineer, 10 to 19 the second, 20 to 29 the table and what stands on it.
+    // A part that is still to be made waits in the floor: the last number says where each of its pieces lies. On the plan it says when the line gets there instead (0 to 1).
+    // A color from 8 up is two colors: the one that shows first, and the one the piece turns over to
+    const B = 0,
+      M = 1,
+      G = 2,
+      W = 3,
+      K = 4,
+      off = (x, z) => [0.669 * x - 0.743 * z, 0.743 * x + 0.669 * z];
+    const lie = (x, z, r) => {
+      const a = this.rnd() * TAU,
+        d = Math.sqrt(this.rnd()) * r,
+        [X, Z] = off(x + Math.cos(a) * d * 1.4, z + Math.sin(a) * d),
+        h = Math.SQRT1_2;
+      return Math.round((X + Z) * h) + 70 + (Math.round((X - Z) * h) + 70) * 141;
+    };
+    const some = (j, at, r, home, c, n, p, k) => {
+      const list = [];
+      box(list, c, n, p, k, [j, 0], home);
+      if (at)
+        list.forEach((t) => {
+          t[7] = lie(at[0], at[1], r);
+        });
+      crew.push(...list);
+    };
+    for (const m of [0, 1]) {
+      const e = m ? 1 : -1,
+        home = off(e * 12.6, -0.4),
+        J = (b, c, n, p, k) => some(m * 10 + b, null, 0, home, c, n, p, k),
+        shirt = m ? K : B,
+        legs = m ? M : K,
+        hair = m ? M : K;
+      for (const s of [-1, 1]) {
+        J(0, [s * 1.55, 0.43, 0.75], [3, 1, 5], 0.86, (i, j, l, d) => (d === 3 ? -1 : K));
+        J(0, [s * 1.55, 6.45, 0], [3, 13, 3], 0.86, (i, j, l, d) => (d === 3 || d === 2 ? -1 : legs));
+      }
+      J(1, [0, 3.55, 0], [7, 9, 4], 0.86, (i, j, l, d) =>
+        d === 3 ? -1 : j === 0 && d !== 2 ? K : m && d === 4 && j === 8 && i > 1 && i < 5 ? W : shirt,
+      );
+      J(1, [0, 7.85, 0], [3, 1, 3], 0.8, (i, j, l, d) => (d === 2 || d === 3 ? -1 : m ? K : W));
+      J(2, [0, 2.1, 0], [5, 6, 5], 0.7, (i, j, l, d) =>
+        d === 3
+          ? -1
+          : d === 2 || j === 5 || (d === 5 && j > 1) || (d < 2 && (j === 4 || (j > 1 && l < 2)))
+            ? hair
+            : d === 4 && j === 3 && (i === 1 || i === 3)
+              ? K
+              : W,
+      );
+      J(2, [0, 4.42, -0.12], [4, 1, 4], 0.76, (i, j, l, d) => (d === 3 ? -1 : hair));
+      for (const s of [0, 1]) {
+        const b = 4 + s * 3;
+        J(b, [0, -2.15, 0], [2, 5, 2], 0.9, (i, j, l, d) => (d === 3 ? -1 : shirt));
+        J(b + 1, [0, -2.0, 0], [2, 5, 2], 0.8, (i, j, l, d) => (d === 2 ? -1 : m ? (j === 0 ? W : K) : j > 3 ? B : W));
+        J(b + 2, [0, -0.75, 0], [2, 2, 2], 0.72, W);
+        J(b + 2, [0, -2.0, 0.08], [2, 2, 1], 0.7, W);
+      }
+    }
+    {
+      const o = off(0, 2),
+        both = (a, b) => a + 8 * (b + 1),
+        P = (j, at, r, c, n, p, k) => some(j, at, r, o, c, n, p, k),
+        one = (x, z, y, k, f, s, j, w) => {
+          const t = [x, z, y, k, f, s, j, w];
+          t.g = [o[0], o[1]];
+          t.o = o[0] + x * 0.8;
+          crew.push(t);
+        };
+      // the plan on the table: a square for each rack, a ring for the store, the network, and the line that joins them
+      const plan = {},
+        mark1 = (i, l, w) => {
+          plan[i + ',' + l] = Math.min(1, w);
+        },
+        along = (i) => (i - 2) / 13;
+      for (let i = 2; i < 15; i++) mark1(i, 8, along(i));
+      for (const i of [2, 5]) {
+        for (const l of [6, 7]) mark1(i, l, along(i) + (8 - l) * 0.02);
+        for (let a = -1; a < 2; a++) for (let b = -1; b < 2; b++) mark1(i + a, 4 + b, along(i) + 0.09 - b * 0.02);
+      }
+      mark1(9, 7, along(9) + 0.02);
+      for (let a = -2; a < 3; a++)
+        for (let b = -2; b < 3; b++) if (Math.hypot(a, b) < 2.5) mark1(9 + a, 4 + b, along(9) + 0.08 - b * 0.02);
+      mark1(14, 7, 0.95);
+      mark1(14, 6, 0.97);
+      mark1(13, 6, 0.98);
+      mark1(12, 6, 1);
+      mark1(15, 6, 1);
+      P(20, null, 0, [0, 9.1, 2], [17, 1, 11], 1, (i, j, l, d) =>
+        d === 3 ? -1 : d !== 2 ? W : plan[i + ',' + l] !== undefined ? -1 : i < 1 || i > 15 || l < 1 || l > 9 ? W : B,
+      );
+      for (const x of [-7.4, 7.4])
+        for (const z of [-2.4, 6.4])
+          P(20, null, 0, [x, 4.35, z], [1, 9, 1], 0.96, (i, j, l, d) => (d === 3 || d === 2 ? -1 : K));
+      for (const k in plan) {
+        const [i, l] = k.split(',').map(Number);
+        one(i - 8, l - 3, 9.5, both(B, W), 2, 0.972, 21, plan[k]);
+      }
+      // two racks: the cabinet, and its slots, which light up later
+      for (const [j, at] of [
+        [22, [-12, 4.5]],
+        [24, [-9, 6.5]],
+      ]) {
+        const slot = (i, h, d) => d === 4 && h % 2 && i;
+        P(j, at, 4.6, [0, 0, 0], [3, 7, 3], 0.86, (i, h, l, d) =>
+          d === 3 || slot(i, h, d) ? -1 : both(B, h % 2 ? G : W),
+        );
+        P(j + 1, at, 4.6, [0, 0, 0.03], [3, 7, 3], 0.86, (i, h, l, d) => (slot(i, h, d) ? both(K, B) : -1));
+      }
+      // the store: three drums on top of each other. They lie along z here; the lower half of each lights up later
+      {
+        const r = 2.05,
+          n = 16,
+          w = 0.93,
+          s = ((TAU * r) / n) * 0.985,
+          at = () => lie(0, 5.5, 4.6);
+        for (const e of [-1, 0, 1])
+          for (let i = 0; i < n; i++) {
+            const a = (i / n) * TAU;
+            for (const g of [0, 1])
+              one(
+                Math.cos(a) * (r - 0.1),
+                e * 2.02 + w * (g - 0.5),
+                Math.sin(a) * (r - 0.1),
+                both(B, g ? W : e ? W : G),
+                10 + a,
+                Math.max(s, w * 0.985),
+                26 + g,
+                at(),
+              );
+          }
+        for (const [u, m, y] of [
+          [1.68, 14, 0],
+          [1.02, 9, 0.012],
+          [0.36, 3, 0.024],
+          [1.36, 11, 0.11],
+          [0.66, 6, 0.12],
+        ])
+          for (let i = 0; i < m; i++) {
+            const a = ((i + (y > 0.1 ? 0 : 0.5)) / m) * TAU;
+            one(Math.cos(a) * u, -2.02 - w + 0.1 + y, Math.sin(a) * u, both(B, W), 30 + a, 0.74, 26, at());
+          }
+      }
+      // the network: five nodes, what joins them, and the posts they stand on. The lower half is one part, the upper half another
+      const N = [
+          [4, 13.9, -1],
+          [7, 14.7, 0],
+          [4, 11.7, 3],
+          [7, 11.4, 3],
+          [5.6, 17.4, 1.1],
+        ],
+        C = [5.5, 13.6, 1.2],
+        T1 = [9, 6.5],
+        T2 = [12, 4.5],
+        from = (p) => p.map((v, i) => v - C[i]),
+        node = (j, at, n) => P(j, at, 4.6, from(N[n]), [2, 2, 2], 0.88, both(B, W));
+      const bead = (j, at, p, up) =>
+          P(j, at, 4.6, from(p), [1, 1, 1], up ? 0.4 : 0.44, (a, b, e, d) =>
+            d === 3 || (up ? d === 2 : d === 5) ? -1 : M,
+          ),
+        rod = (j, at, a, b) => {
+          const d = N[b].map((v, i) => v - N[a][i]),
+            l = Math.hypot(...d),
+            n = Math.round((l - 2) / 0.56);
+          for (let i = 0; i <= n; i++)
+            bead(
+              j,
+              at,
+              N[a].map((v, q) => v + (d[q] * (1.0 + (i / n) * (l - 2))) / l),
+            );
+        };
+      const post = (j, at, n) => {
+        const [x, y, z] = N[n],
+          h = y - 0.88 - 9.6,
+          m = Math.max(1, Math.round(h / 0.5));
+        for (let i = 0; i < m; i++) bead(j, at, [x, 9.6 + (h * (i + 0.5)) / m, z], 1);
+      };
+      node(28, T1, 2);
+      node(28, T1, 3);
+      rod(28, T1, 2, 3);
+      post(28, T1, 2);
+      post(28, T1, 3);
+      for (const n of [0, 1, 4]) node(29, T2, n);
+      for (const [a, b] of [
+        [0, 1],
+        [0, 4],
+        [1, 4],
+        [0, 2],
+        [1, 3],
+        [0, 3],
+      ])
+        rod(29, T2, a, b);
+      post(29, T2, 0);
+      post(29, T2, 1);
+    }
+    // gulls. The third number of its own says which part: 0 body, 1 head, 2 and 3 wings, 4 legs. The last says which gull; the first one is blue
+    const P = 0.6;
+    spot.forEach(([x, z], b) => {
+      const tint = (k) => (b ? k : k === 4 ? 4 : 0),
+        o = [x, z],
+        put1 = (px, py, pz, k, d, s, part) => {
+          const t = [px, pz, py, tint(k), d, s, part, b];
+          t.g = o;
+          t.o = x + px;
+          gulls.push(t);
+        };
+      const cell = {},
+        key = (i, j, l) => i + ',' + j + ',' + l,
+        set = (i, j, l, k, part) => {
+          cell[key(i, j, l)] = [i, j, l, k, part];
+        };
+      for (let i = 0; i < 9; i++)
+        for (let j = 0; j < 4; j++)
+          for (let l = -2; l < 2; l++) {
+            const side = l === -2 || l === 1,
+              edge = (j === 0 || j === 3) && side;
+            if (edge) continue;
+            if (i < 2 && (j < 2 || side)) continue;
+            if (i === 2 && j === 0) continue;
+            if (i === 8 && (j === 0 || side)) continue;
+            set(i, j, l, i < 1 ? 4 : j === 3 ? 2 : 3, 0);
+          }
+      for (let l = -1; l < 1; l++) {
+        set(7, 4, l, 3, 1);
+        set(8, 4, l, 3, 1);
+        set(7, 5, l, 3, 1);
+        set(8, 5, l, 3, 1);
+        set(7, 6, l, 3, 1);
+        set(8, 6, l, 3, 1);
+        set(9, 5, l, 3, 1);
+        set(9, 6, l, 3, 1);
+      }
+      const DIR = [
+        [1, 0, 0],
+        [-1, 0, 0],
+        [0, 1, 0],
+        [0, -1, 0],
+        [0, 0, 1],
+        [0, 0, -1],
+      ];
+      for (const c in cell) {
+        const [i, j, l, k, part] = cell[c];
+        DIR.forEach((v, d) => {
+          if (cell[key(i + v[0], j + v[1], l + v[2])]) return;
+          const eye = part === 1 && i === 8 && j === 6 && d > 3;
+          put1(
+            (i - 4) * P + v[0] * (P / 2 - 0.1),
+            (j + 0.5) * P + 2.0 + v[1] * (P / 2 - 0.1),
+            (l + 0.5) * P + v[2] * (P / 2 - 0.1),
+            eye ? 4 : k,
+            d,
+            P * 0.972,
+            part,
+          );
+        });
+      }
+      for (const d of [0, 2, 4, 5]) {
+        put1(
+          3.35 + (d === 0 ? 0.42 : 0),
+          5.25 + (d === 2 ? 0.12 : 0),
+          d === 4 ? 0.12 : d === 5 ? -0.12 : 0,
+          b ? 1 : 4,
+          d,
+          0.42,
+          1,
+        );
+        put1(3.05, 5.25 + (d === 2 ? 0.12 : 0), d === 4 ? 0.12 : d === 5 ? -0.12 : 0, b ? 1 : 4, d, 0.42, 1);
+      }
+      for (const s of [-1, 1]) {
+        for (let j = 0; j < 4; j++) for (const d of [1, 4]) put1(0.3, 0.32 + j * 0.46, s * 0.52, 1, d, 0.34, 4);
+        put1(0.55, 0.1, s * 0.52, 1, 2, 0.62, 4);
+      }
+      for (const part of [2, 3])
+        for (let a = 0; a < 9; a++)
+          for (let c = 0; c < (a < 6 ? 3 : a < 8 ? 2 : 1); c++)
+            put1(-c * 0.6 - Math.max(0, a - 4) * 0.22, 0, 0.35 + a * 0.62, a > 6 ? 4 : 2, 2, 0.6, part);
+    });
+    // the mark: a diamond of twenty-five squares. Each step to the right is smaller, paler and lower than the last
+    const STEP = [
+      [4, 1, 0.8, 1.55, 0],
+      [3, 1.07, 0.86, 1.05, 1],
+      [3, 0.84, 0.7, 0.56, 2],
+      [2, 0.98, 0.84, 0.235, 3],
+      [1, 1, 1.24, 0.135, 3],
+    ];
+    for (let i = 0; i < 5; i++)
+      for (let j = 0; j < 5; j++) {
+        const [m, p, z0, y, k] = STEP[Math.min(i, j)];
+        for (let a = 0; a < m; a++)
+          for (let b = 0; b < m; b++) {
+            const [x, z] = XZ((j - 2) * 6 + (a - (m - 1) / 2) * p, (i - 2) * 6 + (b - (m - 1) / 2) * p),
+              c = [x, z, y * 2.1, k, 0, z0, 0, 0];
+            c.o = x + z * 0.3;
+            mark.push(c);
+          }
+      }
+    const flat = gyro.map((c, i) => {
+      const [x, z] = this.snap(((i * 37) % 60) - 30, ((i * 53) % 44) - 22),
+        e = [x, z, 0, -1, 0, 0.962, 0, 0];
+      e.o = c.o;
+      return e;
+    });
+    return [gyro, crew, gulls, mark, flat];
+  }
+  // where the gulls come down
+  static get spot() {
+    const r = [0.669, 0.743],
+      d = [-0.743, 0.669],
+      at = (a, b) => [r[0] * a + d[0] * b, r[1] * a + d[1] * b];
+    return [
+      at(-10.5, 8.5),
+      at(4.5, 9),
+      at(-3, 1.5),
+      at(11.5, 3),
+      at(-13, -4),
+      at(4, -5.5),
+      at(-5, -12),
+      at(13.5, -9),
+      at(5.5, -16),
+    ];
+  }
+  snap(x, z) {
+    const q = Math.SQRT1_2,
+      u = Math.round((x + z) * q),
+      v = Math.round((x - z) * q);
+    return [(u + v) * q, (u - v) * q];
+  }
+  get wz() {
+    return 3;
+  }
+  waveMax(x) {
+    return 1.5 + 8.2 * Math.exp(-Math.pow((x - 7) / 14, 2));
+  }
+
+  // ---------------------------------------------------------------- shaders
+  programs() {
+    const gl = this.gl,
+      H =
+        '#version 300 es\nprecision highp float;precision highp int;precision highp sampler2D;precision highp sampler2DShadow;\n';
+    const make = (vs, fs, tf) => {
+      const p = gl.createProgram();
+      for (const [t, s] of [
+        [gl.VERTEX_SHADER, vs],
+        [gl.FRAGMENT_SHADER, fs],
+      ]) {
+        const h = gl.createShader(t);
+        gl.shaderSource(h, H + s);
+        gl.compileShader(h);
+        if (!gl.getShaderParameter(h, gl.COMPILE_STATUS))
+          throw new Error(
+            gl.getShaderInfoLog(h) +
+              '\n' +
+              s
+                .split('\n')
+                .map((l, i) => i + 3 + ' ' + l)
+                .join('\n')
+                .slice(0, 6000),
+          );
+        gl.attachShader(p, h);
+      }
+      if (tf) gl.transformFeedbackVaryings(p, tf, gl.INTERLEAVED_ATTRIBS);
+      gl.linkProgram(p);
+      if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+      const u = {};
+      for (let i = 0; i < gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i++) {
+        const n = gl.getActiveUniform(p, i).name.replace(/\[0\]$/, '');
+        u[n] = gl.getUniformLocation(p, n);
+      }
+      return { p, u };
+    };
+    const QUAT = 'vec3 rot(vec4 q,vec3 v){return v+2.*cross(q.xyz,cross(q.xyz,v)+q.w*v);}\n';
+    // --- one pass works out where every piece is
+    this.pMove = make(
+      `
+layout(location=0) in vec4 aH; layout(location=1) in vec4 aS; layout(location=2) in vec4 aA; layout(location=3) in vec4 aA2; layout(location=4) in vec4 aB; layout(location=5) in vec4 aB2;
+uniform float uT,uF,uS,uW; uniform int uA,uB; uniform vec4 uN,uM; uniform mat4 uVP; uniform sampler2D uWake;
+out vec4 oP; out vec4 oQ; out vec4 oC; out vec4 oD;
+vec3 m289(vec3 x){return x-floor(x*(1./289.))*289.;} vec4 m289(vec4 x){return x-floor(x*(1./289.))*289.;} vec4 perm(vec4 x){return m289(((x*34.)+10.)*x);}
+float sn(vec3 v){const vec2 C=vec2(1./6.,1./3.);vec3 i=floor(v+dot(v,C.yyy)),x0=v-i+dot(i,C.xxx),g=step(x0.yzx,x0.xyz),l=1.-g,i1=min(g,l.zxy),i2=max(g,l.zxy),x1=x0-i1+C.xxx,x2=x0-i2+C.yyy,x3=x0-.5;i=m289(i);
+ vec4 p=perm(perm(perm(i.z+vec4(0.,i1.z,i2.z,1.))+i.y+vec4(0.,i1.y,i2.y,1.))+i.x+vec4(0.,i1.x,i2.x,1.));vec4 j=p-49.*floor(p*(1./49.)),x_=floor(j*(1./7.)),y_=floor(j-7.*x_),x=x_*(2./7.)+.5/7.-1.,y=y_*(2./7.)+.5/7.-1.,h=1.-abs(x)-abs(y),b0=vec4(x.xy,y.xy),b1=vec4(x.zw,y.zw),s0=floor(b0)*2.+1.,s1=floor(b1)*2.+1.,sh=-step(h,vec4(0.)),a0=b0.xzyw+s0.xzyw*sh.xxyy,a1=b1.xzyw+s1.xzyw*sh.zzww;
+ vec3 p0=vec3(a0.xy,h.x),p1=vec3(a0.zw,h.y),p2=vec3(a1.xy,h.z),p3=vec3(a1.zw,h.w);vec4 n=1.79284291400159-.85373472095314*vec4(dot(p0,p0),dot(p1,p1),dot(p2,p2),dot(p3,p3));vec4 m=max(.5-vec4(dot(x0,x0),dot(x1,x1),dot(x2,x2),dot(x3,x3)),0.);m*=m;return 105.*dot(m*m,vec4(dot(p0*n.x,x0),dot(p1*n.y,x1),dot(p2*n.z,x2),dot(p3*n.w,x3)));}
+vec2 curl(vec2 p,float t){const float e=.35;return vec2(sn(vec3(p.x,p.y+e,t))-sn(vec3(p.x,p.y-e,t)),sn(vec3(p.x-e,p.y,t))-sn(vec3(p.x+e,p.y,t)))/(2.*e);}
+vec4 qa(vec3 a,float r){r*=.5;return vec4(a*sin(r),cos(r));}
+vec4 qm(vec4 a,vec4 b){return vec4(a.w*b.xyz+b.w*a.xyz+cross(a.xyz,b.xyz),a.w*b.w-dot(a.xyz,b.xyz));}
+vec4 sl(vec4 a,vec4 b,float t){float d=dot(a,b);if(d<0.){b=-b;d=-d;}if(d>.9995)return normalize(mix(a,b,t));float o=acos(d);return (sin((1.-t)*o)*a+sin(t*o)*b)/sin(o);}
+float ez(float x){x=clamp(x,0.,1.);return x*x*x*(x*(x*6.-15.)+10.);}
+float env(float x){return .35+8.2*exp(-pow((x-7.)/14.,2.));}
+float trace(vec2 h,float t){ float e=env(h.x),k=.80,ph=h.x*k-t*1.25,f=e*sin(ph),g=e*k*cos(ph); return 1.18-abs(h.y-3.-f)/sqrt(1.+g*g*.72); }
+uniform vec4 uF8; uniform vec2 uR8; float turn(vec2 p){ float t=clamp((uF8.z-distance(p,uF8.xy))/abs(uF8.w),0.,1.); return uF8.w<0.?1.-t:t; }
+vec3 BLUE,MID,LITE,PALE,DARK,WHT,CHR; void hues(float n){ BLUE=mix(vec3(.0040,.0735,.292),vec3(.012,.143,.555),n); MID=mix(vec3(.30,.315,.335),vec3(.235,.250,.275),n); LITE=mix(vec3(.60,.615,.64),vec3(.50,.515,.545),n); PALE=mix(vec3(.80,.81,.825),vec3(.0092,.0112,.0142),n); DARK=mix(vec3(.016,.017,.019),vec3(.62,.63,.65),n); WHT=vec3(mix(.93,.84,n)); CHR=mix(vec3(.038,.040,.045),vec3(.088,.095,.108),n); }
+vec3 cls(float c){return c<-.5?PALE:c<.5?BLUE:c<1.5?MID:c<2.5?LITE:c<3.5?WHT:CHR;}
+void noise(vec2 h,float A,out vec3 o,out vec4 qt);
+float sheet(vec2 h,float B){ float w=sn(vec3(h*.028,uT*.04)); return B*(2.4+7.2*B*B+4.2*sin(h.x*.150+h.y*.115-uT*.32+1.7*w)+3.4*sn(vec3(h*.052+4.,uT*.06))); }
+// a wind the whole floor shares, then a wobble and a tumble of each piece's own, more of it further right
+void noise(vec2 h,float A,out vec3 o,out vec4 qt){
+  float B=smoothstep(uN.x-4.,uN.x+54.,h.x-uN.w*max(h.y,-6.)), R=smoothstep(.10,.92,B);
+  float s0=sheet(h,B), sx=sheet(h+vec2(.6,0.),B), sz=sheet(h+vec2(0.,.6),B);
+  vec3 n=normalize(vec3((s0-sx)/.6,1.,(s0-sz)/.6)); n=normalize(mix(vec3(0.,1.,0.),n,.85));
+  vec4 qs=normalize(vec4(n.z,0.,-n.x,1.+n.y));
+  float loft=pow(aS.x,3.2), free=step(aS.y,uM.z*smoothstep(.12,.85,R)*1.05);
+  vec2 c=(curl(h*.05,uT*.05)*2.6+(aS.zw-.5)*(1.6+5.*loft))*uM.y*R;
+  float y=s0*uM.w+uM.x*R*(10.*loft+2.4*aS.w*free);
+  o=vec3(c.x,max(y,free*.62),c.y);
+  vec3 ax=normalize(vec3(aS.y*7.-floor(aS.y*7.)-.5,.18*(aS.z-.5),aS.w-.5)+vec3(.0001));
+  float sp=mix(.42*sin(uT*(.7+.8*aS.w)+6.28*aS.x)*R, 6.28318*aS.x+uT*(.45+1.3*aS.w), free);
+  qt=qm(qa(vec3(0.,1.,0.),(aS.z-.5)*1.4*R),qm(qs,qa(ax,sp)));
+}
+const float PI=3.14159265;
+float hash(float n){return fract(sin(n*12.9898)*43758.5453);}
+uniform vec4 uHot; uniform vec4 uBone[74]; uniform vec4 uCell[12];
+vec3 rv(vec4 q,vec3 v){ return v+2.*cross(q.xyz,cross(q.xyz,v)+q.w*v); }
+vec4 lean(vec3 n){ return n.y<-.999?vec4(1.,0.,0.,0.):normalize(vec4(n.z,0.,-n.x,1.+n.y)); }
+vec3 six(float k){ float s=mod(k,2.)<.5?1.:-1.; return k<1.5?vec3(s,0.,0.):k<3.5?vec3(0.,s,0.):vec3(0.,0.,s); }
+// where a piece stands in figure id, which way it faces, and what it is doing there
+void pose(int id,vec4 f,vec4 e,out vec3 p,out vec4 q,out vec3 up,out vec3 bk,out float on,out float sd,out float bre){
+ vec3 ax=normalize(vec3(1.,0.,aS.z<.5?1.:-1.)),X=vec3(1.,0.,0.),Y=vec3(0.,1.,0.),Z=vec3(0.,0.,1.); p=vec3(f.x,-.074,f.y); up=cls(max(f.w,0.)); bk=PALE; on=0.; sd=.962; q=vec4(0.,0.,0.,1.); bre=0.;
+ if(f.w<-.5){ q=qa(ax,PI); return; }
+ on=1.; sd=e.y; p=vec3(f.x,f.z,f.y); vec4 sq=qa(Y,PI*.25);
+ // a gyroscope. Every piece belongs to a part, and the parts turn
+ if(id==0){ int b=60+int(e.z+.5)*2; vec4 Q=uBone[b]; float c=e.x; vec4 o=c>29.5?qm(qa(Z,c-30.),lean(-Z)):c>19.5?qm(qa(Z,c-20.),lean(Z)):c>9.5?qm(qa(Z,c-10.),lean(X)):lean(six(c)); p=rv(Q,p)+uBone[b+1].xyz; q=qm(Q,qm(o,sq)); bk=up; bre=b==68?-1.:0.; return; }
+ // two engineers and the model they build. Every piece hangs from a joint, and the joint's last number says how its part is doing. Up to 1: how much of it still lies in the floor; its pieces
+ // fly up into the shape (2 more once it has turned over). Down to -1: how far its pieces have turned over to their other color. Below that: how far a signal has come along the plan
+ if(id==1){ int b=int(e.z+.5)*2; vec4 Q=uBone[b],T=uBone[b+1]; float c=e.x,L=T.w,F=0.,W=0.,alt=floor(f.w/8.+.001); vec4 o=c>29.5?qm(qa(Z,c-30.),lean(-Z)):c>19.5?qm(qa(Z,c-20.),lean(Z)):c>9.5?qm(qa(Z,c-10.),lean(X)):lean(six(c)); p=rv(Q,p)+T.xyz; q=qm(Q,qm(o,sq)); up=cls(f.w-8.*alt); bk=up;
+  if(L>1.5){ L-=2.; F=1.; } else if(L<0.){ F=min(-L,1.); W=max(0.,-L-1.); L=0.; }
+  bool line=b==42; float when=line?e.w:clamp((p.y-T.y)/6.2+.5,0.,1.),k=line?2.9:.75;
+  if(alt>.5&&F>0.){ float g=ez(F*(1.+k)-k*when); q=qm(q,qa(ax,PI*(g<.5?g:g-1.))); if(g>.5){ up=cls(alt-1.); bk=up; } }
+  if(line&&W>0.){ float x=(W*1.6-.3-when)/.085; p.y+=.85*exp(-x*x); }
+  if(L>.0005){ float s=ez((L*1.45-.45*aS.x)); float v=floor(e.w/141.),u=e.w-v*141.-70.; v-=70.; vec3 g=vec3((u+v)*.70710678,-.074,(u-v)*.70710678); float arc=sin(PI*s); vec2 d=g.xz-p.xz;
+   p=mix(p,g,s)+vec3(-d.y,0.,d.x)*arc*(.30*(aS.y-.3))+vec3(0.,arc*(1.2+3.2*aS.w),0.); q=qm(sl(q,vec4(0.,0.,0.,1.),s),qa(ax,2.*PI*(aS.y<.6?1.:2.)*s)); if(s>.5){ up=PALE; bk=PALE; } sd=mix(sd,.962,s); on=1.-smoothstep(.93,1.,s); }
+  return; }
+ // gulls. They come in one after another and fold their wings; the blue one lands last
+ if(id==2){ float b=e.w; vec4 c=uCell[int(b+.5)]; float tl=c.w-uHot.y,s=clamp(tl,0.,3.),open=smoothstep(-.62,-.08,tl),air=smoothstep(0.,.35,tl);
+  vec4 H=qa(Y,c.z); vec3 F=rv(H,X); float flap=uT*mix(10.5,8.,smoothstep(.6,1.6,tl))+b*1.7,a1=open*(.10+.62*sin(flap)),a2=open*(.10+.75*sin(flap-.9));
+  if(e.z>1.5&&e.z<3.5){ float w=f.y; vec4 R=qa(X,-a1),R2=qa(X,-a2); vec3 v=w<2.9?rv(R,vec3(f.x,0.,w)):rv(R,vec3(f.x,0.,2.6))+rv(R2,vec3(0.,0.,w-2.6)); vec4 r=w<2.9?R:R2; vec4 fold=qa(vec3(.57735,-.57735,-.57735),2.0944);
+   vec3 vf=rv(fold,vec3(f.x*.9,0.,w*.82))+vec3(0.,-.95,.18); v=mix(vf,v,open); r=sl(fold,r,open); v+=vec3(1.15,4.05,.62); if(e.z>2.5){ v.z=-v.z; r=vec4(-r.x,-r.y,r.z,r.w); } p=v; q=qm(r,sq); bk=up; }
+  else { q=qm(lean(six(e.x)),sq); bk=up;
+   if(e.z>3.5){ p.y+=air*1.5; sd*=1.-.98*step(.5,air); }
+   else if(e.z>.5){ float k=uT*.55+b*.61,h0=hash(floor(k)+b*3.),h1=hash(floor(k)+1.+b*3.),a=(mix(h0,h1,smoothstep(0.,.16,fract(k)))-.5)*1.9*(1.-air); vec4 N=qa(Y,a); vec3 j=vec3(2.1,4.3,0.); p=rv(N,p-j)+j; q=qm(N,q); } }
+  vec4 B=qa(Z,.55*smoothstep(.9,.1,tl)*smoothstep(-.35,.05,tl)); vec3 m=vec3(0.,2.,0.); p=rv(B,p-m)+m; q=qm(B,q); p*=c.z<-90.?1.:1.; 
+  float hop=(1.-open)*pow(max(0.,sin(uT*1.3+b*2.4)),24.)*.7;
+  p=rv(H,p)+vec3(c.x,.06+hop,c.y)-F*(4.2*s+.5*s*s)+Y*(3.4*s+.35*s*s+.35*air*sin(flap-1.2)); q=qm(H,q); return; }
+ q=vec4(0.,0.,0.,1.); bre=min(1.,f.z*.43);
+}
+void body(){
+ vec2 h=aH.xy; float sig=aH.z;
+ vec3 np=vec3(0.); vec4 nq=vec4(0.,0.,0.,1.); float A=0.,Ah=0.,Av=0.,Ar=0.;
+ vec3 pos; vec4 q; vec3 up,bk; float side,raise=0.,clear1=0.;
+ // --- home
+ if(sig<.5){ pos=vec3(h.x,-.078,h.y); q=vec4(0.,0.,0.,1.); up=PALE*(.965+.07*aS.y); bk=aS.y<.56?DARK:aS.y<.80?MID*.55:PALE; side=.970; }
+ else {
+  float bre; pose(uA,aA,aA2,pos,q,up,bk,raise,side,bre); float hold=1.;
+  if(uS>0.){
+   vec3 p2,u2,b2; vec4 q2; float r2,s2,e2; pose(uB,aB,aB2,p2,q2,u2,b2,r2,s2,e2);
+   // a piece that lies in the floor before and after stays there
+   if(raise+r2<.5){ if(uS>.5){ pos=p2; q=q2; } } else {
+   float d0=aS.x*.30+.24*clamp((pos.x+30.)/60.,0.,1.);
+   float w=ez((uS*1.12-.06-d0)/.46), arc=sin(PI*w);
+   vec2 d=p2.xz-pos.xz, n=vec2(-d.y,d.x), g=mix(pos.xz,p2.xz,w);
+   g+=n*arc*(.27+.16*(aS.y-.5)); g+=arc*(curl(g*.055,uT*.07+3.)*3.4+(aS.zw-.5)*3.6);
+   pos=vec3(g.x,mix(pos.y,p2.y,w)+arc*(2.5+6.5*aS.w)*uM.x,g.y);
+   vec3 ax=normalize(vec3(1.,.35*arc*(aS.x-.5),aS.z<.5?1.:-1.));
+   q=qm(sl(q,q2,w),qa(ax,2.*PI*(aS.y<.5?1.:2.)*w));
+   if(w>=.5){ up=u2; bk=b2; } raise=mix(raise,r2,w); side=min(mix(side,s2,w),mix(2.2,.80,arc)); bre=mix(bre,e2,w); hold=1.-arc; }
+  }
+  clear1=max(0.,-bre); pos.y+=hold*max(bre,0.)*raise*.20*sin(pos.x*.21+pos.z*.16-uT*.95);
+ }
+ // --- noise
+ if(A>.0005){ pos=mix(pos,vec3(h.x+np.x,pos.y+np.y,h.y+np.z),vec3(Ah,Av,Ah)); q=sl(q,nq,Ar); }
+ // --- once in order, the floor lifts a little toward the pointer
+ { vec4 c4=uVP*vec4(pos,1.); vec2 sc=c4.xy/c4.w*.5+.5; float t=texture(uWake,clamp(sc,0.,1.)).r*(1.-A)*smoothstep(.6,1.,uF)*(sig>.5&&raise>.2?0.:.72); if(t>.002){ t=ez(t); pos.y+=t*(1.5+.7*aS.w+raise*.9); q=qm(q,qa(normalize(vec3(aS.x-.5,.0001,aS.z-.5)),t*.34*aS.y)); } }
+ oP=vec4(pos,side); oQ=normalize(q); oC=vec4(up,raise); oD=vec4(bk,clear1);
+}
+void main(){
+ if(abs(uF8.z)>5e5){ hues(uF8.z>0.?1.:0.); body(); return; }
+ hues(0.); body(); vec3 C0=oC.rgb,D0=oD.rgb; hues(1.); body(); vec3 C1=oC.rgb,D1=oD.rgb;
+ vec4 c=uVP*vec4(oP.xyz,1.); float g=c.w>0.?turn((c.xy/c.w*.5+.5)*uR8+(aS.xz-.5)*abs(uF8.w)*.30):turn(uR8*.5),s=step(.5,g); oC.rgb=mix(C0,C1,s); oD.rgb=mix(D0,D1,s);
+ if(oC.a<.5&&oP.y<.35&&g>.0005&&g<.9995){ bool over=dot(oQ.xz,oQ.xz)>.5; vec3 v0=over?D0:C0,v1=over?D1:C1,vis=s<.5?v0:v1,hid=s<.5?v1:v0; oC.rgb=over?hid:vis; oD.rgb=over?vis:hid;
+  float e=ez(g); oQ=normalize(qm(qa(normalize(vec3(.6,0.,aS.z<.5?.8:-.8)),PI*(e-s)),oQ)); oP.y+=.95*sin(PI*e); }
+}`,
+      'out vec4 o;void main(){o=vec4(0.);}',
+      ['oP', 'oQ', 'oC', 'oD'],
+    );
+
+    const GEO =
+      `layout(location=0) in vec3 aV; layout(location=1) in vec3 aN; layout(location=2) in vec3 aB; layout(location=3) in vec4 iP; layout(location=4) in vec4 iQ; layout(location=5) in vec4 iC; layout(location=6) in vec4 iD;\n` +
+      QUAT +
+      `
+uniform float uSeam; const float TH=.10,BV=.030; const float S2=.70710678;
+vec3 local(){ float sd=iP.w+(iC.a<.01&&iP.y<-.07?.11*uSeam:0.); vec3 e=vec3(sd*.5,TH,sd*.5); vec3 p=aV*(e-BV*aB); return vec3((p.x+p.z)*S2,p.y,(p.z-p.x)*S2); }
+vec3 lnorm(){ return vec3((aN.x+aN.z)*S2,aN.y,(aN.z-aN.x)*S2); }
+`;
+    this.pDepth = make(
+      GEO + `uniform mat4 uL; void main(){ gl_Position=uL*vec4(rot(iQ,local())+iP.xyz,1.); }`,
+      'void main(){}',
+    );
+    const LIT = `
+uniform vec3 uSun,uEye,uB0; uniform vec4 uF8; vec3 uBg,SUNC,SKY,BNC; float N8; void light(){ N8=clamp((uF8.z-distance(gl_FragCoord.xy,uF8.xy))/abs(uF8.w)*3.2-1.1,0.,1.); N8=N8*N8*(3.-2.*N8); if(uF8.w<0.) N8=1.-N8; uBg=mix(uB0,vec3(.0070,.0086,.0110),N8); SUNC=mix(vec3(1.015,1.,.975)*1.36,vec3(.98,1.,1.05)*1.36,N8); SKY=mix(vec3(.172,.180,.194),vec3(.135,.150,.178),N8); BNC=mix(vec3(.250),vec3(.085,.092,.104),N8); } uniform vec4 uFog,uFoc; uniform float uSeam;
+float away(vec2 w){ return smoothstep(1.,1.62,length((w-uFoc.xy)/uFoc.zw)); }
+vec3 enc(vec3 c){ c=max(c,0.); c=mix(c,1.-exp(-(c-.72)/.28)*.28,step(.72,c)); return mix(c*12.92,1.055*pow(c,vec3(1./2.4))-.055,step(.0031308,c)); }
+float ign(vec2 p){return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715))));}
+`;
+    this.pTile = make(
+      GEO +
+        `uniform mat4 uVP; out vec3 vW; out vec3 vN; out vec3 vL; flat out vec3 vU; flat out vec3 vB; flat out vec2 vK;
+void main(){ vec3 l=local(); vW=rot(iQ,l)+iP.xyz; vN=rot(iQ,lnorm()); vL=aN; vU=iC.rgb; vB=iD.rgb; vK=vec2(iC.a,iD.a); gl_Position=uVP*vec4(vW,1.); if(iC.a<.01&&iP.y<-.07&&uSeam>.85&&vN.y<.9) gl_Position=vec4(2.,2.,2.,1.); }`,
+      LIT +
+        `in vec3 vW; in vec3 vN; in vec3 vL; flat in vec3 vU; flat in vec3 vB; flat in vec2 vK; out vec4 o; uniform mat4 uL; uniform sampler2DShadow uSh; uniform float uTex;
+float sun(vec3 w,vec3 n){ vec4 p=uL*vec4(w+n*.05,1.); vec3 c=p.xyz*.5+.5; if(c.x<0.||c.x>1.||c.y<0.||c.y>1.) return 1.; float a=6.2832*ign(gl_FragCoord.xy),s=0.; for(int i=0;i<12;i++){ float r=sqrt((float(i)+.5)/12.)*uTex*2.6,t=a+float(i)*2.39996; s+=texture(uSh,vec3(c.xy+r*vec2(cos(t),sin(t)),c.z-.0009)); } return s/12.; }
+void main(){
+ light(); vec3 N=normalize(vN),V=normalize(uEye-vW); float flat1=vK.x<.01&&vN.y>.3?uSeam:0.; N=normalize(mix(N,vec3(0.,1.,0.),flat1)); float d=length(uEye-vW);
+ vec3 al=vL.y>.35?vU:vL.y<-.35?vB:mix(vU,vB,.5); al=mix(al,vL.y>0.?vU:vB,flat1); if(vK.x>.5&&abs(vL.y)<.35) al=vU*.9;
+ float nl=dot(N,uSun),vis=nl>0.?sun(vW,N):0.;
+ float low=clamp(vW.y*.9,0.,1.); vec3 amb=mix(BNC*(.45+.55*low),SKY,N.y*.5+.5);
+ if(nl>0.) vis=mix(vis,1.,.9*vK.y); vec3 c=al*(amb+SUNC*max(nl,0.)*vis);
+ vec3 Hh=normalize(V+uSun); float sp=pow(max(dot(N,Hh),0.),70.)*.55*vis*step(0.,nl), fr=pow(1.-max(dot(N,V),0.),5.);
+ float dl=mix(1.,.26+.74*smoothstep(.02,.20,al.g),N8); c+=(SUNC*sp*.35+SKY*fr*.22)*dl; 
+ float fg=smoothstep(uFog.x,uFog.y,d); c=mix(c,uBg,max(fg,away(vW.xz)*(1.-smoothstep(.2,.8,vK.x))));
+ o=vec4(enc(c)+(ign(gl_FragCoord.xy+7.)-.5)/255.,1.); }`,
+    );
+
+    // --- soft shadows on the floor, worked out piece by piece: near the floor they are sharp, higher up they blur away
+    this.pShade = make(
+      `layout(location=0) in vec2 aV; layout(location=3) in vec4 iP; layout(location=4) in vec4 iQ; layout(location=5) in vec4 iC; layout(location=6) in vec4 iD;\n` +
+        QUAT +
+        `
+uniform mat4 uVP; uniform vec3 uSun; uniform float uPen; out vec2 vD; flat out vec4 vI; flat out vec4 vH;
+vec2 pr(vec3 p){ return p.xz-uSun.xz*(p.y/uSun.y); }
+void main(){ float s=iP.w*.5,S2=.70710678; vec2 c=pr(iP.xyz),e1=pr(rot(iQ,vec3(s*S2,0.,-s*S2))+iP.xyz)-c,e2=pr(rot(iQ,vec3(s*S2,0.,s*S2))+iP.xyz)-c,e3=pr(rot(iQ,vec3(0.,.085,0.))+iP.xyz)-c;
+ float det=e1.x*e2.y-e1.y*e2.x,l1=length(e1),l2=length(e2); if(l2>l1){vec2 t=e1;e1=-e2;e2=t;float m=l1;l1=l2;l2=m;}
+ vec2 u=e1/max(l1,1e-4),v=vec2(-u.y,u.x); float perp=dot(e2,v),mn=max(.05,abs(dot(e3,v))); if(abs(perp)<mn) e2+=v*(sign(perp+1e-5)*mn-perp); det=e1.x*e2.y-e1.y*e2.x;
+ float sg=.012+max(iP.y-.1,0.)*uPen; float ha=abs(det)/max(length(e2),1e-4),hb=abs(det)/max(l1,1e-4);
+ float U=l1+abs(dot(e2,u))+2.4*sg,Vv=abs(dot(e2,v))+2.4*sg; vD=u*aV.x*U+v*aV.y*Vv; vI=vec4(e2.y,-e2.x,-e1.y,e1.x)/det; float k=smoothstep(.06,.30,iP.y);
+ vH=vec4(ha,hb,sg,k); gl_Position=k<.004?vec4(2.,2.,2.,1.):uVP*vec4(c.x+vD.x,0.,c.y+vD.y,1.); }`,
+      `in vec2 vD; flat in vec4 vI; flat in vec4 vH; out vec4 o; float P(float x){x=clamp(x*.5+.5,0.,1.);return x*x*(3.-2.*x);}
+float B(float x,float h,float s){return P((x+h)/(1.6*s))-P((x-h)/(1.6*s));}
+void main(){ float a=dot(vI.xy,vD),b=dot(vI.zw,vD); float c=B(a*vH.x,vH.x,vH.z)*B(b*vH.y,vH.y,vH.z); o=vec4(1.,1.,1.,1.-c*vH.w); }`,
+    );
+    // --- and the soft darkening right underneath
+    this.pUnder = make(
+      `layout(location=0) in vec2 aV; layout(location=3) in vec4 iP; layout(location=4) in vec4 iQ; layout(location=5) in vec4 iC; layout(location=6) in vec4 iD;
+uniform mat4 uVP; out vec2 vD; flat out vec3 vT; flat out vec2 vH;
+void main(){ float y=max(iP.y-.08,0.),s=iP.w*.5,r=.10+y*.95,k=.80/(1.+y*y*1.1+y*.8)*mix(.26,1.,smoothstep(-.07,.12,iP.y)); k*=smoothstep(4.2,1.4,y); vD=aV*(s+r*2.2); vH=vec2(s,r); vec3 t=iC.a>.5?mix(vec3(1.),vec3(1.,.72,.42),smoothstep(.2,.6,y)*(1.-iD.a)*step(iC.b,.35)*step(iC.r,.05)):vec3(1.); vT=t*k;
+ vec2 d=vec2(vD.x+vD.y,vD.y-vD.x)*.70710678; gl_Position=k<.004?vec4(2.,2.,2.,1.):uVP*vec4(iP.x+d.x,0.,iP.z+d.y,1.); }`,
+      `in vec2 vD; flat in vec3 vT; flat in vec2 vH; out vec4 o; float P(float x){x=clamp(x*.5+.5,0.,1.);return x*x*(3.-2.*x);}
+void main(){ float c=(P((vD.x+vH.x)/vH.y)-P((vD.x-vH.x)/vH.y))*(P((vD.y+vH.x)/vH.y)-P((vD.y-vH.x)/vH.y)); o=vec4(1.-vT*c,1.); }`,
+    );
+    this.pFloor = make(
+      `layout(location=0) in vec2 aV; uniform mat4 uIV; out vec3 vF; void main(){ vec4 a=uIV*vec4(aV,1.,1.); vF=a.xyz/a.w; gl_Position=vec4(aV,.99999,1.); }`,
+      LIT +
+        `in vec3 vF; out vec4 o; uniform mat4 uVP; uniform sampler2D uG; uniform vec2 uRes; uniform float uGap;
+void main(){ light(); vec3 r=normalize(vF-uEye); vec3 c=uBg; gl_FragDepth=.99999; if(r.y<-.0005){ float d=-uEye.y/r.y; vec3 w=uEye+r*d; vec4 cp=uVP*vec4(w,1.); gl_FragDepth=min(cp.z/cp.w*.5+.5,.99999); vec4 g=texture(uG,gl_FragCoord.xy/uRes);
+  vec3 al=mix(vec3(.735,.738,.745),vec3(.0042,.0052,.0068),N8)*uGap; float ao=1.; vec3 x=al*(SKY*g.rgb+SUNC*uSun.y*g.a); c=mix(x,uBg,max(smoothstep(uFog.x,uFog.y,d),away(w.xz))); }
+ o=vec4(enc(c)+(ign(gl_FragCoord.xy)-.5)/255.,1.); }`,
+    );
+  }
+
+  // ---------------------------------------------------------------- geometry
+  buffers() {
+    const gl = this.gl,
+      P = [],
+      tri = (a, b, c, n) => {
+        for (const v of [a, b, c]) P.push(...v[0], ...n, ...v[1]);
+      },
+      q3 = Math.sqrt(1 / 3),
+      q2 = Math.SQRT1_2;
+    // a corner of a bevelled block, seen from one of its three faces: position sign, and which axes step in by the bevel
+    const cn = (s, ax) => [s, [ax === 0 ? 0 : 1, ax === 1 ? 0 : 1, ax === 2 ? 0 : 1]];
+    const quad = (a, b, c, d, n) => {
+      const w = [b, c].map((v) => v[0].map((x, i) => x * (1 - v[1][i] * 0.2) - a[0][i] * (1 - a[1][i] * 0.2))),
+        cr = [
+          w[0][1] * w[1][2] - w[0][2] * w[1][1],
+          w[0][2] * w[1][0] - w[0][0] * w[1][2],
+          w[0][0] * w[1][1] - w[0][1] * w[1][0],
+        ];
+      if (cr[0] * n[0] + cr[1] * n[1] + cr[2] * n[2] > 0) {
+        tri(a, b, c, n);
+        tri(a, c, d, n);
+      } else {
+        tri(a, c, b, n);
+        tri(a, d, c, n);
+      }
+    };
+    for (let ax = 0; ax < 3; ax++)
+      for (const s of [-1, 1]) {
+        const o = [0, 1, 2].filter((i) => i !== ax),
+          c = [
+            [-1, -1],
+            [1, -1],
+            [1, 1],
+            [-1, 1],
+          ].map((e) => {
+            const v = [0, 0, 0];
+            v[ax] = s;
+            v[o[0]] = e[0];
+            v[o[1]] = e[1];
+            return cn(v, ax);
+          }),
+          n = [0, 0, 0];
+        n[ax] = s;
+        quad(...c, n);
+      }
+    for (let ax = 0; ax < 3; ax++) {
+      const [b, c] = [0, 1, 2].filter((i) => i !== ax);
+      for (const sb of [-1, 1])
+        for (const sc of [-1, 1]) {
+          const v = (e) => {
+              const r = [0, 0, 0];
+              r[ax] = e;
+              r[b] = sb;
+              r[c] = sc;
+              return r;
+            },
+            n = [0, 0, 0];
+          n[b] = sb * q2;
+          n[c] = sc * q2;
+          quad(cn(v(-1), b), cn(v(1), b), cn(v(1), c), cn(v(-1), c), n);
+        }
+    }
+    for (const a of [-1, 1])
+      for (const b of [-1, 1])
+        for (const c of [-1, 1]) {
+          const s = [a, b, c],
+            n = [a * q3, b * q3, c * q3];
+          if (a * b * c > 0) tri(cn(s, 0), cn(s, 1), cn(s, 2), n);
+          else tri(cn(s, 0), cn(s, 2), cn(s, 1), n);
+        }
+    this.nv = P.length / 9;
+    const buf = (data, use) => {
+      const b = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, b);
+      gl.bufferData(gl.ARRAY_BUFFER, data, use || gl.STATIC_DRAW);
+      return b;
+    };
+    const mesh = buf(new Float32Array(P)),
+      sq = buf(new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1])),
+      src = buf(new Float32Array(this.data)),
+      poses = (this.bPose = buf(this.poses));
+    this.inst = buf(this.N * 64, gl.DYNAMIC_COPY);
+    const base = (first) => {
+      const v = gl.createVertexArray();
+      gl.bindVertexArray(v);
+      gl.bindBuffer(gl.ARRAY_BUFFER, src);
+      for (let i = 0; i < 2; i++) {
+        gl.enableVertexAttribArray(i);
+        gl.vertexAttribPointer(i, 4, gl.FLOAT, false, 32, first * 32 + i * 16);
+      }
+      return v;
+    };
+    this.vFloor = base(0);
+    this.vSig = base(this.NF);
+    for (let i = 2; i < 6; i++) gl.enableVertexAttribArray(i);
+    this.data = this.poses = null;
+    const inst = () => {
+      gl.bindBuffer(gl.ARRAY_BUFFER, this.inst);
+      for (let i = 0; i < 4; i++) {
+        gl.enableVertexAttribArray(3 + i);
+        gl.vertexAttribPointer(3 + i, 4, gl.FLOAT, false, 64, i * 16);
+        gl.vertexAttribDivisor(3 + i, 1);
+      }
+    };
+    this.vTile = gl.createVertexArray();
+    gl.bindVertexArray(this.vTile);
+    gl.bindBuffer(gl.ARRAY_BUFFER, mesh);
+    for (let i = 0; i < 3; i++) {
+      gl.enableVertexAttribArray(i);
+      gl.vertexAttribPointer(i, 3, gl.FLOAT, false, 36, i * 12);
+    }
+    inst();
+    this.vQuad = gl.createVertexArray();
+    gl.bindVertexArray(this.vQuad);
+    gl.bindBuffer(gl.ARRAY_BUFFER, sq);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+    inst();
+    this.vFull = gl.createVertexArray();
+    gl.bindVertexArray(this.vFull);
+    gl.bindBuffer(gl.ARRAY_BUFFER, sq);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+    gl.bindVertexArray(null);
+    this.tf = gl.createTransformFeedback();
+  }
+
+  targets() {
+    const gl = this.gl,
+      s = this.o.shadow;
+    this.WW = 96;
+    this.WH = 72;
+    this.wake = new Float32Array(this.WW * this.WH);
+    this.wk8 = new Uint8Array(this.WW * this.WH);
+    this.tWake = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, this.tWake);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, this.WW, this.WH, 0, gl.RED, gl.UNSIGNED_BYTE, this.wk8);
+    for (const [k, v] of [
+      [gl.TEXTURE_MIN_FILTER, gl.LINEAR],
+      [gl.TEXTURE_MAG_FILTER, gl.LINEAR],
+      [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE],
+      [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE],
+    ])
+      gl.texParameteri(gl.TEXTURE_2D, k, v);
+    this.tSh = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, this.tSh);
+    gl.texStorage2D(gl.TEXTURE_2D, 1, gl.DEPTH_COMPONENT24, s, s);
+    for (const [k, v] of [
+      [gl.TEXTURE_MIN_FILTER, gl.LINEAR],
+      [gl.TEXTURE_MAG_FILTER, gl.LINEAR],
+      [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE],
+      [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE],
+      [gl.TEXTURE_COMPARE_MODE, gl.COMPARE_REF_TO_TEXTURE],
+      [gl.TEXTURE_COMPARE_FUNC, gl.LEQUAL],
+    ])
+      gl.texParameteri(gl.TEXTURE_2D, k, v);
+    this.fSh = gl.createFramebuffer();
+    gl.bindFramebuffer(gl.FRAMEBUFFER, this.fSh);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.TEXTURE_2D, this.tSh, 0);
+    gl.drawBuffers([gl.NONE]);
+    gl.readBuffer(gl.NONE);
+    this.tG = null;
+    this.fG = gl.createFramebuffer();
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  }
+  size(w, h) {
+    const gl = this.gl;
+    if (this.cv.width !== w || this.cv.height !== h) {
+      this.cv.width = w;
+      this.cv.height = h;
+    }
+    if (this.sw === w && this.sh === h) return;
+    this.sw = w;
+    this.sh = h;
+    const gw = (this.gw = Math.max(2, Math.round(w * 0.5))),
+      gh = (this.gh = Math.max(2, Math.round(h * 0.5)));
+    if (this.tG) gl.deleteTexture(this.tG);
+    this.tG = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, this.tG);
+    if (this.half) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, gw, gh, 0, gl.RGBA, gl.HALF_FLOAT, null);
+    else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gw, gh, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+    for (const [k, v] of [
+      [gl.TEXTURE_MIN_FILTER, gl.LINEAR],
+      [gl.TEXTURE_MAG_FILTER, gl.LINEAR],
+      [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE],
+      [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE],
+    ])
+      gl.texParameteri(gl.TEXTURE_2D, k, v);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, this.fG);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, this.tG, 0);
+    if (gl.checkFramebufferStatus(gl.FRAMEBUFFER) !== gl.FRAMEBUFFER_COMPLETE && this.half) {
+      this.half = false;
+      this.sw = 0;
+      return this.size(w, h);
+    }
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  }
+
+  // ---------------------------------------------------------------- camera
+  mul(a, b) {
+    const o = new Float32Array(16);
+    for (let c = 0; c < 4; c++)
+      for (let r = 0; r < 4; r++) {
+        let s = 0;
+        for (let k = 0; k < 4; k++) s += a[k * 4 + r] * b[c * 4 + k];
+        o[c * 4 + r] = s;
+      }
+    return o;
+  }
+  look(e, t, u) {
+    const z = this.norm([e[0] - t[0], e[1] - t[1], e[2] - t[2]]),
+      x = this.norm([u[1] * z[2] - u[2] * z[1], u[2] * z[0] - u[0] * z[2], u[0] * z[1] - u[1] * z[0]]),
+      y = [z[1] * x[2] - z[2] * x[1], z[2] * x[0] - z[0] * x[2], z[0] * x[1] - z[1] * x[0]],
+      d = (a) => -(a[0] * e[0] + a[1] * e[1] + a[2] * e[2]);
+    return new Float32Array([x[0], y[0], z[0], 0, x[1], y[1], z[1], 0, x[2], y[2], z[2], 0, d(x), d(y), d(z), 1]);
+  }
+  persp(f, a, n, r, sx, sy) {
+    const t = 1 / Math.tan(f / 2);
+    return new Float32Array([
+      t / a,
+      0,
+      0,
+      0,
+      0,
+      t,
+      0,
+      0,
+      -(sx || 0),
+      -(sy || 0),
+      (r + n) / (n - r),
+      -1,
+      0,
+      0,
+      (2 * r * n) / (n - r),
+      0,
+    ]);
+  }
+  inv(m) {
+    const a = Array.from(m),
+      o = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
+    for (let i = 0; i < 4; i++) {
+      let p = i;
+      for (let r = i; r < 4; r++) if (Math.abs(a[i * 4 + r]) > Math.abs(a[i * 4 + p])) p = r;
+      for (let c = 0; c < 4; c++) {
+        [a[c * 4 + i], a[c * 4 + p]] = [a[c * 4 + p], a[c * 4 + i]];
+        [o[c * 4 + i], o[c * 4 + p]] = [o[c * 4 + p], o[c * 4 + i]];
+      }
+      const d = 1 / a[i * 4 + i];
+      for (let c = 0; c < 4; c++) {
+        a[c * 4 + i] *= d;
+        o[c * 4 + i] *= d;
+      }
+      for (let r = 0; r < 4; r++)
+        if (r !== i) {
+          const f = a[i * 4 + r];
+          for (let c = 0; c < 4; c++) {
+            a[c * 4 + r] -= f * a[c * 4 + i];
+            o[c * 4 + r] -= f * o[c * 4 + i];
+          }
+        }
+    }
+    return new Float32Array(o);
+  }
+  // cam: { t: target, d: distance, p: pitch, y: yaw, f: field of view, s: [lens shift] }
+  camera(c, asp) {
+    const p = (c.p * Math.PI) / 180,
+      y = (c.y * Math.PI) / 180,
+      e = [
+        c.t[0] + c.d * Math.cos(p) * Math.sin(y),
+        c.t[1] + c.d * Math.sin(p),
+        c.t[2] + c.d * Math.cos(p) * Math.cos(y),
+      ];
+    const V = this.look(e, c.t, p > 1.5 ? [Math.sin(y) * -1, 0, -Math.cos(y)] : [0, 1, 0]),
+      P = this.persp((c.f * Math.PI) / 180, asp, 1, 400, c.s[0], c.s[1]);
+    this.eye = e;
+    this.VP = this.mul(P, V);
+    this.IVP = this.inv(this.VP);
+    return this;
+  }
+  // the floor under a point on the screen (x, y in -1..1)
+  under(x, y) {
+    const m = this.IVP,
+      u = (z) => {
+        const v = [x, y, z, 1],
+          o = [0, 0, 0, 0];
+        for (let r = 0; r < 4; r++) for (let k = 0; k < 4; k++) o[r] += m[k * 4 + r] * v[k];
+        return o.slice(0, 3).map((q) => q / o[3]);
+      },
+      a = u(-1),
+      b = u(1),
+      t = a[1] / (a[1] - b[1]);
+    return t > 0 && t < 1 ? [a[0] + (b[0] - a[0]) * t, a[2] + (b[2] - a[2]) * t] : null;
+  }
+
+  // ---------------------------------------------------------------- the pointer leaves a calm patch that slowly closes again
+  calm(x, y, r, k, asp) {
+    const W = this.WW,
+      H = this.WH,
+      cx = (x * 0.5 + 0.5) * W,
+      cy = (y * 0.5 + 0.5) * H,
+      ry = r * H,
+      rx = (ry * W) / H / asp;
+    for (let j = Math.max(0, Math.floor(cy - ry)); j <= Math.min(H - 1, Math.ceil(cy + ry)); j++)
+      for (let i = Math.max(0, Math.floor(cx - rx)); i <= Math.min(W - 1, Math.ceil(cx + rx)); i++) {
+        const d = Math.hypot((i + 0.5 - cx) / rx, (j + 0.5 - cy) / ry);
+        if (d < 1) {
+          const v = Math.min(1, (1 - d) * 2.2) * k,
+            n = j * W + i;
+          if (v > this.wake[n]) this.wake[n] += (v - this.wake[n]) * 0.22;
+        }
+      }
+  }
+  settle(dt) {
+    const k = Math.exp(-dt / 1.15);
+    for (let i = 0; i < this.wake.length; i++) {
+      this.wake[i] *= k;
+      this.wk8[i] = Math.min(255, this.wake[i] * 255);
+    }
+  }
+
+  // ---------------------------------------------------------------- one frame
+  draw(s) {
+    const gl = this.gl,
+      w = s.w,
+      h = s.h;
+    this.size(w, h);
+    this.camera(s.cam, w / h);
+    const n = this.N,
+      L = this.sun,
+      seam = this.ease((16.5 - h / (0.536 * s.cam.d)) / 7),
+      bg = s.bg || [0.783, 0.786, 0.793];
+    gl.bindTexture(gl.TEXTURE_2D, this.tWake);
+    gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, this.WW, this.WH, gl.RED, gl.UNSIGNED_BYTE, this.wk8);
+    // where is everything
+    let P = this.pMove;
+    gl.useProgram(P.p);
+    gl.uniform1f(P.u.uT, s.t);
+    gl.uniform1f(P.u.uF, s.F);
+    gl.uniform1f(P.u.uS, s.S);
+    gl.uniform1f(P.u.uW, s.W === undefined ? 0.42 : s.W);
+    if (P.u.uBone && s.bones) gl.uniform4fv(P.u.uBone, s.bones);
+    if (P.u.uCell && s.cells) gl.uniform4fv(P.u.uCell, s.cells);
+    gl.uniform4fv(P.u.uHot, s.hot || [-1, 0, 0, 0]);
+    gl.uniform1i(P.u.uA, s.A);
+    gl.uniform1i(P.u.uB, s.B);
+    gl.uniform4fv(P.u.uN, s.n || [-20, 26, 90, 0.45]);
+    const f8 = this.f8 ? this.f8(w, h) : [0, 0, -1e6, 1];
+    gl.uniform4fv(P.u.uF8, f8);
+    gl.uniform2f(P.u.uR8, w, h);
+    gl.uniform4fv(P.u.uM, s.m || [1, 1, 1, 1]);
+    gl.uniformMatrix4fv(P.u.uVP, false, this.VP);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, this.tWake);
+    gl.uniform1i(P.u.uWake, 0);
+    gl.bindVertexArray(this.vSig);
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.bPose);
+    [s.A, s.A, s.B, s.B].forEach((k, i) =>
+      gl.vertexAttribPointer(2 + i, 4, gl.FLOAT, false, 32, (k * this.S + (i % 2) * 0.5) * 32),
+    );
+    gl.enable(gl.RASTERIZER_DISCARD);
+    gl.bindTransformFeedback(gl.TRANSFORM_FEEDBACK, this.tf);
+    gl.bindBuffer(gl.ARRAY_BUFFER, null);
+    for (const [v, first, count] of [
+      [this.vFloor, 0, this.NF],
+      [this.vSig, this.NF, this.S],
+    ]) {
+      gl.bindVertexArray(v);
+      gl.bindBufferRange(gl.TRANSFORM_FEEDBACK_BUFFER, 0, this.inst, first * 64, count * 64);
+      gl.beginTransformFeedback(gl.POINTS);
+      gl.drawArrays(gl.POINTS, 0, count);
+      gl.endTransformFeedback();
+    }
+    gl.bindBufferBase(gl.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+    gl.bindTransformFeedback(gl.TRANSFORM_FEEDBACK, null);
+    gl.disable(gl.RASTERIZER_DISCARD);
+    // what the sun sees
+    const c = s.lit || [s.cam.t[0], 2, s.cam.t[2]],
+      R = s.reach || 40,
+      V = this.look([c[0] + L[0] * 80, c[1] + L[1] * 80, c[2] + L[2] * 80], c, [0, 1, 0]),
+      O = new Float32Array([1 / R, 0, 0, 0, 0, 1 / R, 0, 0, 0, 0, -1 / 80, 0, 0, 0, -1, 1]),
+      LM = this.mul(O, V);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, this.fSh);
+    gl.viewport(0, 0, this.o.shadow, this.o.shadow);
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthMask(true);
+    gl.depthFunc(gl.LEQUAL);
+    gl.disable(gl.BLEND);
+    gl.clearDepth(1);
+    gl.clear(gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.CULL_FACE);
+    gl.cullFace(gl.BACK);
+    P = this.pDepth;
+    gl.useProgram(P.p);
+    gl.uniformMatrix4fv(P.u.uL, false, LM);
+    gl.bindVertexArray(this.vTile);
+    gl.drawArraysInstanced(gl.TRIANGLES, 0, this.nv, n);
+    // light and shade on the floor
+    gl.bindFramebuffer(gl.FRAMEBUFFER, this.fG);
+    gl.viewport(0, 0, this.gw, this.gh);
+    gl.disable(gl.DEPTH_TEST);
+    gl.disable(gl.CULL_FACE);
+    gl.clearColor(1, 1, 1, 1);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ZERO, gl.SRC_COLOR);
+    gl.blendFuncSeparate(gl.ZERO, gl.SRC_COLOR, gl.ZERO, gl.SRC_ALPHA);
+    gl.bindVertexArray(this.vQuad);
+    P = this.pShade;
+    gl.useProgram(P.p);
+    gl.uniformMatrix4fv(P.u.uVP, false, this.VP);
+    gl.uniform3fv(P.u.uSun, L);
+    gl.uniform1f(P.u.uPen, s.pen || 0.05);
+    gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, n);
+    P = this.pUnder;
+    gl.useProgram(P.p);
+    gl.uniformMatrix4fv(P.u.uVP, false, this.VP);
+    gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, n);
+    gl.disable(gl.BLEND);
+    // the picture
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    gl.viewport(0, 0, w, h);
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthMask(true);
+    gl.clear(gl.DEPTH_BUFFER_BIT);
+    const fog = s.fog || [60, 120, 0, 0];
+    P = this.pFloor;
+    gl.useProgram(P.p);
+    gl.uniform4fv(P.u.uF8, f8);
+    gl.uniformMatrix4fv(P.u.uIV, false, this.IVP);
+    gl.uniformMatrix4fv(P.u.uVP, false, this.VP);
+    gl.uniform3fv(P.u.uEye, this.eye);
+    gl.uniform3fv(P.u.uSun, L);
+    gl.uniform3fv(P.u.uB0, bg);
+    gl.uniform4fv(P.u.uFog, fog);
+    gl.uniform1f(P.u.uSeam, seam);
+    gl.uniform4fv(P.u.uFoc, s.foc || [0, 0, 400, 400]);
+    gl.uniform2f(P.u.uRes, w, h);
+    gl.uniform1f(P.u.uGap, 1);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, this.tG);
+    gl.uniform1i(P.u.uG, 0);
+    gl.bindVertexArray(this.vFull);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    P = this.pTile;
+    gl.useProgram(P.p);
+    gl.uniform4fv(P.u.uF8, f8);
+    gl.enable(gl.CULL_FACE);
+    gl.uniformMatrix4fv(P.u.uVP, false, this.VP);
+    gl.uniformMatrix4fv(P.u.uL, false, LM);
+    gl.uniform3fv(P.u.uEye, this.eye);
+    gl.uniform3fv(P.u.uSun, L);
+    gl.uniform3fv(P.u.uB0, bg);
+    gl.uniform4fv(P.u.uFog, fog);
+    gl.uniform1f(P.u.uSeam, seam);
+    gl.uniform4fv(P.u.uFoc, s.foc || [0, 0, 400, 400]);
+    gl.uniform1f(P.u.uTex, 1 / this.o.shadow);
+    gl.bindTexture(gl.TEXTURE_2D, this.tSh);
+    gl.uniform1i(P.u.uSh, 0);
+    gl.bindVertexArray(this.vTile);
+    gl.drawArraysInstanced(gl.TRIANGLES, 0, this.nv, n);
+    gl.bindVertexArray(null);
+  }
+}
+// The gyroscope, the two engineers and the model they build move on joints. Every frame this works out where each joint is and which way it turns.
+const Rig = {
+  qa(x, y, z, a) {
+    const s = Math.sin(a / 2);
+    return [x * s, y * s, z * s, Math.cos(a / 2)];
+  },
+  qm(a, b) {
+    return [
+      a[3] * b[0] + b[3] * a[0] + a[1] * b[2] - a[2] * b[1],
+      a[3] * b[1] + b[3] * a[1] + a[2] * b[0] - a[0] * b[2],
+      a[3] * b[2] + b[3] * a[2] + a[0] * b[1] - a[1] * b[0],
+      a[3] * b[3] - a[0] * b[0] - a[1] * b[1] - a[2] * b[2],
+    ];
+  },
+  rv(q, v) {
+    const t = [2 * (q[1] * v[2] - q[2] * v[1]), 2 * (q[2] * v[0] - q[0] * v[2]), 2 * (q[0] * v[1] - q[1] * v[0])];
+    return [
+      v[0] + q[3] * t[0] + q[1] * t[2] - q[2] * t[1],
+      v[1] + q[3] * t[1] + q[2] * t[0] - q[0] * t[2],
+      v[2] + q[3] * t[2] + q[0] * t[1] - q[1] * t[0],
+    ];
+  },
+  add(a, b) {
+    return [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+  },
+  // the turn from straight down to a direction
+  aim(d) {
+    const l = Math.hypot(...d),
+      x = d[0] / l,
+      w = 1 - d[1] / l,
+      z = d[2] / l,
+      n = Math.hypot(z, x, w);
+    return n < 1e-3 ? [1, 0, 0, 0] : [-z / n, 0, x / n, w / n];
+  },
+  soft(x) {
+    x = Math.max(0, Math.min(1, x));
+    return x * x * (3 - 2 * x);
+  },
+  sl(a, b, t) {
+    let d = a[0] * b[0] + a[1] * b[1] + a[2] * b[2] + a[3] * b[3],
+      g = 1;
+    if (d < 0) {
+      d = -d;
+      g = -1;
+    }
+    const o = Math.acos(Math.min(1, d)),
+      n = Math.sin(o),
+      p = n < 1e-3 ? 1 - t : Math.sin((1 - t) * o) / n,
+      q = n < 1e-3 ? t : Math.sin(t * o) / n,
+      r = a.map((v, i) => v * p + g * b[i] * q),
+      l = Math.hypot(...r);
+    return r.map((v) => v / l);
+  },
+  // shoulder, wrist, and which way the elbow points: gives the elbow
+  elbow(s, w, h) {
+    const a = 4.5,
+      b = 4.3,
+      v = w.map((x, i) => x - s[i]),
+      l = Math.hypot(...v),
+      d = Math.min(l, a + b - 0.03),
+      u = v.map((x) => x / l),
+      k = (a * a - b * b + d * d) / (2 * d),
+      r = Math.sqrt(Math.max(0, a * a - k * k)),
+      c = h[0] * u[0] + h[1] * u[1] + h[2] * u[2],
+      p = h.map((x, i) => x - c * u[i]),
+      n = Math.hypot(...p) || 1;
+    return [s.map((x, i) => x + u[i] * k + (p[i] / n) * r), s.map((x, i) => x + u[i] * d)];
+  },
+  // the gyroscope once it has turned for T seconds. The outer ring rolls in its stand. The middle one leans, and its lean travels round; the wheel inside spins and leans the other way.
+  // The two pins sit where the outer rings meet. No ring ever comes between the viewer and the mark, which holds still. up: how far above the mark the viewer stands
+  gyro(T, up, out) {
+    const { qa, qm, rv } = Rig,
+      PI = Math.PI,
+      stage = qa(0, 1, 0, -0.838),
+      mid = [0, 17.6, 0],
+      X = (a) => qa(1, 0, 0, a),
+      Y = (a) => qa(0, 1, 0, a),
+      Z = (a) => qa(0, 0, 1, a),
+      put = (i, q, p) => {
+        out.set(q, 240 + i * 8);
+        out.set(p, 244 + i * 8);
+      };
+    // leaning by k toward the side a, and rolled by r
+    const eye = qm(stage, X(-up)),
+      lean = (a, k, r) => qm(eye, qm(Z(a), qm(X(k), Z(r - a)))),
+      side = 3.55 + T * 0.46,
+      stand = qm(stage, Y(0.6));
+    const q1 = qm(stand, Z(-T * 0.3)),
+      q2 = lean(side, 0.89, T * 0.35),
+      q3 = lean(side + PI + 0.35 * Math.sin(T * 0.6), 0.62, -T * 2.0);
+    put(0, stand, [0, 0, 0]);
+    put(1, q1, mid);
+    put(2, q2, mid);
+    put(3, q3, mid);
+    put(4, qm(stage, qm(qm(Y(-0.12), X(-up - 0.14)), Z(PI / 4))), mid);
+    // the line both outer rings share
+    const a = rv(q1, [0, 0, 1]),
+      b = rv(q2, [0, 0, 1]),
+      c = [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]],
+      l = Math.hypot(...c) || 1,
+      d = c.map((v) => v / l);
+    put(5, qm(Y(Math.atan2(d[0], d[2])), X(-Math.asin(Math.max(-1, Math.min(1, d[1]))))), mid);
+    return out;
+  },
+  // two engineers build a model of a system on its plan, and then it runs. u: seconds since the slide began to arrive. One round: the plan draws itself; a rack and the lower half of a
+  // network; the store, which takes both of them; the other rack and the upper half. A signal goes along the plan, and what it reaches lights up. In the end the pieces go back into the floor
+  crew(u, out) {
+    const { qa, qm, rv, add, aim, soft, elbow } = Rig,
+      PI = Math.PI,
+      stage = qa(0, 1, 0, -0.838),
+      I = [0, 0, 0, 1],
+      Y = (a) => qa(0, 1, 0, a),
+      X = (a) => qa(1, 0, 0, a),
+      Z = (a) => qa(0, 0, 1, a),
+      c = Math.max(0, u - 1.7) % 14.4,
+      run = (a, b) => Math.max(0, Math.min(1, (c - a) / (b - a))),
+      S = (a, b) => soft((c - a) / (b - a)),
+      mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+    const put = (j, q, p, how) => {
+      out.set(qm(stage, q), j * 8);
+      out.set(rv(stage, p), j * 8 + 4);
+      out[j * 8 + 7] = how || 0;
+    };
+    // how a part is doing, in one number: how much of it is still in pieces (2 more once it has turned over), or how far it has turned over to its other color
+    const how = (loose, over) => (loose > 0 ? loose + (over > 0.5 ? 2 : 0) : -over);
+    // a part gathers in someone's hands, is carried over its place and let down, and turns white there. p0, lean: how it is held; p: its place; then when it gathers and when it is carried
+    const gone = S(12.7, 13.9),
+      part = (p0, lean, p, a, b, d, e) => {
+        const g = run(d, e),
+          h = soft(g / 0.72),
+          v = soft(g / 0.55),
+          w = soft((g - 0.5) / 0.5);
+        return {
+          q: qm(Y(lean[0] * (1 - h)), Z(lean[1] * (1 - h))),
+          p: [
+            p0[0] + (p[0] - p0[0]) * h,
+            p0[1] + (p[1] + 1.6 - p0[1]) * v - 1.6 * w + 1.6 * S(12.5, 13.7),
+            p0[2] + (p[2] - p0[2]) * h,
+          ],
+          loose: Math.max(1 - S(a, b), gone),
+          over: S(e - 0.05, e + 0.5),
+        };
+      };
+    const at = {
+      table: { q: I, p: [0, 0, 0] },
+      far: part([-7.7, 16.4, 3.7], [0.25, -0.12], [-3, 12.61, 1], 0.35, 1.35, 1.5, 2.7),
+      low: part([7.4, 17.0, 3.0], [-0.25, 0.1], [5.5, 13.6, 1.2], 0.65, 1.65, 1.8, 3.0),
+      store: part([1, 16.4, 1.6], [0, 0], [1, 12.55, 1], 2.95, 4.0, 4.2, 5.3),
+      near: part([-8.2, 16.6, 3.5], [0.25, -0.12], [-6, 12.61, 1], 5.15, 6.1, 6.25, 7.35),
+      top: part([8.2, 14.7, 3.8], [-0.3, 0.32], [5.5, 13.6, 1.2], 5.4, 6.35, 6.5, 7.6),
+    };
+    // the signal, twice in a round, and what it switches on as it passes. o: how far along the plan
+    const pulse = c < 10.4 ? run(8.0, 9.8) : run(10.6, 12.4),
+      front = Math.max(0, Math.min(1, pulse * 1.6 - 0.3)),
+      lit = (o) => S(8.32 + 1.12 * o, 8.92 + 1.12 * o);
+    put(20, I, [0, 0, 0]);
+    put(21, I, [0, 0, 0], c < 8 ? -run(0, 1.35) : c < 12.8 ? -1 - (pulse % 1) : run(12.8, 13.8) - 1);
+    for (const [j, o, w] of [
+      [24, at.far, 0.25],
+      [22, at.near, 0],
+    ]) {
+      put(j, o.q, o.p, how(o.loose, o.over));
+      put(j + 1, o.q, o.p, how(o.loose, lit(w)));
+    }
+    {
+      const o = at.store,
+        q = qm(o.q, X(PI / 2));
+      put(26, q, o.p, how(o.loose, o.over));
+      put(27, q, o.p, how(o.loose, o.over - lit(0.58)));
+    }
+    for (const [j, o, w] of [
+      [28, at.low, 0.95],
+      [29, at.top, 1.05],
+    ])
+      put(j, o.q, o.p, how(o.loose, o.over - lit(w)));
+    // what each hand does: what it holds, where the wrist is from there, where the fingers point; then when it goes there and when it lets go. It holds on to one thing until it has the next
+    const box = (k) => [
+        [k, [-2.7, 1.3, -1.8], [0.85, -0.1, 0.5]],
+        [k, [-2.4, -1.4, 2.2], [0.8, 0.05, -0.6]],
+      ],
+      rim = (s) => [
+        ['store', [s * 2.8, 4.3, -1.0], [-s * 0.55, -0.82, 0.18]],
+        ['store', [s * 2.6, 4.3, 1.7], [-s * 0.5, -0.82, -0.28]],
+      ],
+      edge = (s) => [
+        ['table', [s * 9.3, 10.9, 0.2], [-s * 0.9, -0.42, 0.05]],
+        ['table', [s * 9.3, 10.9, 3.6], [-s * 0.9, -0.42, -0.1]],
+      ];
+    const low = [
+        ['low', [2.2, 0.5, 0.5], [-0.35, -0.9, 0.2]],
+        ['low', [3.9, -1.5, 3.0], [-0.85, -0.25, -0.45]],
+      ],
+      top = [
+        ['top', [2.4, 4.7, -1.0], [-0.9, -0.35, 0.3]],
+        ['top', [3.9, 1.4, 0.1], [-0.9, -0.1, -0.35]],
+      ];
+    const jobs = [
+      [
+        [edge(-1), -2, -1, 1.2, 1.3],
+        [box('far'), 0.2, 1.15, 4.1, 4.2],
+        [rim(-1), 2.95, 4.05, 6.2, 6.3],
+        [box('near'), 5.3, 6.15, 7.45, 8.3],
+        [edge(-1), 13.1, 14.2, 99, 100],
+      ],
+      [
+        [edge(1), -2, -1, 1.5, 1.6],
+        [low, 0.45, 1.45, 4.2, 4.3],
+        [rim(1), 3.1, 4.15, 6.4, 6.5],
+        [top, 5.4, 6.35, 7.75, 8.6],
+        [edge(1), 13.1, 14.2, 99, 100],
+      ],
+    ];
+    // where each of them looks: at the plan, the part in hand, the signal as it runs, each other, and the plan again
+    const spot = (k, y) => add(at[k].p, [0, y, 0]),
+      wave = [-6 + 11.5 * front, 10.5, 3.5],
+      face = (s) => [s * 12, 21.6, 0],
+      plan = [0, 9.6, 3],
+      eyes = [
+        [
+          [0.4, spot('far', 0)],
+          [3.0, spot('store', 1)],
+          [5.4, spot('near', 0)],
+          [7.9, wave],
+          [9.5, face(1)],
+          [10.5, wave],
+          [13.2, plan],
+        ],
+        [
+          [0.7, spot('low', 0)],
+          [3.1, spot('store', 1)],
+          [5.6, spot('top', 1)],
+          [7.95, wave],
+          [9.65, face(-1)],
+          [10.6, wave],
+          [13.3, plan],
+        ],
+      ];
+    [-1, 1].forEach((s, m) => {
+      const Q0 = qm(stage, Y(-s * 1.0)),
+        T0 = rv(stage, [s * 12.3, 0.02, -0.4]),
+        J = m * 10,
+        set = (b, q, p) => {
+          out.set(q, (J + b) * 8);
+          out.set(p, (J + b) * 8 + 4);
+          out[(J + b) * 8 + 7] = 0;
+        },
+        back = [-Q0[0], -Q0[1], -Q0[2], Q0[3]],
+        near = (p) =>
+          rv(
+            back,
+            p.map((v, i) => v - T0[i]),
+          ),
+        far = (p) => add(T0, rv(Q0, p));
+      // when it runs, one puts his hands on his hips and the other folds his arms
+      const sway = Math.sin(u * 0.9 + m * 2) * 0.06,
+        rest = S(m ? 8.0 : 7.7, m ? 9.0 : 8.7) * (1 - S(12.8, 13.8)),
+        easy = m
+          ? [
+              [
+                [0.7, 15.3 + sway, 2.9],
+                [-1, 0.12, -0.12],
+              ],
+              [
+                [-0.7, 14.4 + sway, 3.5],
+                [1, 0.14, -0.16],
+              ],
+            ]
+          : [
+              [
+                [3.9, 12.9 + sway, 0.7],
+                [-0.8, -0.35, 0.5],
+              ],
+              [
+                [-3.9, 12.9 + sway, 0.7],
+                [0.8, -0.35, 0.5],
+              ],
+            ];
+      const hands = [1, -1].map((k, n) => {
+        let p = far(mix([k * 4.3, 10.2 + sway, 1.0 + 0.3 * n], easy[n][0], rest)),
+          d = rv(Q0, mix([0, -1, 0.12], easy[n][1], rest)),
+          w = 0;
+        for (const [two, a0, a1, b0, b1] of jobs[m]) {
+          const v = S(a0, a1) * (1 - S(b0, b1));
+          if (!v) continue;
+          const [o, g, e] = two[m ? 1 - n : n],
+            T = at[o];
+          p = mix(p, rv(stage, add(T.p, rv(T.q, g))), v);
+          d = mix(d, rv(stage, rv(T.q, e)), v);
+          w = Math.max(w, v);
+        }
+        return [p, d, w];
+      });
+      // the body follows the hands: it turns to them and leans in when they are far away
+      const busy = Math.max(hands[0][2], hands[1][2]),
+        f = near(mix(hands[0][0], hands[1][0], 0.5)),
+        lean =
+          0.03 +
+          busy * Math.max(0, Math.min(0.46, (Math.hypot(f[0], f[2]) - 4.4) * 0.09 + Math.max(0, 13 - f[1]) * 0.03)),
+        twist = busy * Math.max(-0.75, Math.min(0.75, Math.atan2(f[0], f[2]) * 0.8));
+      const Q1 = qm(Q0, qm(Y(twist), X(lean))),
+        T1 = far([0, 12.0 + sway * 0.4, -lean * 1.4]),
+        T2 = add(T1, rv(Q1, [0, 8.15, 0]));
+      let look = plan;
+      for (const [t, p] of eyes[m]) look = mix(look, p, S(t, t + 0.55));
+      look = near(rv(stage, look));
+      const dx = look[0],
+        dy = look[1] - 21.5,
+        dz = Math.max(1.5, look[2]),
+        yaw = Math.max(-0.95, Math.min(0.95, Math.atan2(dx, dz))),
+        nod = Math.max(-0.3, Math.min(0.46, -Math.atan2(dy, Math.hypot(dx, dz)) * 0.7));
+      set(0, Q0, T0);
+      set(1, Q1, T1);
+      set(2, qm(Q0, qm(Y(yaw), X(nod))), T2);
+      hands.forEach(([w, d], n) => {
+        const k = n ? -1 : 1,
+          H = add(T1, rv(Q1, [k * 3.95, 6.5, 0])),
+          [A, V] = elbow(
+            H,
+            w,
+            rv(Q0, mix([k * 0.55, -1, -0.35], m ? [k * 1.1, -0.9, -0.1] : [k * 1.2, -0.1, -0.9], rest)),
+          ),
+          b = 4 + n * 3;
+        set(b, aim(A.map((v, i) => v - H[i])), H);
+        set(b + 1, aim(V.map((v, i) => v - A[i])), A);
+        set(b + 2, aim(d), V);
+      });
+    });
+    return out;
+  },
+};
+// what a mouse wheel or a trackpad sends, read as pushes of the hand. One push turns one section, however hard it is: the spin or the glide that
+// follows does not count. Whoever keeps pushing goes on to the next section once this one is in place
+class Push {
+  constructor() {
+    this.last = this.turned = -1e4;
+    this.way =
+      this.run =
+      this.gap =
+      this.tight =
+      this.base =
+      this.need =
+      this.sum =
+      this.more =
+      this.speed =
+      this.top =
+      this.low =
+      this.born =
+        0;
+    this.ready = this.fell = this.even = this.sure = false;
+  }
+
+  // a push that has not turned anything yet
+  start(t) {
+    this.ready = true;
+    this.fell = false;
+    this.born = t;
+    this.top = this.low = this.speed;
+  }
+
+  turn(t) {
+    this.ready = this.fell = false;
+    this.turned = t;
+    this.sum = this.more = 0;
+    this.top = this.low = this.speed;
+    return this.way;
+  }
+
+  // one event: when, how far (down is positive), and since when the section has been in place (Infinity while it is on its way). Gives the way to turn, or 0
+  add(t, d, placed) {
+    const a = Math.abs(d),
+      way = Math.sign(d),
+      gap = t - this.last,
+      other = way !== this.way,
+      // the last notches of a wheel that spins freely come further and further apart. They still belong to the same push
+      fading = this.run > 12 && gap < 900 && gap < 3.2 * this.gap;
+    this.speed = this.speed * Math.exp(-gap / 80) + a / 80;
+    if (other || (gap > 140 && !fading)) {
+      this.need = other && gap < 250 ? 130 : 30; // a wheel can click back by itself as it stops
+      if (other || gap > 600) this.sum = 0;
+      this.way = way;
+      this.run = 0;
+      this.tight = 1e4;
+      this.base = a;
+      this.even = a >= 25;
+      this.sure = gap > 400; // after a pause: meant as a push of its own
+      this.start(t);
+    } else {
+      this.tight = Math.min(this.tight, gap);
+      this.base = Math.min(this.base, a);
+      this.even = this.even && this.base >= 25 && Math.abs(a / this.base - Math.round(a / this.base)) < 0.02;
+      this.top = Math.max(this.top, this.speed);
+      this.fell = this.fell || this.speed < 0.6 * this.top;
+      this.low = this.fell ? Math.min(this.low, this.speed) : this.speed;
+      if (!this.ready && this.fell && t - this.turned > 250 && this.speed > 1.8 * this.low + 0.3) {
+        // faster again after slowing down: another push on top of the last one
+        this.start(t);
+        this.sum = 0;
+      } else if (
+        !this.ready &&
+        t > placed + 800 &&
+        this.more > 400 &&
+        a < 40 &&
+        this.speed < 1.2 &&
+        this.speed > 0.6 * this.top
+      ) {
+        // fingers that stay down and move on slowly
+        this.start(t);
+        this.sum = this.need;
+      }
+    }
+    this.run++;
+    this.gap = gap;
+    this.last = t;
+    this.sum += a;
+    if (t > placed) this.more += a;
+    if (!this.ready || this.sum < this.need || !(t >= placed)) return 0;
+    // a wheel that was already turning when the section came into place has to go on turning for a moment
+    return this.even && this.born < placed && t < placed + 250 ? 0 : this.turn(t);
+  }
+
+  // a push of its own, made while the section is still on its way
+  waits() {
+    return this.sure && this.ready && this.sum >= this.need;
+  }
+
+  // a few small events far apart, and then nothing: a slow notch of a mouse wheel on a Mac is only a few pixels. Fingers on a trackpad send a stream
+  lone(placed) {
+    return this.ready && this.tight > 35 && this.last >= placed ? this.turn(this.last) : 0;
+  }
+}
+
+class Page {
+  rootRef = (el) => {
+    if (el) this.root = el;
+  };
+  trackRef = (el) => {
+    if (el) this.track = el;
+  };
+  stageRef = (el) => {
+    if (el) this.stage = el;
+  };
+  filmRef = (el) => {
+    if (el) this.film = el;
+  };
+
+  renderVals() {
+    const { rootRef, trackRef, stageRef, filmRef } = this;
+    return { rootRef, trackRef, stageRef, filmRef };
+  }
+
+  componentDidMount() {
+    if (!this.root || !this.film) return;
+    this.reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.poke = () => {
+      cancelAnimationFrame(this.raf);
+      this.raf = requestAnimationFrame((n) => this.tick(n));
+    };
+    this.reduce.addEventListener && this.reduce.addEventListener('change', this.poke);
+    this.onScroll = () => {
+      const sc = this.pane;
+      if (sc) {
+        const y = sc.scrollTop;
+        if (y !== this.y) {
+          if (!this.moved) this.from = this.y || 0;
+          this.way = y > (this.y || 0) ? 1 : -1;
+          this.y = y;
+          this.moved = performance.now() - (this.mine || -1e4) < 1200 ? 0 : performance.now();
+        }
+      }
+      this.poke();
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true, capture: true });
+    // a mouse wheel or a trackpad: the page does not scroll by itself under it. One push moves one section, the same move the keys make
+    this.hands = new Push();
+    this.onWheel = (e) => {
+      const d =
+          Math.abs(e.deltaX) > Math.abs(e.deltaY) ? 0 : e.deltaY * (e.deltaMode === 1 ? 33 : e.deltaMode ? 700 : 1),
+        sc = this.pane;
+      if (
+        !d ||
+        e.ctrlKey ||
+        !e.cancelable ||
+        this.hand ||
+        !sc ||
+        !(this.stageH > 0) ||
+        this.root.classList.contains('open')
+      )
+        return;
+      const now = performance.now(),
+        t = Math.abs(now - e.timeStamp) < 3000 ? e.timeStamp : now,
+        y = this.y0 || 0;
+      clearTimeout(this.lone);
+      const turn = this.hands.add(t, d, this.placed || Infinity);
+      // nowhere left to go that way: the browser may have it
+      if (d < 0 ? y <= 0 && !this.goal : sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 1) return;
+      e.preventDefault();
+      if (turn) this.flick(turn);
+      else if (!this.placed && Math.abs(this.goal - this.P) < 0.4 && this.hands.waits())
+        this.again = this.hands.way; // just before the section is in place: remembered
+      else if (Math.abs(d) >= 4 && Math.abs(d) < 30)
+        this.lone = setTimeout(() => {
+          const w = this.hands.lone(this.placed || Infinity);
+          if (w) this.flick(w);
+        }, 90);
+    };
+    window.addEventListener('wheel', this.onWheel, { passive: false, capture: true });
+    // a hand on the scrollbar: the pictures follow it, and the page settles on a section when it lets go
+    this.onGrip = (e) => {
+      const sc = this.pane,
+        right = sc && sc !== document.scrollingElement ? sc.getBoundingClientRect().right : window.innerWidth;
+      if (e.type === 'pointerdown')
+        this.grip = e.pointerType !== 'touch' && e.clientX > right - 17 ? performance.now() : 0;
+      else if (this.grip && !e.buttons) {
+        this.loose = performance.now();
+        this.held1 = this.loose - this.grip;
+        this.grip = 0;
+      }
+    };
+    for (const k of ['pointerdown', 'pointerup', 'pointercancel', 'pointermove'])
+      window.addEventListener(k, this.onGrip, { passive: true, capture: true });
+    this.onPage = () => {
+      this.keyed = performance.now();
+    };
+    this.root.addEventListener('keydown', this.onPage);
+    window.addEventListener('resize', this.poke);
+    document.addEventListener('visibilitychange', this.poke);
+    this.ptr = { x: 0, y: 0, on: false, sx: 0, sy: 0 };
+    this.coarse = window.matchMedia('(pointer: coarse)');
+    this.probe = this.root.querySelectorAll('.probe');
+    this.onMove = (e) => {
+      if (e.pointerType === 'touch') return;
+      this.ptr.x = e.clientX;
+      this.ptr.y = e.clientY;
+      this.ptr.on = true;
+    };
+    this.onLeave = () => {
+      this.ptr.on = false;
+    };
+    this.stage.addEventListener('pointermove', this.onMove, { passive: true });
+    this.stage.addEventListener('pointerleave', this.onLeave);
+    this.onLink = (e) => {
+      const a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      // a link to a section of another page leaves its name behind, for that page to pick up
+      const there = /\.html#([\w-]+)$/.exec(a.getAttribute('href'));
+      if (there)
+        try {
+          sessionStorage.setItem('bestgate-section', there[1] + ' ' + Date.now());
+        } catch (x) {
+          /* it opens at the top instead */
+        }
+      if (a.getAttribute('href')[0] !== '#') return;
+      e.preventDefault();
+      const h = a.getAttribute('href').slice(1);
+      if (h === 'top') this.goTo(0);
+      else if (h === 'contact') this.goTo(1);
+    };
+    this.stage.addEventListener('click', this.onLink, true);
+    // the menu on a phone
+    const bar = this.stage.querySelector('.burger'),
+      sheet = this.stage.querySelector('.sheet'),
+      isOpen = () => this.root.classList.contains('open');
+    const menu = (on) => {
+      this.root.classList.toggle('open', on);
+      bar.setAttribute('aria-expanded', String(on));
+      bar.setAttribute('aria-label', on ? 'Close menu' : 'Open menu');
+      this.held[on ? 'add' : 'delete']('menu');
+    };
+    bar.addEventListener('click', () => {
+      menu(!isOpen());
+      if (isOpen()) sheet.querySelector('a').focus({ preventScroll: true });
+    });
+    sheet.addEventListener('click', (e) => {
+      if (e.target.closest('a')) menu(false);
+    });
+    for (const k of ['wheel', 'touchmove']) sheet.addEventListener(k, (e) => e.preventDefault(), { passive: false });
+    this.onKey = (e) => {
+      if (e.key === 'Escape' && isOpen()) {
+        menu(false);
+        bar.focus();
+      }
+    };
+    this.root.addEventListener('keydown', this.onKey);
+    // the slides: which one shows, how long is left, and everything that can change it
+    this.slides = [...this.stage.querySelectorAll('.slide')].map((el) => ({ el, say: el.querySelector('.say') }));
+    this.end = this.stage.querySelector('#contact');
+    this.endSay = this.end.querySelector('.say');
+    this.picks = this.stage.querySelector('.picks');
+    this.tabs = [...this.picks.querySelectorAll('.pick')];
+    this.cur = 0;
+    this.stays = [10000, 11500, 8000];
+    this.left = this.stays[0];
+    this.held = new Set();
+    this.picks.addEventListener('click', (e) => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      if (b.dataset.pick) this.show(+b.dataset.pick);
+      else if (b.dataset.step) this.show((this.want() + +b.dataset.step + 3) % 3);
+      else {
+        this.stopped = !this.stopped;
+        this.root.classList.toggle('still-hero', this.stopped);
+        b.setAttribute('aria-label', this.stopped ? 'Play slides' : 'Pause slides');
+        if (!this.stopped) this.left = Math.max(this.left, 1500);
+      }
+    });
+    this.picks.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) {
+        e.preventDefault();
+        const n = (this.want() + d + 3) % 3;
+        this.show(n);
+        this.tabs[n].focus();
+      }
+    });
+    // reading, pointing at the controls or tabbing through them holds the slide
+    const hold = (el, name) => {
+      el.addEventListener('pointerenter', (e) => {
+        if (e.pointerType !== 'touch') this.held.add(name);
+      });
+      el.addEventListener('pointerleave', () => this.held.delete(name));
+      el.addEventListener('focusin', (e) => {
+        if (e.target.matches(':focus-visible')) this.held.add(name + '-focus');
+      });
+      el.addEventListener('focusout', () => this.held.delete(name + '-focus'));
+    };
+    this.slides.forEach((o, i) => hold(o.say, 'say' + i));
+    hold(this.picks, 'picks');
+    this.stage.addEventListener(
+      'touchstart',
+      (e) => {
+        const t = e.touches[0];
+        this.from = [t.clientX, t.clientY];
+      },
+      { passive: true },
+    );
+    this.stage.addEventListener(
+      'touchend',
+      (e) => {
+        if (!this.from || this.P > 0.02 || isOpen()) return;
+        const t = e.changedTouches[0],
+          x = t.clientX - this.from[0],
+          y = t.clientY - this.from[1];
+        this.from = null;
+        if (Math.abs(x) > 48 && Math.abs(x) > 1.6 * Math.abs(y)) this.show((this.want() + (x < 0 ? 1 : -1) + 3) % 3);
+      },
+      { passive: true },
+    );
+    try {
+      this.field = new Field(this.film);
+    } catch (e) {
+      this.field = null;
+      this.why = e.message;
+    }
+    this.film.addEventListener('webglcontextlost', () => {
+      this.field = null;
+      this.film.style.display = 'none';
+      this.poke();
+    });
+    // where each gull comes down, which way it faces, and when. The blue one is last
+    this.cells = new Float32Array(48);
+    Field.spot.forEach(([x, z], i) =>
+      this.cells.set(
+        [x, z, 2.304 + [0.1, -0.3, 0.25, -0.1, 0.35, 0.05, -0.35, 0.2, -0.15][i], i ? 2.1 + i * 0.22 : 4.4],
+        i * 4,
+      ),
+    );
+    this.joints = new Float32Array(296);
+    this.wind = this.push = this.lag = this.base = this.base1 = 0;
+    this.flow = 1;
+    let go = (location.hash || '').slice(1);
+    try {
+      const v = (sessionStorage.getItem('bestgate-section') || '').split(' ');
+      sessionStorage.removeItem('bestgate-section');
+      if (Date.now() - v[1] < 20000) go = v[0];
+    } catch (x) {
+      /* nothing was left */
+    }
+    this.onUse = () => {
+      this.used = true;
+    };
+    for (const k of ['touchstart', 'wheel', 'pointerdown'])
+      window.addEventListener(k, this.onUse, { passive: true, capture: true });
+    this.onFinger = (e) => {
+      this.finger = e.touches.length > 0;
+      if (this.hand) this.moved = performance.now();
+      else this.loose = performance.now();
+    };
+    for (const k of ['touchstart', 'touchend', 'touchcancel'])
+      window.addEventListener(k, this.onFinger, { passive: true, capture: true });
+    this.arrive = go === 'contact';
+    this.t0 = this.last = performance.now();
+    this.born = [this.t0, 0, 0];
+    this.P = 0;
+    this.alive = true;
+    this.poke();
+  }
+
+  componentWillUnmount() {
+    this.alive = false;
+    cancelAnimationFrame(this.raf);
+    window.removeEventListener('wheel', this.onWheel, { capture: true });
+    clearTimeout(this.lone);
+    for (const k of ['pointerdown', 'pointerup', 'pointercancel', 'pointermove'])
+      window.removeEventListener(k, this.onGrip, { capture: true });
+    for (const k of ['touchstart', 'wheel', 'pointerdown'])
+      window.removeEventListener(k, this.onUse, { capture: true });
+    for (const k of ['touchstart', 'touchend', 'touchcancel'])
+      window.removeEventListener(k, this.onFinger, { capture: true });
+    window.removeEventListener('scroll', this.onScroll, { capture: true });
+    window.removeEventListener('resize', this.poke);
+    document.removeEventListener('visibilitychange', this.poke);
+    this.reduce && this.reduce.removeEventListener && this.reduce.removeEventListener('change', this.poke);
+  }
+
+  ease(x) {
+    x = Math.max(0, Math.min(1, x));
+    return x * x * x * (x * (x * 6 - 15) + 10);
+  }
+
+  // the slide that shows, or the one that is on its way
+  want() {
+    return this.next !== undefined ? this.next : this.leap ? this.leap.to : this.cur;
+  }
+  show(k) {
+    if (this.P > 0.02 && !this.jump) this.goTo(0);
+    this.next = k;
+    this.asked = true;
+    this.left = this.stays[k];
+    this.hurry();
+  }
+  // pieces that are still on their way finish at once when someone wants to move on
+  hurry() {
+    if (!this.leap || this.leap.dur < 500) return;
+    const at = performance.now(),
+      g = Math.min(1, (at - this.leap.at) / this.leap.dur);
+    this.leap.dur = 420;
+    this.leap.at = at - g * 420;
+  }
+
+  // what scrolls this page, if anything does: null when the page fits on the screen
+  scroller() {
+    const now = performance.now();
+    if (this.seen && now - this.seen < 400) return this.pane;
+    this.seen = now;
+    for (
+      let e = this.root.parentElement;
+      e && e !== document.body && e !== document.documentElement;
+      e = e.parentElement
+    )
+      if (/auto|scroll/.test(getComputedStyle(e).overflowY) && e.scrollHeight > e.clientHeight + 40)
+        return (this.pane = e);
+    const d = document.scrollingElement;
+    return (this.pane = d && d.scrollHeight > window.innerHeight + 40 ? d : null);
+  }
+
+  // on a phone or an upright tablet the picture takes the space that the words leave free. low and high: how far the finished shape reaches below and above its middle
+  fitted(k, o, hw, low, high, fx = 0.92, foot = 24, near = 0) {
+    const H = this.stageH || 900,
+      asp = (this.film.offsetWidth || 390) / H,
+      r = (this.room && this.room[k]) || [H * 0.14, H * 0.46],
+      gap = near || Math.max(28, Math.min(48, H * 0.052)),
+      end = o.above ? r[0] - gap : H - (this.chin || 0) - foot;
+    const top = o.above ? 88 : r[1] + gap,
+      free = Math.max(H * 0.18, end - top),
+      d = Math.max((high - low) / 2 / 0.268 / (free / H), hw / (0.268 * asp * fx)),
+      mid = o.above ? end - free / 2 : top + free / 2;
+    return { ...o, d, f: 30, s: [o.x || 0, 1 - (2 * mid) / H - (high + low) / 2 / (0.268 * d)] };
+  }
+
+  // on a wide screen, the same between the menu (top) and the row of names (foot)
+  between(top, foot, o, hw, low, high, fx) {
+    const H = this.H || 900,
+      asp = (this.film.offsetWidth || 1440) / H,
+      d = Math.max((high - low) / 2 / 0.268 / ((H - top - foot) / H), hw / (0.268 * asp * fx));
+    return { ...o, d, f: 30, s: [o.x, (foot - top) / H - (high + low) / 2 / (0.268 * d)] };
+  }
+
+  // a gyroscope, two engineers and the model they build, a flock, and the mark at the end
+  shot(k, asp) {
+    const fit = (hw, hh, fx, fy) => Math.max(hh / (0.268 * fy), hw / (0.268 * asp * fx)),
+      y = -48;
+    // a short window has less room between the menu and the row of names
+    const H = this.H || 900,
+      room = Math.min(0.7, 0.93 * (1 - 196 / H)),
+      low = (0.7 - room) * 0.5;
+    // a phone held sideways: the pictures fit exactly between the menu and the row of names, clear of the words
+    if (asp > 1.05 && H < 440) {
+      const slim = asp * H < 760;
+      return [
+        this.between(62, 86, { t: [0, 0, 0], p: 13, y, c: [6, 0, 30, 26], x: 0.4 }, 17, -2.5, 35, 0.58),
+        this.between(
+          64,
+          94,
+          { t: [0, 11.6, 0], p: 18, y, c: [12, 2, 30, 26], x: slim ? 0.47 : 0.42 },
+          18.2,
+          -13.9,
+          14.2,
+          0.51,
+        ),
+        this.between(
+          66,
+          98,
+          { t: [0, 2, -1.5], p: 27, y, c: [10, 0, 28, 24], x: slim ? 0.5 : 0.38 },
+          19.5,
+          -7.6,
+          11.4,
+          slim ? 0.44 : 0.58,
+        ),
+        this.between(
+          74,
+          14,
+          { t: [0, 0, 0], p: 72, y: 0, c: [0, 0, 27, 20], x: slim ? -0.44 : -0.41 },
+          19.4,
+          -18.9,
+          19.5,
+          0.46,
+        ),
+      ][k];
+    }
+    if (asp > 1.05)
+      return [
+        this.between(98, 100, { t: [0, 0, 0], p: 13, y, c: [6, 0, 30, 26], x: 0.4 }, 17, -2.5, 35.5, 0.58),
+        {
+          t: [0, 11.6, 0],
+          d: fit(18.2, 13.9, 0.51, room * 0.98),
+          p: 18,
+          y,
+          f: 30,
+          s: [0.42, 0.0 - low],
+          c: [12, 2, 30, 26],
+        },
+        { t: [0, 2, -1.5], d: fit(19.5, 12.5, 0.6, 0.66), p: 27, y, f: 30, s: [0.37, 0.0], c: [10, 0, 28, 24] },
+        { t: [0, 0, 0], d: fit(19.4, 19, 0.46, 0.74), p: 72, y: 0, f: 30, s: [-0.41, 0], c: [0, 0, 27, 20] },
+      ][k];
+    const tight = (this.stageH || 900) - (this.chin || 0) < 720;
+    return [
+      this.fitted(
+        0,
+        { t: [0, 0, 0], p: 13, y, c: [2, 0, 28, 24] },
+        17,
+        -2.5,
+        35,
+        0.97,
+        tight ? 94 : 100,
+        tight ? 22 : 0,
+      ),
+      this.fitted(
+        1,
+        { t: [0, 11.6, 0], p: 18, y, c: [4, 2, 32, 27], x: 0.03 },
+        18.4,
+        -13.9,
+        14.2,
+        0.95,
+        tight ? 98 : 108,
+        tight ? 22 : 0,
+      ),
+      this.fitted(2, { t: [0, 2, -1.5], p: 29, y, c: [4, 0, 30, 26] }, 19.5, -7.6, 11.4, 0.98, 100),
+      this.fitted(3, { t: [0, 0, 0], p: 74, y: 0, c: [0, 0, 27, 20], above: true }, 19.4, -18.9, 19.5, 0.86),
+    ][k];
+  }
+
+  // between view i and view j
+  frame(i, j, w, asp) {
+    const a = this.shot(i, asp),
+      b = this.shot(j, asp),
+      e = this.ease(w),
+      m = (x, y) => x + (y - x) * e;
+    return {
+      t: a.t.map((v, n) => m(v, b.t[n])),
+      d: m(a.d, b.d),
+      p: m(a.p, b.p),
+      y: m(a.y, b.y),
+      f: m(a.f, b.f),
+      s: [m(a.s[0], b.s[0]), m(a.s[1], b.s[1])],
+      c: a.c.map((v, n) => (n < 2 ? m(v, b.c[n]) : Math.exp(m(Math.log(v), Math.log(b.c[n]))))),
+    };
+  }
+
+  // how long nothing may have scrolled before the page settles on a section. Never under a hand, soon after it lets go or after a key, later for anything else
+  settles(now) {
+    return this.grip || this.finger
+      ? Infinity
+      : now - (this.keyed || -1e4) < 1500 || now - (this.loose || -1e4) < 1500
+        ? 260
+        : 600;
+  }
+
+  // one push of a wheel or a trackpad: from the slides to the closing, and from there to the footer. Or back
+  flick(way) {
+    const sc = this.pane,
+      n = Math.round(this.goal || 0),
+      smooth = (top) => {
+        this.mine = performance.now();
+        sc.scrollTo({ top, behavior: 'smooth' });
+      };
+    if (way < 0 && this.y0 > this.extra + 1) smooth(sc.scrollTop - (this.y0 - 0.96 * this.extra) * this.k);
+    else if (way > 0 && n) smooth(sc.scrollHeight);
+    else if (way > 0 || n) {
+      const to = way > 0 ? 1 : 0;
+      this.put(to);
+      this.y0 = to * 0.96 * this.extra;
+      this.goal = this.at = to;
+      this.way = way;
+      this.moved = this.placed = this.again = 0;
+      this.pushed = true;
+    }
+    this.poke();
+  }
+
+  // to the slides (0) or the closing (1)
+  goTo(n) {
+    if (!this.scroller()) return;
+    if (this.stageH) this.go = n;
+    this.put(n);
+    this.poke();
+  }
+
+  // scrolls the page to the slides (0) or to the end (1)
+  put(n) {
+    const sc = this.pane,
+      own = sc !== document.scrollingElement,
+      k = this.root.getBoundingClientRect().width / (this.root.offsetWidth || 1) || 1;
+    const top = (el) => el.getBoundingClientRect().top - (own ? sc.getBoundingClientRect().top : 0) + sc.scrollTop;
+    sc.scrollTop = this.stageH
+      ? top(this.track) + Math.round(n * (this.hand ? 1 : 0.96) * this.extra) * k
+      : top(n ? this.end : this.track);
+    this.y = sc.scrollTop;
+  }
+
+  tick(now) {
+    if (!this.alive || document.hidden) return;
+    const R = this.root,
+      sc = this.scroller(),
+      own = sc && sc !== document.scrollingElement,
+      hand = (this.hand = this.coarse.matches),
+      tallest = own || !hand ? 0 : this.probe[0].offsetHeight,
+      vt = own ? sc.getBoundingClientRect().top : 0;
+    // some apps slide their own bars in and out as you scroll: the page takes its new size once the swipe is over
+    const across = R.offsetWidth,
+      mid = hand && this.stageH > 0 && this.across === across && (this.finger || now - this.moved < 400),
+      vh = (this.high = mid ? this.high : own ? sc.clientHeight : tallest || window.innerHeight);
+    this.across = across;
+    const rr = R.getBoundingClientRect(),
+      k = rr.width / (R.offsetWidth || 1) || 1,
+      still = this.reduce && this.reduce.matches,
+      run = !!this.field && !still && (!!sc || this.force !== undefined);
+    // a page to scroll: one pinned screen that moves. Where nothing scrolls, or with motion turned off: the same slides, one under another.
+    // a phone's browser bars come and go: the screen is built for the tallest view, and what matters stays inside the shortest
+    const stageH = run ? Math.max(320, vh) : 0,
+      extra = (this.extra = run ? Math.round(vh * (hand ? 0.75 : 1.32)) : 0),
+      chin = !run ? 0 : mid ? this.chin : tallest ? Math.max(0, vh - this.probe[1].offsetHeight) : 0;
+    if (this.step !== extra || this.chin !== chin || this.snap !== (run && hand)) {
+      if (sc && this.snapped) {
+        this.snapped = false;
+        sc.style.scrollSnapType = '';
+      }
+      this.step = extra;
+      this.chin = chin;
+      this.snap = run && hand;
+      R.classList.toggle('snap', this.snap);
+      R.style.setProperty('--chin', chin + 'px');
+      this.track.style.setProperty('--step', extra + 'px');
+      this.shape = 0;
+      this.stageH = -1;
+      this.read = -1e9;
+    }
+    const turned = this.stageH !== stageH;
+    if (this.stageH !== stageH) {
+      this.stageH = stageH;
+      R.classList.toggle('run', run);
+      this.stage.style.height = run ? stageH + 'px' : 'auto';
+      this.track.style.height = run ? stageH + extra + 'px' : 'auto';
+      this.film.style.height = (run ? stageH : 900) + 'px';
+      this.film.style.display = run ? 'block' : 'none';
+      this.shape = 0;
+      if (!run)
+        for (const o of [...this.slides, { say: this.endSay }])
+          o.say.style.opacity = o.say.style.transform = o.say.style.visibility = '';
+    }
+    if (run && this.shape !== R.offsetWidth) {
+      this.shape = R.offsetWidth;
+      R.classList.toggle('tall', R.offsetWidth / stageH <= 1.05);
+    }
+    if (run && !(now - this.read < 400)) {
+      this.read = now;
+      this.room = [...this.slides, { say: this.endSay }].map(({ say }) => [
+        say.offsetTop,
+        say.offsetTop + say.offsetHeight,
+      ]);
+    }
+    // on a phone each swipe stops at a finished picture. The stops may count only once the page is laid out around them: told of them
+    // any sooner, Safari takes them all to be in one place, and later goes to one of them at random
+    if (turned && sc && this.at !== undefined) {
+      this.put(this.at);
+      this.goal = this.at;
+      if (!this.jump) this.P = this.at;
+    } // turned or resized: stay with the same picture
+    if (sc && !!this.snapped !== this.snap) {
+      void this.track.offsetHeight;
+      this.snapped = this.snap;
+      sc.style.scrollSnapType = this.snap ? 'y mandatory' : '';
+    }
+    const dt = Math.min(0.05, (now - this.last) / 1000);
+    this.last = now;
+    if (!run) {
+      this.at = this.end.getBoundingClientRect().top < vt + window.innerHeight / 2 ? 1 : 0;
+      return;
+    }
+    if (this.arrive && sc) {
+      this.arrive = false;
+      this.goTo(1);
+    }
+    this.y0 = (vt - this.track.getBoundingClientRect().top) / k;
+    this.k = k;
+    const s = extra ? Math.max(0, Math.min(1, this.y0 / extra)) : 0;
+    let goal = hand ? Math.max(0, Math.min(1, (s - 0.07) / 0.86)) : Math.min(1, s / 0.66);
+    // the browser put the page back where it was, after a reload say: start from there
+    if (!this.used && !this.jump && this.go === undefined && Math.abs(goal - (this.goal || 0)) > 0.5) this.P = goal;
+    this.goal = goal;
+    this.at = Math.round(goal);
+    // moved by a key, by hand on the scrollbar or by anything else that scrolls the page itself: once it stops, the pieces finish the move by themselves. From the footer, a key first leads back to the closing
+    if (
+      run &&
+      sc &&
+      !hand &&
+      this.moved &&
+      now - this.moved > this.settles(now) &&
+      !this.jump &&
+      this.go === undefined
+    ) {
+      const up = this.way < 0,
+        went = Math.abs(this.y - this.from) / k,
+        end = (this.track.getBoundingClientRect().top - vt) / k + this.y / k + extra,
+        drag = this.held1 > 250 && now - (this.loose || -1e4) < 1500,
+        n = went <= 36 || drag ? Math.round(goal) : up && this.from / k > end + 2 && went < extra / 2 ? 1 : up ? 0 : 1;
+      this.moved = 0;
+      if (!(n && s >= 1) && (n !== goal || Math.abs(s - n * 0.96) > 0.3)) {
+        sc.scrollTop += (n * 0.96 - s) * extra * k;
+        this.y = sc.scrollTop;
+      }
+      goal = n;
+    }
+    if ((this.used && (this.moved || this.pushed) && goal > this.P + 0.02) || this.asked || this.go !== undefined) {
+      if (now - this.t0 < 2300) {
+        this.t0 -= dt * 2600;
+        this.born[0] -= dt * 2600;
+      }
+      if (!this.asked) this.hurry();
+    }
+    // the first shape is built first, and a shape that is forming always finishes
+    const busy = now - this.t0 < 2300 || this.leap;
+    if (busy) goal = Math.min(goal, this.P);
+    else if (this.go !== undefined) {
+      this.jump = { from: this.P, to: this.go, at: now };
+      this.go = undefined;
+    }
+    if (this.force !== undefined) goal = this.force;
+    if (this.jump) {
+      const g = (now - this.jump.at) / 1300;
+      this.P = this.jump.from + (this.jump.to - this.jump.from) * Math.min(1, g);
+      if (g >= 1) {
+        if (this.jump.to) this.landed = this.endSay.querySelector('h2');
+        this.jump = null;
+      }
+    } else {
+      const most = this.force !== undefined ? 9 : dt * 1.25;
+      this.P += Math.max(-most, Math.min(most, (goal - this.P) * (1 - Math.exp(-dt * 5.5))));
+      if (Math.abs(goal - this.P) < 0.0004) this.P = goal;
+    }
+    // since when the slides or the closing have been in place
+    this.placed = Math.abs(this.goal - this.P) < 0.04 && !this.jump && this.go === undefined ? this.placed || now : 0;
+    if (this.placed) this.pushed = false;
+    if (this.placed && this.again) {
+      this.again = 0;
+      this.flick(this.hands.turn(now));
+    }
+    // time for the next slide?
+    if (!busy && this.P < 0.004 && this.force === undefined) {
+      if (!this.stopped && !this.held.size) this.left -= dt * 1000;
+      if (this.left <= 0) this.next = (this.cur + 1) % 3;
+      if (this.next !== undefined) {
+        this.left = this.stays[this.next];
+        if (this.next !== this.cur) {
+          this.leap = { from: this.cur, to: this.next, at: now, dur: this.asked ? 1300 : 2100, asked: this.asked };
+          this.born[this.next] = now;
+          if (!this.next) this.base = this.lag;
+          if (this.next === 1) this.base1 = this.lag;
+        }
+        this.next = undefined;
+        this.asked = false;
+      }
+    }
+    this.paint(now, dt, k);
+    this.raf = requestAnimationFrame((n) => this.tick(n));
+  }
+
+  // if this machine can't keep up, draw fewer pixels rather than fewer frames. If that does not make it faster (a phone saving power, say), go back to the sharper picture
+  pace(now) {
+    const g = (this.gap = (this.gap || 16) + (Math.min(120, now - (this.was || now - 16)) - (this.gap || 16)) * 0.06);
+    this.was = now;
+    this.wait = (this.wait || 0) + 1;
+    this.q = this.q || 1;
+    if (this.wait > 50 && g > 25 && this.q > 0.5 && !(now < this.sure)) {
+      this.wait = 0;
+      if (this.tried && g > this.tried.g * 0.92) {
+        this.q = this.tried.q;
+        this.tried = null;
+        this.sure = now + 20000;
+      } else {
+        this.tried = { g, q: this.q };
+        this.q *= 0.82;
+      }
+    }
+    return this.q;
+  }
+
+  // pointing at the floor lifts it, but never behind words someone is reading or about to click
+  overText(o) {
+    const p = this.ptr,
+      m = 60,
+      near = (el) => {
+        const r = el.getBoundingClientRect();
+        return p.x > r.left - m && p.x < r.right + m && p.y > r.top - m && p.y < r.bottom + m;
+      };
+    return near(o) || near(this.picks);
+  }
+
+  paint(now, dt, k) {
+    const W = this.film.offsetWidth,
+      H = (this.H = this.film.offsetHeight);
+    if (!W) return;
+    let i = this.cur,
+      j = this.cur,
+      w = 0;
+    if (this.leap) {
+      const g = (now - this.leap.at) / this.leap.dur;
+      if (g < 1) {
+        i = this.leap.from;
+        j = this.leap.to;
+        w = Math.max(0, g);
+      } else {
+        i = j = this.cur = this.leap.to;
+        this.leap = null;
+      }
+    }
+    // someone who picks a slide reads it sooner
+    const soon = this.leap && this.leap.asked,
+      P = this.P,
+      put = (say, o, y) => {
+        say.style.opacity = o.toFixed(3);
+        say.style.visibility = o < 0.01 ? 'hidden' : 'visible';
+        say.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0)';
+      };
+    this.slides.forEach(({ say }, n) =>
+      put(
+        say,
+        (n === i
+          ? (1 - this.ease((w - 0.04) / 0.21)) * (this.force !== undefined ? 1 : this.ease((now - this.t0 - 650) / 900))
+          : n === j
+            ? this.ease(soon ? (w - 0.5) / 0.25 : (w - 0.73) / 0.23)
+            : 0) *
+          (1 - this.ease((P - 0.04) / 0.21)),
+        P > 0 ? -P * 80 : n === i ? -w * 50 : n === j ? (1 - w) * 50 : 0,
+      ),
+    );
+    put(this.endSay, this.ease((P - 0.73) / 0.23), (1 - P) * 80);
+    if (this.landed) {
+      this.landed.focus({ preventScroll: true });
+      this.landed = null;
+    }
+    // the row of slide names, with the time that is left
+    const on = this.want(),
+      row = 1 - this.ease(P / 0.2);
+    this.picks.style.opacity = row.toFixed(3);
+    this.picks.style.visibility = row < 0.02 ? 'hidden' : 'visible';
+    this.tabs.forEach((b, n) => {
+      if ((b.getAttribute('aria-current') === 'true') !== (n === on))
+        n === on ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current');
+      b.querySelector('i').style.transform =
+        'scaleX(' +
+        (n !== on
+          ? 0
+          : this.stopped
+            ? 1
+            : this.leap || this.next !== undefined
+              ? 0
+              : 1 - this.left / this.stays[n]
+        ).toFixed(4) +
+        ')';
+    });
+    if (!this.field) return;
+    // pause brings everything here to rest, and play sets it going again
+    const gone = Math.min(1, (now - (this.painted || now)) / 1000);
+    this.painted = now;
+    this.flow += ((this.stopped ? 0 : 1) - this.flow) * (1 - Math.exp(-gone * 1.8));
+    this.lag += gone * (1 - this.flow);
+    const F = this.field,
+      asp = W / H,
+      t = this.time !== undefined ? this.time : (now - this.t0) / 1000 + 4 - this.lag,
+      b = this.film.getBoundingClientRect(),
+      p = this.ptr,
+      clock = (n) => (this.clock !== undefined ? this.clock : (now - this.born[n]) / 1000);
+    const cam = P > 0 ? this.frame(i, 3, P, asp) : this.frame(i, j, w, asp);
+    if (p.on) {
+      const x = ((p.x - b.left) / b.width) * 2 - 1,
+        y = 1 - ((p.y - b.top) / b.height) * 2;
+      p.sx += (x - p.sx) * (1 - Math.exp(-dt * 6));
+      p.sy += (y - p.sy) * (1 - Math.exp(-dt * 6));
+      if (
+        Math.abs(x) < 1.05 &&
+        Math.abs(y) < 1.05 &&
+        !this.overText(P > 0.5 ? this.endSay : this.slides[w < 0.5 ? i : j].say)
+      )
+        F.calm(x, y, 0.15, 1, asp);
+    } else {
+      p.sx *= 1 - Math.min(1, dt * 2);
+      p.sy *= 1 - Math.min(1, dt * 2);
+    }
+    cam.y += p.sx * 2.4;
+    cam.p += -p.sy * 1.6;
+    F.settle(dt);
+    const pr = Math.max(
+        0.5,
+        Math.min(this.hand ? 2 : 1.6, (window.devicePixelRatio || 1) * Math.min(1, k * 1.3)) * this.pace(now),
+      ),
+      born = this.force !== undefined ? 1 : Math.max(0, Math.min(1, (now - this.t0 - 150) / 2100)),
+      rise = born < 1;
+    const A = rise ? 4 : i,
+      B = rise ? 0 : P > 0 ? 3 : j;
+    // the gyroscope: put together at rest, it starts to turn, runs fast for a moment and settles. Moving the pointer across it winds it up again
+    const fast =
+      p.on && this.seenAt && !i && !j && P < 0.02 && p.x - b.left > b.width * (asp > 1.05 ? 0.45 : 0)
+        ? Math.min(2.6, (Math.hypot(p.x - this.seenAt[0], p.y - this.seenAt[1]) / b.width / Math.max(dt, 0.008)) * 2.2)
+        : 0;
+    this.seenAt = [p.x, p.y];
+    this.push += (fast - this.push) * (1 - Math.exp(-dt * (fast > this.push ? 7 : 1.1)));
+    this.wind += this.push * this.flow * dt;
+    const u = Math.max(0, clock(0) - 1.7 - this.lag + this.base),
+      T = u - 0.6 * (1 - Math.exp(-u / 0.6)) + 2.2 * (1 - (1 + u / 0.9) * Math.exp(-u / 0.9)) + this.wind;
+    if (A === 1 || B === 1) Rig.crew(Math.max(0, clock(1) - this.lag + this.base1), this.joints);
+    if (A === 0 || B === 0) {
+      const k = (cam.p * Math.PI) / 180;
+      Rig.gyro(T, Math.atan2(cam.t[1] + cam.d * Math.sin(k) - 17.6, cam.d * Math.cos(k)), this.joints);
+    }
+    if (b.bottom < 2 || b.top > window.innerHeight - 2 || this.root.classList.contains('open')) return;
+    F.draw({
+      w: Math.round(W * pr),
+      h: Math.round(H * pr),
+      t,
+      F: 1,
+      A,
+      B,
+      S: rise ? born : P > 0 ? P : w,
+      hot: [0, clock(2), 0, 0],
+      bones: this.joints,
+      cells: this.cells,
+      cam,
+      foc: cam.c,
+      m: [rise ? 0.55 : 1, 1, 1, 1],
+      reach: 40,
+      lit: [cam.t[0], 2, cam.t[2]],
+      fog: [cam.d * 1.73, cam.d * 3.36, 0, 0],
+    });
+  }
+}
+
+// start the page: hand it the elements it draws into
+{
+  const page = (window.__page = new Page()),
+    refs = page.renderVals();
+  for (const el of document.querySelectorAll('[data-ref]')) refs[el.dataset.ref](el);
+  page.componentDidMount();
+  if (page.onPage) window.addEventListener('keydown', page.onPage);
+}
+console.log('Reading our source? We hire people who do that.\njobs@bestgateeng.com');
+</script>
+
+<script>
+(() => {
+  const html = document.documentElement,
+    page = window.__page,
+    root = page.root,
+    SPAN = 2100;
+  let dark = html.classList.contains('night'),
+    run = null;
+  const flips = [...document.querySelectorAll('.flip')],
+    tell = () => {
+      for (const b of flips) {
+        b.setAttribute('aria-pressed', dark);
+        b.title = dark ? 'Switch to light' : 'Switch to dark';
+      }
+    };
+  // the browser's own bar, where it takes its color from the page
+  const bar = document.querySelector('meta[name="theme-color"]'),
+    tint = (on) => {
+      if (bar) bar.content = on ? '#14171B' : '#E5E5E7';
+    };
+  const rest = () => {
+    tint(html.classList.contains('night'));
+    if (page.field) page.field.f8 = html.classList.contains('night') ? () => [0, 0, 1e6, 1] : null;
+  };
+  // the still pictures shown when motion is off have no dark version yet, so the page stays light there
+  let ready = false;
+  const settle = () => {
+    if (root.classList.contains('run')) ready = true;
+    html.classList.toggle('night', dark && (!ready || root.classList.contains('run')));
+    rest();
+  };
+  setTimeout(() => {
+    ready = true;
+    if (!run) settle();
+  }, 1500);
+  new MutationObserver(() => {
+    if (!run) settle();
+  }).observe(root, { attributes: true, attributeFilter: ['class'] });
+  const near = () => {
+    const b = flips.find((e) => e.offsetWidth) || flips[0],
+      r = b.getBoundingClientRect();
+    return [r.left + r.width / 2, r.top + r.height / 2];
+  };
+  // the front runs out from the button. The floor turns over as it passes, words are painted by the same edge, and boxes and icons change as it reaches their middle
+  const start = () => {
+    const [x, y] = near(),
+      B = Math.max(230, Math.min(innerWidth, 1100) * 0.34),
+      far = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + B,
+      ink = getComputedStyle(root).color,
+      words = [],
+      things = [],
+      veils = [];
+    root.classList.add('turning');
+    for (const e of root.querySelectorAll(
+      'header *,.say *,.hint,.hint *,.pick,.pick *,.step,.step *,.stops i,footer *',
+    )) {
+      const r = e.getBoundingClientRect(),
+        say = e.closest('.say');
+      if (!r.width || r.bottom < 0 || r.top > innerHeight || (say && getComputedStyle(say).visibility === 'hidden'))
+        continue;
+      if (e.classList.contains('veil')) {
+        veils.push({ e });
+        continue;
+      }
+      const c = getComputedStyle(e),
+        text = [...e.childNodes].some((n) => n.nodeType === 3 && n.data.trim()),
+        bare =
+          c.backgroundColor === 'rgba(0, 0, 0, 0)' &&
+          c.backgroundImage === 'none' &&
+          (c.display !== 'inline' || e.getClientRects().length === 1);
+      if (text && bare) words.push({ e, from: c.color });
+      things.push([
+        Math.hypot(r.left + r.width / 2 - x, r.top + r.height / 2 - y),
+        e,
+        !text && !e.style.color && c.color === ink,
+      ]);
+    }
+    html.classList.toggle('night', dark);
+    for (const w of words) w.to = getComputedStyle(w.e).color;
+    html.classList.toggle('night', !dark);
+    // a piece of text inside another of the same color is painted by the outer one; tails of letters below the line get room of their own
+    const had = new Map(words.map((w) => [w.e, w]));
+    for (const w of words) {
+      let p = w.e.parentElement;
+      while (p && p !== root && !had.has(p)) p = p.parentElement;
+      const q = had.get(p);
+      w.off = w.from === w.to || (q && q.from === w.from && q.to === w.to);
+    }
+    for (const w of words)
+      if (!w.off) {
+        const c = getComputedStyle(w.e),
+          more = parseFloat(c.fontSize) * 0.28,
+          mb = parseFloat(c.marginBottom) || 0,
+          pb = parseFloat(c.paddingBottom) || 0;
+        const y8 = w.e.style;
+        if (parseFloat(c.borderBottomWidth) === 0 && !/flex|grid/.test(c.display)) {
+          w.was = ['margin-bottom', 'padding-bottom'].map((v) => [
+            v,
+            y8.getPropertyValue(v),
+            y8.getPropertyPriority(v),
+          ]);
+          y8.setProperty('margin-bottom', mb - more + 'px', 'important');
+          y8.setProperty('padding-bottom', pb + more + 'px', 'important');
+        }
+        w.e.style.setProperty('--from', w.from);
+        w.e.style.setProperty('--to', w.to);
+        w.e.classList.add('inked');
+      }
+    root.style.setProperty('--B', B + 'px');
+    root.style.setProperty('--old', dark ? '#E5E5E7' : '#14171B');
+    root.style.setProperty('--new', dark ? '#14171B' : '#E5E5E7');
+    root.style.setProperty('--x', x + 'px');
+    root.style.setProperty('--y', y + 'px');
+    things.sort((a, b) => a[0] - b[0]);
+    return {
+      x,
+      y,
+      B,
+      far,
+      words: words.filter((w) => !w.off),
+      things,
+      veils,
+      n: 0,
+      t: performance.now(),
+      to: dark ? 'night' : 'day',
+    };
+  };
+  const step = (k) => {
+    const R = (run.R = k * run.far);
+    root.style.setProperty('--R', R.toFixed(1) + 'px');
+    for (const w of [...run.words, ...run.veils]) {
+      const r = w.e.getBoundingClientRect(),
+        a = (run.x - r.left).toFixed(1),
+        b = (run.y - r.top).toFixed(1);
+      if (a !== w.a || b !== w.b) {
+        w.e.style.setProperty('--x', a + 'px');
+        w.e.style.setProperty('--y', b + 'px');
+        w.a = a;
+        w.b = b;
+      }
+    }
+    while (run.n < run.things.length && run.things[run.n][0] < R - run.B * 0.5) {
+      const [, e, own] = run.things[run.n++];
+      e.classList.add(run.to);
+      if (own) e.style.color = 'var(--ink)';
+    }
+  };
+  const wave = (w, h) => {
+    const f = page.film.getBoundingClientRect(),
+      s = w / f.width;
+    return [(run.x - f.left) * s, h - (run.y - f.top) * s, run.R * s, (dark ? 1 : -1) * run.B * s];
+  };
+  const end = () => {
+    const { words, veils, things } = run;
+    run = null;
+    settle();
+    for (const [, e, own] of things) {
+      e.classList.remove('night', 'day');
+      if (own) e.style.color = '';
+    }
+    for (const { e, was } of [...words, ...veils]) {
+      if (was) for (const v of was) e.style.setProperty(...v);
+      e.classList.remove('inked');
+      for (const v of ['--x', '--y', '--from', '--to']) e.style.removeProperty(v);
+    }
+    void root.offsetHeight;
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        if (!run) root.classList.remove('turning');
+      }),
+    );
+  };
+  const go = (now) => {
+    if (!run) return;
+    const p = Math.min(1, Math.max(0, now - run.t) / SPAN);
+    step(p * (0.62 + 0.38 * p));
+    if (p < 1) requestAnimationFrame(go);
+    else end();
+  };
+  window.flip = (hold) => {
+    if (run) end();
+    dark = !dark;
+    tell();
+    try {
+      localStorage.setItem('bestgate-look', dark ? 'dark' : 'light');
+    } catch (e) {}
+    if (!root.classList.contains('run') || root.classList.contains('open') || !page.field) {
+      settle();
+      return;
+    }
+    run = start();
+    tint(dark);
+    page.field.f8 = wave;
+    if (hold !== undefined) step(hold);
+    else {
+      step(0);
+      requestAnimationFrame(go);
+    }
+  };
+  for (const b of flips) b.addEventListener('click', () => window.flip());
+  tell();
+  settle();
+})();
+</script>
 </body>
-
 </html>
