@@ -1,6 +1,15 @@
-# Bestgate Engineering website: light and dark
+# Bestgate Engineering website: holiday version
 
-The full website with the light/dark button. Everything is plain files. There is no build step and nothing to install.
+The full website with the light/dark button and a holiday theme. Everything is plain files. There is no build step and nothing to install.
+
+## What the holiday theme adds
+
+- On Home, a Christmas tree with lights and presents replaces the gyroscope on the first slide, and Santa and eight reindeer fly around it. In `index.html`, search for `the holidays` to find each part.
+- The two engineers and the blue gull on Home have Santa hats.
+- A string of lights hangs across the top of all four pages: `.lights` in the styles and in the header.
+- Three still pictures on Home are different: `home-gyroscope.webp` (now the tree), `home-engineers.webp` and `home-gulls.webp`.
+
+To take the theme down, go back to the light and dark version. It is the same site without these parts.
 
 ## See it on your machine
 

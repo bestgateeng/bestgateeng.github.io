@@ -1075,6 +1075,90 @@ header > .flip {
     transition: none;
   }
 }
+.lights {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  height: 30px;
+  overflow: hidden;
+  pointer-events: none;
+  white-space: nowrap;
+  display: flex;
+}
+.lights i {
+  position: relative;
+  flex: none;
+  width: 210px;
+  height: 30px;
+  color: var(--wire);
+}
+.lights svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+}
+.lights b {
+  --c: #e9a21b;
+  position: absolute;
+  width: 8.5px;
+  height: 8.5px;
+  margin-left: -4.2px;
+  transform: rotate(45deg);
+  background: var(--c);
+  box-shadow:
+    1.2px 1.2px 0 var(--side),
+    0 0 var(--far) var(--wide) color-mix(in srgb, var(--c) var(--halo), transparent);
+}
+.lights s {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  animation: twinkle var(--t) ease-in-out var(--d) infinite;
+}
+.lights .r {
+  --c: #e0342b;
+}
+.lights .w {
+  --c: #ffe9c2;
+}
+.lights .b {
+  --c: #2f7bf0;
+}
+.lights .e {
+  --c: #27b85a;
+}
+@keyframes twinkle {
+  0%,
+  58%,
+  100% {
+    opacity: 1;
+  }
+  76% {
+    opacity: 0.42;
+  }
+}
+:root,
+.day {
+  --wire: #5f666e;
+  --side: rgba(20, 24, 30, 0.42);
+  --halo: 26%;
+  --far: 5px;
+  --wide: 1px;
+}
+.night {
+  --wire: #59636f;
+  --side: rgba(0, 0, 0, 0.35);
+  --halo: 78%;
+  --far: 11px;
+  --wide: 2.5px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lights s {
+    animation: none;
+  }
+}
 </style>
 </head>
 <body>
@@ -1093,6 +1177,7 @@ header > .flip {
       </nav>
 
       <header style="position: absolute; inset: 0 0 auto 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 14px 40px; padding: 24px clamp(20px, 4.45cqw, 64px) 0">
+        <div class="lights" aria-hidden="true"><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><i><svg viewBox="0 0 210 16" width="210" height="16" aria-hidden="true"><path d="M0 -.5C69 13.5 141 13.5 210 -.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></i><s style="--d:-0.00s;--t:2.70s"><b class="b" style="left:122.43px;top:8.8px"></b><b class="b" style="left:297.57px;top:8.8px"></b><b class="r" style="left:577.50px;top:6.6px"></b><b class="r" style="left:752.43px;top:8.8px"></b><b class="g" style="left:1067.43px;top:2.1px"></b><b class="r" style="left:1277.43px;top:2.1px"></b><b class="w" style="left:1487.43px;top:2.1px"></b><b class="e" style="left:1732.50px;top:6.6px"></b><b class="e" style="left:2082.57px;top:2.1px"></b><b class="r" style="left:2327.43px;top:2.1px"></b><b class="r" style="left:2502.57px;top:2.1px"></b><b class="w" style="left:2887.50px;top:6.6px"></b></s><s style="--d:-0.83s;--t:3.11s"><b class="r" style="left:52.50px;top:6.6px"></b><b class="g" style="left:367.50px;top:6.6px"></b><b class="w" style="left:612.57px;top:2.1px"></b><b class="w" style="left:787.50px;top:6.6px"></b><b class="b" style="left:1172.43px;top:8.8px"></b><b class="r" style="left:1452.57px;top:2.1px"></b><b class="g" style="left:1592.43px;top:8.8px"></b><b class="g" style="left:1767.57px;top:8.8px"></b><b class="r" style="left:1977.57px;top:8.8px"></b><b class="b" style="left:2222.43px;top:8.8px"></b><b class="g" style="left:2467.50px;top:6.6px"></b><b class="r" style="left:2852.43px;top:8.8px"></b></s><s style="--d:-1.66s;--t:3.52s"><b class="g" style="left:17.43px;top:2.1px"></b><b class="w" style="left:437.43px;top:2.1px"></b><b class="b" style="left:647.43px;top:2.1px"></b><b class="r" style="left:927.57px;top:8.8px"></b><b class="w" style="left:1137.57px;top:8.8px"></b><b class="w" style="left:1312.50px;top:6.6px"></b><b class="e" style="left:1557.57px;top:8.8px"></b><b class="r" style="left:1802.43px;top:8.8px"></b><b class="w" style="left:2187.57px;top:8.8px"></b><b class="b" style="left:2397.57px;top:8.8px"></b><b class="g" style="left:2642.43px;top:8.8px"></b><b class="b" style="left:2747.43px;top:2.1px"></b></s><s style="--d:-2.49s;--t:3.93s"><b class="w" style="left:87.57px;top:8.8px"></b><b class="b" style="left:472.50px;top:6.6px"></b><b class="g" style="left:717.57px;top:8.8px"></b><b class="g" style="left:892.50px;top:6.6px"></b><b class="b" style="left:997.50px;top:6.6px"></b><b class="b" style="left:1347.57px;top:8.8px"></b><b class="b" style="left:1522.50px;top:6.6px"></b><b class="g" style="left:1942.50px;top:6.6px"></b><b class="r" style="left:2152.50px;top:6.6px"></b><b class="e" style="left:2432.43px;top:8.8px"></b><b class="b" style="left:2572.50px;top:6.6px"></b><b class="b" style="left:2922.57px;top:2.1px"></b></s><s style="--d:-3.32s;--t:4.34s"><b class="e" style="left:157.50px;top:6.6px"></b><b class="w" style="left:262.50px;top:6.6px"></b><b class="g" style="left:542.43px;top:8.8px"></b><b class="w" style="left:962.43px;top:8.8px"></b><b class="r" style="left:1102.50px;top:6.6px"></b><b class="e" style="left:1382.43px;top:8.8px"></b><b class="r" style="left:1627.50px;top:6.6px"></b><b class="b" style="left:1872.57px;top:2.1px"></b><b class="g" style="left:2117.43px;top:2.1px"></b><b class="g" style="left:2292.57px;top:2.1px"></b><b class="r" style="left:2677.50px;top:6.6px"></b><b class="g" style="left:2817.57px;top:8.8px"></b></s><s style="--d:-4.15s;--t:4.75s"><b class="r" style="left:227.43px;top:2.1px"></b><b class="r" style="left:402.57px;top:2.1px"></b><b class="e" style="left:682.50px;top:6.6px"></b><b class="e" style="left:857.43px;top:2.1px"></b><b class="e" style="left:1207.50px;top:6.6px"></b><b class="g" style="left:1417.50px;top:6.6px"></b><b class="b" style="left:1697.43px;top:2.1px"></b><b class="w" style="left:1837.50px;top:6.6px"></b><b class="w" style="left:2012.43px;top:8.8px"></b><b class="e" style="left:2257.50px;top:6.6px"></b><b class="e" style="left:2607.57px;top:8.8px"></b><b class="w" style="left:2712.57px;top:2.1px"></b></s><s style="--d:-4.98s;--t:5.16s"><b class="g" style="left:192.57px;top:2.1px"></b><b class="e" style="left:332.43px;top:8.8px"></b><b class="e" style="left:507.57px;top:8.8px"></b><b class="b" style="left:822.57px;top:2.1px"></b><b class="e" style="left:1032.57px;top:2.1px"></b><b class="g" style="left:1242.57px;top:2.1px"></b><b class="w" style="left:1662.57px;top:2.1px"></b><b class="e" style="left:1907.43px;top:2.1px"></b><b class="b" style="left:2047.50px;top:6.6px"></b><b class="w" style="left:2362.50px;top:6.6px"></b><b class="w" style="left:2537.43px;top:2.1px"></b><b class="e" style="left:2782.50px;top:6.6px"></b></s></div>
         <a href="index.html" class="logo" aria-label="Bestgate Engineering, home" style="display: flex; align-items: center; gap: 11px; min-height: 48px; text-decoration: none; color: var(--c1)">
           <svg width="50.88" height="52" viewBox="-3.75 -21.24 43.47 44.43" aria-hidden="true" style="flex: none; overflow: visible"><path fill="var(--l14)" d="M16.08 -15.72l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.43 -11.31l3.55 -3.37 3.55 3.37 -3.55 3.37zM21.05 -11.55l3.1 -2.94 3.1 2.94 -3.1 2.94zM6.78 -6.89l3.55 -3.37 3.55 3.37 -3.55 3.37zM16.4 -7.14l3.1 -2.94 3.1 2.94 -3.1 2.94zM26.02 -7.38l2.65 -2.52 2.65 2.52 -2.65 2.52zM2.13 -2.47l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.75 -2.72l3.1 -2.94 3.1 2.94 -3.1 2.94zM21.37 -2.96l2.65 -2.52 2.65 2.52 -2.65 2.52zM30.99 -3.21l2.2 -2.09 2.2 2.09 -2.2 2.09zM-2.52 1.95l3.55 -3.37 3.55 3.37 -3.55 3.37zM7.1 1.7l3.1 -2.94 3.1 2.94 -3.1 2.94zM16.72 1.45l2.65 -2.52 2.65 2.52 -2.65 2.52zM26.34 1.21l2.2 -2.09 2.2 2.09 -2.2 2.09zM35.92 .99l1.8 -1.71 1.8 1.71 -1.8 1.71zM2.13 6.36l3.55 -3.37 3.55 3.37 -3.55 3.37zM11.75 6.12l3.1 -2.94 3.1 2.94 -3.1 2.94zM21.37 5.87l2.65 -2.52 2.65 2.52 -2.65 2.52zM30.99 5.62l2.2 -2.09 2.2 2.09 -2.2 2.09zM6.78 10.78l3.55 -3.37 3.55 3.37 -3.55 3.37zM16.4 10.54l3.1 -2.94 3.1 2.94 -3.1 2.94zM26.02 10.29l2.65 -2.52 2.65 2.52 -2.65 2.52zM11.43 15.2l3.55 -3.37 3.55 3.37 -3.55 3.37zM21.05 14.95l3.1 -2.94 3.1 2.94 -3.1 2.94zM16.08 19.62l3.55 -3.37 3.55 3.37 -3.55 3.37z"></path><g class="up"><path fill="var(--l15)" d="M15.05 -17.67l3.55 -3.37 3.55 3.37 -3.55 3.37zM10.4 -13.25l3.55 -3.37 3.55 3.37 -3.55 3.37zM5.75 -8.84l3.55 -3.37 3.55 3.37 -3.55 3.37zM1.1 -4.42l3.55 -3.37 3.55 3.37 -3.55 3.37zM-3.55 0l3.55 -3.37 3.55 3.37 -3.55 3.37zM1.1 4.42l3.55 -3.37 3.55 3.37 -3.55 3.37zM5.75 8.84l3.55 -3.37 3.55 3.37 -3.55 3.37zM10.4 13.25l3.55 -3.37 3.55 3.37 -3.55 3.37zM15.05 17.67l3.55 -3.37 3.55 3.37 -3.55 3.37z"></path><path fill="var(--l16)" d="M15.05 -17.67l3.55 3.37v1.37l-3.55 -3.37zM10.4 -13.25l3.55 3.37v1.37l-3.55 -3.37zM5.75 -8.84l3.55 3.37v1.37l-3.55 -3.37zM1.1 -4.42l3.55 3.37v1.37l-3.55 -3.37zM-3.55 0l3.55 3.37v1.37l-3.55 -3.37zM1.1 4.42l3.55 3.37v1.37l-3.55 -3.37zM5.75 8.84l3.55 3.37v1.37l-3.55 -3.37zM10.4 13.25l3.55 3.37v1.37l-3.55 -3.37zM15.05 17.67l3.55 3.37v1.37l-3.55 -3.37z"></path><path fill="var(--l17)" d="M18.6 -14.3l3.55 -3.37v1.37l-3.55 3.37zM13.95 -9.88l3.55 -3.37v1.37l-3.55 3.37zM9.3 -5.46l3.55 -3.37v1.37l-3.55 3.37zM4.65 -1.05l3.55 -3.37v1.37l-3.55 3.37zM0 3.37l3.55 -3.37v1.37l-3.55 3.37zM4.65 7.79l3.55 -3.37v1.37l-3.55 3.37zM9.3 12.21l3.55 -3.37v1.37l-3.55 3.37zM13.95 16.62l3.55 -3.37v1.37l-3.55 3.37zM18.6 21.04l3.55 -3.37v1.37l-3.55 3.37z"></path><path fill="var(--l18)" d="M20.15 -13.25l3.1 -2.94 3.1 2.94 -3.1 2.94zM15.5 -8.84l3.1 -2.94 3.1 2.94 -3.1 2.94zM10.85 -4.42l3.1 -2.94 3.1 2.94 -3.1 2.94zM6.2 0l3.1 -2.94 3.1 2.94 -3.1 2.94zM10.85 4.42l3.1 -2.94 3.1 2.94 -3.1 2.94zM15.5 8.84l3.1 -2.94 3.1 2.94 -3.1 2.94zM20.15 13.25l3.1 -2.94 3.1 2.94 -3.1 2.94z"></path><path fill="var(--l19)" d="M20.15 -13.25l3.1 2.94v1.2l-3.1 -2.94zM15.5 -8.84l3.1 2.94v1.2l-3.1 -2.94zM10.85 -4.42l3.1 2.94v1.2l-3.1 -2.94zM6.2 0l3.1 2.94v1.2l-3.1 -2.94zM10.85 4.42l3.1 2.94v1.2l-3.1 -2.94zM15.5 8.84l3.1 2.94v1.2l-3.1 -2.94zM20.15 13.25l3.1 2.94v1.2l-3.1 -2.94z"></path><path fill="var(--l20)" d="M23.25 -10.31l3.1 -2.94v1.2l-3.1 2.94zM18.6 -5.89l3.1 -2.94v1.2l-3.1 2.94zM13.95 -1.47l3.1 -2.94v1.2l-3.1 2.94zM9.3 2.94l3.1 -2.94v1.2l-3.1 2.94zM13.95 7.36l3.1 -2.94v1.2l-3.1 2.94zM18.6 11.78l3.1 -2.94v1.2l-3.1 2.94zM23.25 16.2l3.1 -2.94v1.2l-3.1 2.94z"></path><path fill="var(--l21)" d="M25.25 -8.84l2.65 -2.52 2.65 2.52 -2.65 2.52zM20.6 -4.42l2.65 -2.52 2.65 2.52 -2.65 2.52zM15.95 0l2.65 -2.52 2.65 2.52 -2.65 2.52zM20.6 4.42l2.65 -2.52 2.65 2.52 -2.65 2.52zM25.25 8.84l2.65 -2.52 2.65 2.52 -2.65 2.52z"></path><path fill="var(--l22)" d="M25.25 -8.84l2.65 2.52v1.03l-2.65 -2.52zM20.6 -4.42l2.65 2.52v1.03l-2.65 -2.52zM15.95 0l2.65 2.52v1.03l-2.65 -2.52zM20.6 4.42l2.65 2.52v1.03l-2.65 -2.52zM25.25 8.84l2.65 2.52v1.03l-2.65 -2.52z"></path><path fill="var(--l23)" d="M27.9 -6.32l2.65 -2.52v1.03l-2.65 2.52zM23.25 -1.9l2.65 -2.52v1.03l-2.65 2.52zM18.6 2.52l2.65 -2.52v1.03l-2.65 2.52zM23.25 6.94l2.65 -2.52v1.03l-2.65 2.52zM27.9 11.35l2.65 -2.52v1.03l-2.65 2.52z"></path><path fill="var(--l24)" d="M30.35 -4.42l2.2 -2.09 2.2 2.09 -2.2 2.09zM25.7 0l2.2 -2.09 2.2 2.09 -2.2 2.09zM35.4 0l1.8 -1.71 1.8 1.71 -1.8 1.71zM30.35 4.42l2.2 -2.09 2.2 2.09 -2.2 2.09z"></path><path fill="var(--l25)" d="M30.35 -4.42l2.2 2.09v.85l-2.2 -2.09zM25.7 0l2.2 2.09v.85l-2.2 -2.09zM35.4 0l1.8 1.71v.7l-1.8 -1.71zM30.35 4.42l2.2 2.09v.85l-2.2 -2.09z"></path><path fill="var(--l26)" d="M32.55 -2.33l2.2 -2.09v.85l-2.2 2.09zM27.9 2.09l2.2 -2.09v.85l-2.2 2.09zM37.2 1.71l1.8 -1.71v.7l-1.8 1.71zM32.55 6.51l2.2 -2.09v.85l-2.2 2.09z"></path></g></svg>
           <span style="font-size: 24px; line-height: 0.93; font-weight: 750; letter-spacing: -0.045em">Bestgate<br>Engineering</span>
