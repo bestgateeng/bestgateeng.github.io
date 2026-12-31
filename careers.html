@@ -753,17 +753,6 @@ button:focus-visible {
 .shelf p {
   max-width: none !important;
 }
-/* the fourth of the seven benefits has the most words: in rows of four it runs on into the empty place below it, and does not push the second row down */
-.run:not(.tall) .shelf li:nth-child(4):nth-last-child(4) {
-  grid-column: 4;
-  grid-row: 1 / span 2;
-}
-@container (min-width:901px) {
-  :not(.run) > div > .stage .shelf li:nth-child(4):nth-last-child(4) {
-    grid-column: 4;
-    grid-row: 1 / span 2;
-  }
-}
 .tall .where {
   width: min(520px, 88cqw) !important;
 }
@@ -1266,12 +1255,13 @@ header > .flip {
           <h2 tabindex="-1" style="outline: none; margin: 0; font-size: min(clamp(40px, 5.3cqw, 84px), 11.5vh); line-height: 0.96; font-weight: 750; letter-spacing: -0.04em">More benefits</h2>
           <ul class="shelf" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: min(38px, 3.8vh) clamp(20px, 3cqw, 56px); margin: min(24px, 2.4vh) 0 0; padding: 0; list-style: none">
             <li><div class="ico" data-thing="3" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-case.webp" alt="A white suitcase with two blue straps, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Paid time off</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">Full-time employees receive personal time off in addition to 11 paid holidays each year.</p></div></li>
+            <li><div class="ico" data-thing="8" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-mug.webp" alt="A blue mug, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Morale building events</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">Get paid to hang out with your colleagues, whether it’s breakfast, lunch, or a game night.</p></div></li>
             <li><div class="ico" data-thing="0" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-heart.webp" alt="A blue heart, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Life insurance</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">Term life insurance and accidental death and dismemberment coverage.</p></div></li>
             <li><div class="ico" data-thing="1" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-ring.webp" alt="A white life ring with blue bands, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Disability insurance</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">Company-paid short-term disability coverage and optional long-term disability coverage.</p></div></li>
             <li><div class="ico" data-thing="2" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-pig.webp" alt="A white piggy bank with a blue coin going in, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Health savings account</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">For 2027, Bestgate contributes <strong style="font-weight: 750; color: var(--c1)">$2,000</strong> annually for individual coverage or <strong style="font-weight: 750; color: var(--c1)">$4,000</strong> for family coverage for eligible employees enrolled in a qualifying HSA plan.</p></div></li>
             <li><div class="ico" data-thing="6" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-bell.webp" alt="A dumbbell with blue weights, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Gym memberships</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">Get up to $60 a month toward an individual or family gym membership in which you participate.</p></div></li>
             <li><div class="ico" data-thing="7" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-gift.webp" alt="A white present with a blue ribbon, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Referral bonuses</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">Earn a bonus when someone you refer joins Bestgate in a qualifying role.</p></div></li>
-            <li><div class="ico" data-thing="8" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-mug.webp" alt="A blue mug, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Team events</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">Get to know colleagues from other programs through company-sponsored activities throughout the year.</p></div></li>
+            <li><div class="ico" data-thing="4" style="height: calc(var(--h, min(clamp(92px, 10cqw, 176px), 16.5vh)) - var(--cut, 0px))"><img class="mini" loading="lazy" src="img/careers-hat.webp" alt="A blue party hat with white stripes and a white pompom, built from small tiles." style="display: block; height: 100%; width: auto"></div><div><h3 style="margin: 18px 0 0; font-size: clamp(18px, 1.55cqw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Team events</h3><p style="margin: 4px 0 0; max-width: 23em; font-size: clamp(16px, 1.26cqw, 22px); line-height: 1.36; font-weight: 500; color: var(--c12); text-wrap: pretty">Get to know colleagues from other programs through company-sponsored activities throughout the year.</p></div></li>
           </ul>
         </div>
       </section>
@@ -1557,7 +1547,7 @@ class Field {
       c.g = [-9, 0];
       study.push(c);
     }
-    // seven small things, one for each of the other benefits. The third number of its own says how a piece lies: 0 on the side of a block, 1 flat, 2 standing on edge. The last says which thing
+    // eight small things, one for each of the other benefits. The third number of its own says how a piece lies: 0 on the side of a block, 1 flat, 2 standing on edge (a little more: leaning in by that much). The last says which thing
     const put9 = (id, x, y, z, k, turn, size, kind) => {
       shelf.push([x, z, y, k, turn, size, kind, id]);
     };
@@ -1668,7 +1658,33 @@ class Field {
     // referral bonuses: a present
     solid(7, 0.46, [8, 7, 8], (i, j, l) => (i === 3 || i === 4 || l === 3 || l === 4 ? 0 : 3));
     solid(7, 0.44, [6, 2, 2], (i, j) => (i === 2 || i === 3 ? (j ? -1 : 0) : 0), [0, 3.22, 0]);
-    // team events: a mug
+    // team events: a party hat. Twenty pieces in every row, smaller row by row, leaning in to follow the cone, with stripes that wind around it and a pompom on top
+    {
+      const m = 20,
+        R = 1.68,
+        H = 4.0,
+        L = Math.hypot(R, H),
+        lean = Math.atan(R / H),
+        at = (r, y, i, n, k, size, tip) => {
+          const a = (i * TAU) / n;
+          put9(4, r * C(a), y, r * N(a), k, PI / 2 - a, size, 2 + tip);
+        };
+      for (let y = 0, s = 0, r; (r = R * (1 - s / L)) > 0.3; y++) {
+        const p = (TAU * r) / m,
+          c = s + p / 2;
+        for (let i = 0; i < m; i++)
+          at(R * (1 - c / L), 0.03 + (H * c) / L, i + y * 0.5, m, (i + y) % 5 < 2 ? 3 : 0, p * 0.965, lean);
+        s += p * 0.965;
+      }
+      for (const [n, r, y, tip] of [
+        [8, 0.36, -0.22, -0.45],
+        [10, 0.46, 0.04, 0],
+        [7, 0.32, 0.31, 0.8],
+      ])
+        for (let i = 0; i < n; i++) at(r, H - 0.12 + y, i, n, 3, 0.29, tip);
+      put9(4, 0, H + 0.33, 0, 3, 0.4, 0.29, 1);
+    }
+    // morale building events: a mug
     for (let y = 0; y < 6; y++) ring(8, 1.55, 0.27 + y * 0.49, 0.49, 0, 1);
     ring(8, 1.52, 2.98, 0.34, 3);
     for (const r0 of [0.42, 0.86, 1.22]) ring(8, r0, 2.55, 0.42, 1);
@@ -1894,7 +1910,7 @@ void pose(int id,vec4 f,vec4 e,out vec3 p,out vec4 q,out vec3 up,out vec3 bk,out
   if(k>3.5){ vec4 S=qa(X,.22*sin(uT*1.3)+.05); p=rv(S,p)+vec3(-9.2,11.94,0.); q=qm(S,sq); p=rv(T,p)+vec3(0.,y,0.); q=qm(T,q); bk=up; return; }
   float d=e.x; vec4 F=d>5.5?(d<8.5?vec4(0.,0.,0.,1.):qa(X,PI)):qm(lean(six(d)),sq); p=rv(T,p)+vec3(0.,y,0.); q=qm(T,F); bk=up; return; }
  // the small things. The page says where each one stands and how large it is
- if(id==4){ vec4 c=uCell[int(e.w+.5)],T=qa(Y,-1.18+.10*sin(uT*.8+e.w*1.9)); p=rv(T,p*c.z)+vec3(c.x,(.10+.09*sin(uT*1.1+e.w*2.3)+c.w*1.5)*c.z,c.y); q=qm(T,e.z<.5?qm(lean(six(e.x)),sq):e.z<1.5?qa(Y,e.x):qm(qm(qa(Y,e.x),qa(X,PI*.5)),sq)); sd=e.y*c.z; bk=up; return; }
+ if(id==4){ vec4 c=uCell[int(e.w+.5)],T=qa(Y,-1.18+.10*sin(uT*.8+e.w*1.9)); p=rv(T,p*c.z)+vec3(c.x,(.10+.09*sin(uT*1.1+e.w*2.3)+c.w*1.5)*c.z,c.y); q=qm(T,e.z<.5?qm(lean(six(e.x)),sq):e.z<1.5?qa(Y,e.x):qm(qm(qa(Y,e.x),qa(X,PI*.5+2.-e.z)),sq)); sd=e.y*c.z; bk=up; return; }
  if(id==5){ vec4 T=qa(Y,.12); if(e.w<.5){ p=rv(T,p); q=qm(T,qm(lean(six(e.x)),sq)); bk=up; return; } vec4 Q=qm(T,qa(Y,1.50+.05*sin(uT*.6)+uHot.x*.55)); p=rv(Q,vec3(f.x,0.,f.y))+rv(T,vec3(4.5,f.z,1.)); q=qm(Q,qm(lean(Z),sq)); bk=up; return; }
  // a block on its way round four stations that belong together. uMove: where the block is and how far it has turned; how far the two turntables have turned, how high the lifts are, how wide the gate is open
  if(id==8){ float k=floor(e.z+.5),a=e.x; q=a>19.5?qa(Y,20.-a-PI*.25):a>9.5?qm(lean(vec3(cos(a-10.),0.,sin(a-10.))),qa(Y,10.-a-PI*.25)):qm(lean(six(a)),sq); vec4 u=uMove[1],R=vec4(0.,0.,0.,1.); vec3 c=vec3(0.); bk=up;
